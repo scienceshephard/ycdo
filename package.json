@@ -1,0 +1,16 @@
+{
+  "name": "ycdo-semantic-retrieval",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Semantic Metadata Retrieval System for Yoruba Cultural Drum Archives (YCDO)",
+  "scripts": {
+    "server": "node server/index.js",
+    "gen:corpus": "node data/gen_corpus.mjs > data/corpus.json",
+    "gen:gold": "node ontology/gen_gold.mjs > ontology/gold-standard.json",
+    "web:dev": "cd web && npm run dev",
+    "web:build": "cd web && npm run build",
+    "start": "npm run web:build && npm run server"
+  },
+  "dependencies": { "express": "^4.19.2" }
+}

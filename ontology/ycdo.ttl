@@ -1,0 +1,92 @@
+# Yoruba Cultural Drum Ontology (YCDO)
+# Turtle serialisation of the TBox (classes and properties) and the controlled
+# vocabulary ABox (Orisha, ceremonies, instruments, regions, ratios, lineages).
+# Loaded by the triple store at start up. Authored with spaces around all
+# punctuation so the bundled minimal Turtle reader can tokenise it cleanly.
+
+@prefix ycdo: <https://ycdo.org/ontology/> .
+@prefix rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl:  <http://www.w3.org/2002/07/owl#> .
+
+### Classes
+ycdo:DrumPattern    a owl:Class ; rdfs:label "Drum Pattern" .
+ycdo:Recording      a owl:Class ; rdfs:label "Recording" .
+ycdo:Drummer        a owl:Class ; rdfs:label "Drummer" .
+ycdo:Lineage        a owl:Class ; rdfs:label "Ayan Lineage" .
+ycdo:Orisha         a owl:Class ; rdfs:label "Orisha" .
+ycdo:Ceremony       a owl:Class ; rdfs:label "Ceremony" .
+ycdo:Instrument     a owl:Class ; rdfs:label "Instrument" .
+ycdo:RhythmicRatio  a owl:Class ; rdfs:label "Rhythmic Ratio" .
+ycdo:Region         a owl:Class ; rdfs:label "Region" .
+ycdo:DrumFamily     a owl:Class ; rdfs:label "Drum Family" .
+
+### Object properties
+ycdo:hasOrishaAssociation a owl:ObjectProperty ; rdfs:domain ycdo:DrumPattern ; rdfs:range ycdo:Orisha ; owl:inverseOf ycdo:associatedPattern .
+ycdo:performedInCeremony  a owl:ObjectProperty ; rdfs:domain ycdo:DrumPattern ; rdfs:range ycdo:Ceremony ; owl:inverseOf ycdo:hasPattern .
+ycdo:forOrisha            a owl:ObjectProperty ; rdfs:domain ycdo:Ceremony ; rdfs:range ycdo:Orisha ; owl:inverseOf ycdo:associatedCeremony .
+ycdo:hasRhythmicRatio     a owl:ObjectProperty ; rdfs:domain ycdo:DrumPattern ; rdfs:range ycdo:RhythmicRatio .
+ycdo:usesInstrument       a owl:ObjectProperty ; rdfs:domain ycdo:DrumPattern ; rdfs:range ycdo:Instrument .
+ycdo:leadInstrument       a owl:ObjectProperty ; rdfs:subPropertyOf ycdo:usesInstrument .
+ycdo:hasRecording         a owl:ObjectProperty ; rdfs:domain ycdo:DrumPattern ; rdfs:range ycdo:Recording .
+ycdo:recordedInRegion     a owl:ObjectProperty ; rdfs:domain ycdo:Recording ; rdfs:range ycdo:Region .
+ycdo:performedBy          a owl:ObjectProperty ; rdfs:domain ycdo:DrumPattern ; rdfs:range ycdo:Drummer ; owl:inverseOf ycdo:performed .
+ycdo:belongsToLineage     a owl:ObjectProperty ; rdfs:domain ycdo:Drummer ; rdfs:range ycdo:Lineage ; owl:inverseOf ycdo:hasMember .
+ycdo:family               a owl:ObjectProperty ; rdfs:domain ycdo:DrumPattern ; rdfs:range ycdo:DrumFamily .
+ycdo:memberOfEnsemble     a owl:ObjectProperty ; rdfs:domain ycdo:Instrument ; rdfs:range ycdo:DrumFamily .
+
+### Drum families
+ycdo:Bata   a ycdo:DrumFamily ; rdfs:label "Bata ensemble" .
+ycdo:Dundun a ycdo:DrumFamily ; rdfs:label "Dundun ensemble" .
+
+### Orisha individuals
+ycdo:Sango    a ycdo:Orisha ; rdfs:label "Sango" .
+ycdo:Ogun     a ycdo:Orisha ; rdfs:label "Ogun" .
+ycdo:Osun     a ycdo:Orisha ; rdfs:label "Osun" .
+ycdo:Yemoja   a ycdo:Orisha ; rdfs:label "Yemoja" .
+ycdo:Obatala  a ycdo:Orisha ; rdfs:label "Obatala" .
+ycdo:Egungun  a ycdo:Orisha ; rdfs:label "Egungun" .
+ycdo:Oya      a ycdo:Orisha ; rdfs:label "Oya" .
+ycdo:Orunmila a ycdo:Orisha ; rdfs:label "Orunmila" .
+ycdo:Eshu     a ycdo:Orisha ; rdfs:label "Eshu" .
+
+### Ceremony individuals and their Orisha association (drives query expansion)
+ycdo:Sango-Worship      a ycdo:Ceremony ; rdfs:label "Sango Worship"      ; ycdo:forOrisha ycdo:Sango .
+ycdo:Ogun-Festival      a ycdo:Ceremony ; rdfs:label "Ogun Festival"      ; ycdo:forOrisha ycdo:Ogun .
+ycdo:Osun-Festival      a ycdo:Ceremony ; rdfs:label "Osun Festival"      ; ycdo:forOrisha ycdo:Osun .
+ycdo:Yemoja-Rite        a ycdo:Ceremony ; rdfs:label "Yemoja Rite"        ; ycdo:forOrisha ycdo:Yemoja .
+ycdo:Obatala-Worship    a ycdo:Ceremony ; rdfs:label "Obatala Worship"    ; ycdo:forOrisha ycdo:Obatala .
+ycdo:Egungun-Masquerade a ycdo:Ceremony ; rdfs:label "Egungun Masquerade" ; ycdo:forOrisha ycdo:Egungun .
+ycdo:Oya-Rite           a ycdo:Ceremony ; rdfs:label "Oya Rite"           ; ycdo:forOrisha ycdo:Oya .
+ycdo:Ifa-Divination     a ycdo:Ceremony ; rdfs:label "Ifa Divination"     ; ycdo:forOrisha ycdo:Orunmila .
+ycdo:Eshu-Invocation    a ycdo:Ceremony ; rdfs:label "Eshu Invocation"    ; ycdo:forOrisha ycdo:Eshu .
+
+### Instrument individuals
+ycdo:iya-ilu        a ycdo:Instrument ; rdfs:label "Iya Ilu"        ; ycdo:memberOfEnsemble ycdo:Bata .
+ycdo:omele-abo      a ycdo:Instrument ; rdfs:label "Omele Abo"      ; ycdo:memberOfEnsemble ycdo:Bata .
+ycdo:omele-ako      a ycdo:Instrument ; rdfs:label "Omele Ako"      ; ycdo:memberOfEnsemble ycdo:Bata .
+ycdo:iya-ilu-dundun a ycdo:Instrument ; rdfs:label "Iya Ilu Dundun" ; ycdo:memberOfEnsemble ycdo:Dundun .
+ycdo:gangan         a ycdo:Instrument ; rdfs:label "Gangan"         ; ycdo:memberOfEnsemble ycdo:Dundun .
+ycdo:gudugudu       a ycdo:Instrument ; rdfs:label "Gudugudu"       ; ycdo:memberOfEnsemble ycdo:Dundun .
+ycdo:kerikeri       a ycdo:Instrument ; rdfs:label "Kerikeri"       ; ycdo:memberOfEnsemble ycdo:Dundun .
+
+### Region individuals
+ycdo:Oyo   a ycdo:Region ; rdfs:label "Oyo State" .
+ycdo:Ondo  a ycdo:Region ; rdfs:label "Ondo State" .
+ycdo:Osun-Region a ycdo:Region ; rdfs:label "Osun State" .
+ycdo:Ogun-Region a ycdo:Region ; rdfs:label "Ogun State" .
+ycdo:Lagos a ycdo:Region ; rdfs:label "Lagos State" .
+ycdo:Ekiti a ycdo:Region ; rdfs:label "Ekiti State" .
+
+### Rhythmic ratio individuals
+ycdo:Ratio-3-4  a ycdo:RhythmicRatio ; rdfs:label "3:4" .
+ycdo:Ratio-3-8  a ycdo:RhythmicRatio ; rdfs:label "3:8" .
+ycdo:Ratio-4-12 a ycdo:RhythmicRatio ; rdfs:label "4:12" .
+ycdo:Ratio-2-3  a ycdo:RhythmicRatio ; rdfs:label "2:3" .
+ycdo:Ratio-12-8 a ycdo:RhythmicRatio ; rdfs:label "12:8" .
+
+### Lineage individuals
+ycdo:Ayan-Agalu a ycdo:Lineage ; rdfs:label "Ayan Agalu" .
+ycdo:Ayan-Tewe  a ycdo:Lineage ; rdfs:label "Ayan Tewe" .
+ycdo:Ayan-Bisi  a ycdo:Lineage ; rdfs:label "Ayan Bisi" .
+ycdo:Ayan-Lekan a ycdo:Lineage ; rdfs:label "Ayan Lekan" .

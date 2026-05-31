@@ -1,0 +1,1946 @@
+{
+  "ontology": "YCDO",
+  "version": "1.0",
+  "patterns": [
+    {
+      "pattern_id": "DP-1001",
+      "title": "Sango salute (iya-ilu)",
+      "family": "Bata",
+      "tempo_bpm": 96,
+      "metric_ratio": "3:8",
+      "cultural_annotation": {
+        "orisha_id": null,
+        "ceremony": "Sango-Worship",
+        "occasion": "festival",
+        "regional_variant": "Oyo",
+        "lineage": "Ayan-Agalu",
+        "source_drummer_id": "Alhaji Adewale Ayinla",
+        "lead_instrument": "iya-ilu",
+        "validation_status": "master-validated",
+        "recording_uri": "corpus/DP-1001.wav"
+      },
+      "rhythmic_layers": [
+        {
+          "layer_id": "DP-1001-L1",
+          "instrument_role": "iya-ilu",
+          "pulse_unit": "semiquaver",
+          "metric_cycle_length": 8,
+          "offset_pulses": 0,
+          "stroke_events": [
+            {
+              "event_id": "DP-1001-E1",
+              "pulse_position": 1,
+              "stroke_type": "open",
+              "pitch_register": "high",
+              "duration_pulses": 1,
+              "dynamics": "f",
+              "pitch_glide": null
+            },
+            {
+              "event_id": "DP-1001-E2",
+              "pulse_position": 3,
+              "stroke_type": "muted",
+              "pitch_register": "mid",
+              "duration_pulses": 1,
+              "dynamics": "mf",
+              "pitch_glide": null
+            },
+            {
+              "event_id": "DP-1001-E3",
+              "pulse_position": 5,
+              "stroke_type": "slap",
+              "pitch_register": "low",
+              "duration_pulses": 1,
+              "dynamics": "mf",
+              "pitch_glide": null
+            },
+            {
+              "event_id": "DP-1001-E4",
+              "pulse_position": 9,
+              "stroke_type": "open",
+              "pitch_register": "glide",
+              "duration_pulses": 2,
+              "dynamics": "f",
+              "pitch_glide": {
+                "start_register": "mid",
+                "end_register": "high",
+                "glide_direction": "ascending",
+                "duration_pulses": 2
+              }
+            }
+          ]
+        },
+        {
+          "layer_id": "DP-1001-L2",
+          "instrument_role": "omele-ako",
+          "pulse_unit": "semiquaver",
+          "metric_cycle_length": 8,
+          "offset_pulses": 0,
+          "stroke_events": [
+            {
+              "event_id": "DP-1001-F1",
+              "pulse_position": 1,
+              "stroke_type": "open",
+              "pitch_register": "low",
+              "duration_pulses": 1,
+              "dynamics": "mp",
+              "pitch_glide": null
+            },
+            {
+              "event_id": "DP-1001-F2",
+              "pulse_position": 5,
+              "stroke_type": "open",
+              "pitch_register": "low",
+              "duration_pulses": 1,
+              "dynamics": "mp",
+              "pitch_glide": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pattern_id": "DP-1002",
+      "title": "Ogun praise (gangan)",
+      "family": "Dundun",
+      "tempo_bpm": 100,
+      "metric_ratio": "4:12",
+      "cultural_annotation": {
+        "orisha_id": "Ogun",
+        "ceremony": "Ogun-Festival",
+        "occasion": "initiation",
+        "regional_variant": "Ekiti",
+        "lineage": "Ayan-Bisi",
+        "source_drummer_id": "Bisi Ayanniyi",
+        "lead_instrument": "gangan",
+        "validation_status": "faculty-reviewed",
+        "recording_uri": "corpus/DP-1002.wav"
+      },
+      "rhythmic_layers": [
+        {
+          "layer_id": "DP-1002-L1",
+          "instrument_role": "gangan",
+          "pulse_unit": "semiquaver",
+          "metric_cycle_length": 12,
+          "offset_pulses": 0,
+          "stroke_events": [
+            {
+              "event_id": "DP-1002-E1",
+              "pulse_position": 1,
+              "stroke_type": "open",
+              "pitch_register": "high",
+              "duration_pulses": 1,
+              "dynamics": "f",
+              "pitch_glide": null
+            },
+            {
+              "event_id": "DP-1002-E2",
+              "pulse_position": 3,
+              "stroke_type": "muted",
+              "pitch_register": "mid",
+              "duration_pulses": 1,
+              "dynamics": "mf",
+              "pitch_glide": null
+            },
+            {
+              "event_id": "DP-1002-E3",
+              "pulse_position": 5,
+              "stroke_type": "slap",
+              "pitch_register": "low",
+              "duration_pulses": 1,
+              "dynamics": "mf",
+              "pitch_glide": null
+            },
+            {
+              "event_id": "DP-1002-E4",
+              "pulse_position": 9,
+              "stroke_type": "open",
+              "pitch_register": "glide",
+              "duration_pulses": 2,
+              "dynamics": "f",
+              "pitch_glide": {
+                "start_register": "mid",
+                "end_register": "high",
+                "glide_direction": "ascending",
+                "duration_pulses": 2
+              }
+            }
+          ]
+        },
+        {
+          "layer_id": "DP-1002-L2",
+          "instrument_role": "kerikeri",
+          "pulse_unit": "semiquaver",
+          "metric_cycle_length": 8,
+          "offset_pulses": 0,
+          "stroke_events": [
+            {
+              "event_id": "DP-1002-F1",
+              "pulse_position": 1,
+              "stroke_type": "open",
+              "pitch_register": "low",
+              "duration_pulses": 1,
+              "dynamics": "mp",
+              "pitch_glide": null
+            },
+            {
+              "event_id": "DP-1002-F2",
+              "pulse_position": 5,
+              "stroke_type": "open",
+              "pitch_register": "low",
+              "duration_pulses": 1,
+              "dynamics": "mp",
+              "pitch_glide": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pattern_id": "DP-1003",
+      "title": "Osun salute (iya-ilu)",
+      "family": "Bata",
+      "tempo_bpm": 104,
+      "metric_ratio": "2:3",
+      "cultural_annotation": {
+        "orisha_id": "Osun",
+        "ceremony": "Osun-Festival",
+        "occasion": "funeral",
+        "regional_variant": "Osun",
+        "lineage": "Ayan-Bisi",
+        "source_drummer_id": "Saka Ayandele",
+        "lead_instrument": "iya-ilu",
+        "validation_status": "draft",
+        "recording_uri": "corpus/DP-1003.wav"
+      },
+      "rhythmic_layers": [
+        {
+          "layer_id": "DP-1003-L1",
+          "instrument_role": "iya-ilu",
+          "pulse_unit": "semiquaver",
+          "metric_cycle_length": 6,
+          "offset_pulses": 0,
+          "stroke_events": [
+            {
+              "event_id": "DP-1003-E1",
+              "pulse_position": 1,
+              "stroke_type": "open",
+              "pitch_register": "high",
+              "duration_pulses": 1,
+              "dynamics": "f",
+              "pitch_glide": null
+            },
+            {
+              "event_id": "DP-1003-E2",
+              "pulse_position": 3,
+              "stroke_type": "muted",
+              "pitch_register": "mid",
+              "duration_pulses": 1,
+              "dynamics": "mf",
+              "pitch_glide": null
+            },
+            {
+              "event_id": "DP-1003-E3",
+              "pulse_position": 5,
+              "stroke_type": "slap",
+              "pitch_register": "low",
+              "duration_pulses": 1,
+              "dynamics": "mf",
+              "pitch_glide": null
+            },
+            {
+              "event_id": "DP-1003-E4",
+              "pulse_position": 9,
+              "stroke_type": "open",
+              "pitch_register": "glide",
+              "duration_pulses": 2,
+              "dynamics": "f",
+              "pitch_glide": {
+                "start_register": "mid",
+                "end_register": "high",
+                "glide_direction": "ascending",
+                "duration_pulses": 2
+              }
+            }
+          ]
+        },
+        {
+          "layer_id": "DP-1003-L2",
+          "instrument_role": "omele-ako",
+          "pulse_unit": "semiquaver",
+          "metric_cycle_length": 8,
+          "offset_pulses": 0,
+          "stroke_events": [
+            {
+              "event_id": "DP-1003-F1",
+              "pulse_position": 1,
+              "stroke_type": "open",
+              "pitch_register": "low",
+              "duration_pulses": 1,
+              "dynamics": "mp",
+              "pitch_glide": null
+            },
+            {
+              "event_id": "DP-1003-F2",
+              "pulse_position": 5,
+              "stroke_type": "open",
+              "pitch_register": "low",
+              "duration_pulses": 1,
+              "dynamics": "mp",
+              "pitch_glide": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pattern_id": "DP-1004",
+      "title": "Yemoja salute (omele-abo)",
+      "family": "Bata",
+      "tempo_bpm": 108,
+      "metric_ratio": "12:8",
+      "cultural_annotation": {
+        "orisha_id": "Yemoja",
+        "ceremony": "Yemoja-Rite",
+        "occasion": "naming",
+        "regional_variant": "Ogun",
+        "lineage": "Ayan-Agalu",
+        "source_drummer_id": "Rasaki Ayanwale",
+        "lead_instrument": "omele-abo",
+        "validation_status": "faculty-reviewed",
+        "recording_uri": "corpus/DP-1004.wav"
+      },
+      "rhythmic_layers": [
+        {
+          "layer_id": "DP-1004-L1",
+          "instrument_role": "omele-abo",
+          "pulse_unit": "semiquaver",
+          "metric_cycle_length": 12,
+          "offset_pulses": 0,
+          "stroke_events": [
+            {
+              "event_id": "DP-1004-E1",
+              "pulse_position": 1,
+              "stroke_type": "open",
+              "pitch_register": "high",
+              "duration_pulses": 1,
+              "dynamics": "f",
+              "pitch_glide": null
+            },
+            {
+              "event_id": "DP-1004-E2",
+              "pulse_position": 3,
+              "stroke_type": "muted",
+              "pitch_register": "mid",
+              "duration_pulses": 1,
+              "dynamics": "mf",
+              "pitch_glide": null
+            },
+            {
+              "event_id": "DP-1004-E3",
+              "pulse_position": 5,
+              "stroke_type": "slap",
+              "pitch_register": "low",
+              "duration_pulses": 1,
+              "dynamics": "mf",
+              "pitch_glide": null
+            },
+            {
+              "event_id": "DP-1004-E4",
+              "pulse_position": 9,
+              "stroke_type": "open",
+              "pitch_register": "glide",
+              "duration_pulses": 2,
+              "dynamics": "f",
+              "pitch_glide": {
+                "start_register": "mid",
+                "end_register": "high",
+                "glide_direction": "ascending",
+                "duration_pulses": 2
+              }
+            }
+          ]
+        },
+        {
+          "layer_id": "DP-1004-L2",
+          "instrument_role": "omele-ako",
+          "pulse_unit": "semiquaver",
+          "metric_cycle_length": 8,
+          "offset_pulses": 0,
+          "stroke_events": [
+            {
+              "event_id": "DP-1004-F1",
+              "pulse_position": 1,
+              "stroke_type": "open",
+              "pitch_register": "low",
+              "duration_pulses": 1,
+              "dynamics": "mp",
+              "pitch_glide": null
+            },
+            {
+              "event_id": "DP-1004-F2",
+              "pulse_position": 5,
+              "stroke_type": "open",
+              "pitch_register": "low",
+              "duration_pulses": 1,
+              "dynamics": "mp",
+              "pitch_glide": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pattern_id": "DP-1005",
+      "title": "Obatala praise (gangan)",
+      "family": "Dundun",
+      "tempo_bpm": 112,
+      "metric_ratio": "3:4",
+      "cultural_annotation": {
+        "orisha_id": null,
+        "ceremony": "Obatala-Worship",
+        "occasion": "palace",
+        "regional_variant": "Oyo",
+        "lineage": "Ayan-Agalu",
+        "source_drummer_id": "Alhaji Adewale Ayinla",
+        "lead_instrument": "gangan",
+        "validation_status": "draft",
+        "recording_uri": "corpus/DP-1005.wav"
+      },
+      "rhythmic_layers": [
+        {
+          "layer_id": "DP-1005-L1",
+          "instrument_role": "gangan",
+          "pulse_unit": "semiquaver",
+          "metric_cycle_length": 12,
+          "offset_pulses": 0,
+          "stroke_events": [
+            {
+              "event_id": "DP-1005-E1",
+              "pulse_position": 1,
+              "stroke_type": "open",
+              "pitch_register": "high",
+              "duration_pulses": 1,
+              "dynamics": "f",
+              "pitch_glide": null
+            },
+            {
+              "event_id": "DP-1005-E2",
+              "pulse_position": 3,
+              "stroke_type": "muted",
+              "pitch_register": "mid",
+              "duration_pulses": 1,
+              "dynamics": "mf",
+              "pitch_glide": null
+            },
+            {
+              "event_id": "DP-1005-E3",
+              "pulse_position": 5,
+              "stroke_type": "slap",
+              "pitch_register": "low",
+              "duration_pulses": 1,
+              "dynamics": "mf",
+              "pitch_glide": null
+            },
+            {
+              "event_id": "DP-1005-E4",
+              "pulse_position": 9,
+              "stroke_type": "open",
+              "pitch_register": "glide",
+              "duration_pulses": 2,
+              "dynamics": "f",
+              "pitch_glide": {
+                "start_register": "mid",
+                "end_register": "high",
+                "glide_direction": "ascending",
+                "duration_pulses": 2
+              }
+            }
+          ]
+        },
+        {
+          "layer_id": "DP-1005-L2",
+          "instrument_role": "kerikeri",
+          "pulse_unit": "semiquaver",
+          "metric_cycle_length": 8,
+          "offset_pulses": 0,
+          "stroke_events": [
+            {
+              "event_id": "DP-1005-F1",
+              "pulse_position": 1,
+              "stroke_type": "open",
+              "pitch_register": "low",
+              "duration_pulses": 1,
+              "dynamics": "mp",
+              "pitch_glide": null
+            },
+            {
+              "event_id": "DP-1005-F2",
+              "pulse_position": 5,
+              "stroke_type": "open",
+              "pitch_register": "low",
+              "duration_pulses": 1,
+              "dynamics": "mp",
+              "pitch_glide": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pattern_id": "DP-1006",
+      "title": "Egungun salute (omele-abo)",
+      "family": "Bata",
+      "tempo_bpm": 116,
+      "metric_ratio": "3:8",
+      "cultural_annotation": {
+        "orisha_id": "Egungun",
+        "ceremony": "Egungun-Masquerade",
+        "occasion": "secular",
+        "regional_variant": "Ogun",
+        "lineage": "Ayan-Bisi",
+        "source_drummer_id": "Bisi Ayanniyi",
+        "lead_instrument": "omele-abo",
+        "validation_status": "master-validated",
+        "recording_uri": "corpus/DP-1006.wav"
+      },
+      "rhythmic_layers": [
+        {
+          "layer_id": "DP-1006-L1",
+          "instrument_role": "omele-abo",
+          "pulse_unit": "semiquaver",
+          "metric_cycle_length": 8,
+          "offset_pulses": 0,
+          "stroke_events": [
+            {
+              "event_id": "DP-1006-E1",
+              "pulse_position": 1,
+              "stroke_type": "open",
+              "pitch_register": "high",
+              "duration_pulses": 1,
+              "dynamics": "f",
+              "pitch_glide": null
+            },
+            {
+              "event_id": "DP-1006-E2",
+              "pulse_position": 3,
+              "stroke_type": "muted",
+              "pitch_register": "mid",
+              "duration_pulses": 1,
+              "dynamics": "mf",
+              "pitch_glide": null
+            },
+            {
+              "event_id": "DP-1006-E3",
+              "pulse_position": 5,
+              "stroke_type": "slap",
+              "pitch_register": "low",
+              "duration_pulses": 1,
+              "dynamics": "mf",
+              "pitch_glide": null
+            },
+            {
+              "event_id": "DP-1006-E4",
+              "pulse_position": 9,
+              "stroke_type": "open",
+              "pitch_register": "glide",
+              "duration_pulses": 2,
+              "dynamics": "f",
+              "pitch_glide": {
+                "start_register": "mid",
+                "end_register": "high",
+                "glide_direction": "ascending",
+                "duration_pulses": 2
+              }
+            }
+          ]
+        },
+        {
+          "layer_id": "DP-1006-L2",
+          "instrument_role": "omele-ako",
+          "pulse_unit": "semiquaver",
+          "metric_cycle_length": 8,
+          "offset_pulses": 0,
+          "stroke_events": [
+            {
+              "event_id": "DP-1006-F1",
+              "pulse_position": 1,
+              "stroke_type": "open",
+              "pitch_register": "low",
+              "duration_pulses": 1,
+              "dynamics": "mp",
+              "pitch_glide": null
+            },
+            {
+              "event_id": "DP-1006-F2",
+              "pulse_position": 5,
+              "stroke_type": "open",
+              "pitch_register": "low",
+              "duration_pulses": 1,
+              "dynamics": "mp",
+              "pitch_glide": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pattern_id": "DP-1007",
+      "title": "Oya salute (iya-ilu)",
+      "family": "Bata",
+      "tempo_bpm": 120,
+      "metric_ratio": "4:12",
+      "cultural_annotation": {
+        "orisha_id": "Oya",
+        "ceremony": "Oya-Rite",
+        "occasion": "festival",
+        "regional_variant": "Ondo",
+        "lineage": "Ayan-Bisi",
+        "source_drummer_id": "Saka Ayandele",
+        "lead_instrument": "iya-ilu",
+        "validation_status": "draft",
+        "recording_uri": "corpus/DP-1007.wav"
+      },
+      "rhythmic_layers": [
+        {
+          "layer_id": "DP-1007-L1",
+          "instrument_role": "iya-ilu",
+          "pulse_unit": "semiquaver",
+          "metric_cycle_length": 12,
+          "offset_pulses": 0,
+          "stroke_events": [
+            {
+              "event_id": "DP-1007-E1",
+              "pulse_position": 1,
+              "stroke_type": "open",
+              "pitch_register": "high",
+              "duration_pulses": 1,
+              "dynamics": "f",
+              "pitch_glide": null
+            },
+            {
+              "event_id": "DP-1007-E2",
+              "pulse_position": 3,
+              "stroke_type": "muted",
+              "pitch_register": "mid",
+              "duration_pulses": 1,
+              "dynamics": "mf",
+              "pitch_glide": null
+            },
+            {
+              "event_id": "DP-1007-E3",
+              "pulse_position": 5,
+              "stroke_type": "slap",
+              "pitch_register": "low",
+              "duration_pulses": 1,
+              "dynamics": "mf",
+              "pitch_glide": null
+            },
+            {
+              "event_id": "DP-1007-E4",
+              "pulse_position": 9,
+              "stroke_type": "open",
+              "pitch_register": "glide",
+              "duration_pulses": 2,
+              "dynamics": "f",
+              "pitch_glide": {
+                "start_register": "mid",
+                "end_register": "high",
+                "glide_direction": "ascending",
+                "duration_pulses": 2
+              }
+            }
+          ]
+        },
+        {
+          "layer_id": "DP-1007-L2",
+          "instrument_role": "omele-ako",
+          "pulse_unit": "semiquaver",
+          "metric_cycle_length": 8,
+          "offset_pulses": 0,
+          "stroke_events": [
+            {
+              "event_id": "DP-1007-F1",
+              "pulse_position": 1,
+              "stroke_type": "open",
+              "pitch_register": "low",
+              "duration_pulses": 1,
+              "dynamics": "mp",
+              "pitch_glide": null
+            },
+            {
+              "event_id": "DP-1007-F2",
+              "pulse_position": 5,
+              "stroke_type": "open",
+              "pitch_register": "low",
+              "duration_pulses": 1,
+              "dynamics": "mp",
+              "pitch_glide": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pattern_id": "DP-1008",
+      "title": "Orunmila praise (gangan)",
+      "family": "Dundun",
+      "tempo_bpm": 124,
+      "metric_ratio": "2:3",
+      "cultural_annotation": {
+        "orisha_id": "Orunmila",
+        "ceremony": "Ifa-Divination",
+        "occasion": "initiation",
+        "regional_variant": "Oyo",
+        "lineage": "Ayan-Agalu",
+        "source_drummer_id": "Rasaki Ayanwale",
+        "lead_instrument": "gangan",
+        "validation_status": "faculty-reviewed",
+        "recording_uri": "corpus/DP-1008.wav"
+      },
+      "rhythmic_layers": [
+        {
+          "layer_id": "DP-1008-L1",
+          "instrument_role": "gangan",
+          "pulse_unit": "semiquaver",
+          "metric_cycle_length": 6,
+          "offset_pulses": 0,
+          "stroke_events": [
+            {
+              "event_id": "DP-1008-E1",
+              "pulse_position": 1,
+              "stroke_type": "open",
+              "pitch_register": "high",
+              "duration_pulses": 1,
+              "dynamics": "f",
+              "pitch_glide": null
+            },
+            {
+              "event_id": "DP-1008-E2",
+              "pulse_position": 3,
+              "stroke_type": "muted",
+              "pitch_register": "mid",
+              "duration_pulses": 1,
+              "dynamics": "mf",
+              "pitch_glide": null
+            },
+            {
+              "event_id": "DP-1008-E3",
+              "pulse_position": 5,
+              "stroke_type": "slap",
+              "pitch_register": "low",
+              "duration_pulses": 1,
+              "dynamics": "mf",
+              "pitch_glide": null
+            },
+            {
+              "event_id": "DP-1008-E4",
+              "pulse_position": 9,
+              "stroke_type": "open",
+              "pitch_register": "glide",
+              "duration_pulses": 2,
+              "dynamics": "f",
+              "pitch_glide": {
+                "start_register": "mid",
+                "end_register": "high",
+                "glide_direction": "ascending",
+                "duration_pulses": 2
+              }
+            }
+          ]
+        },
+        {
+          "layer_id": "DP-1008-L2",
+          "instrument_role": "kerikeri",
+          "pulse_unit": "semiquaver",
+          "metric_cycle_length": 8,
+          "offset_pulses": 0,
+          "stroke_events": [
+            {
+              "event_id": "DP-1008-F1",
+              "pulse_position": 1,
+              "stroke_type": "open",
+              "pitch_register": "low",
+              "duration_pulses": 1,
+              "dynamics": "mp",
+              "pitch_glide": null
+            },
+            {
+              "event_id": "DP-1008-F2",
+              "pulse_position": 5,
+              "stroke_type": "open",
+              "pitch_register": "low",
+              "duration_pulses": 1,
+              "dynamics": "mp",
+              "pitch_glide": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pattern_id": "DP-1009",
+      "title": "Eshu praise (gudugudu)",
+      "family": "Dundun",
+      "tempo_bpm": 128,
+      "metric_ratio": "12:8",
+      "cultural_annotation": {
+        "orisha_id": null,
+        "ceremony": "Eshu-Invocation",
+        "occasion": "funeral",
+        "regional_variant": "Lagos",
+        "lineage": "Ayan-Agalu",
+        "source_drummer_id": "Alhaji Adewale Ayinla",
+        "lead_instrument": "gudugudu",
+        "validation_status": "draft",
+        "recording_uri": "corpus/DP-1009.wav"
+      },
+      "rhythmic_layers": [
+        {
+          "layer_id": "DP-1009-L1",
+          "instrument_role": "gudugudu",
+          "pulse_unit": "semiquaver",
+          "metric_cycle_length": 12,
+          "offset_pulses": 0,
+          "stroke_events": [
+            {
+              "event_id": "DP-1009-E1",
+              "pulse_position": 1,
+              "stroke_type": "open",
+              "pitch_register": "high",
+              "duration_pulses": 1,
+              "dynamics": "f",
+              "pitch_glide": null
+            },
+            {
+              "event_id": "DP-1009-E2",
+              "pulse_position": 3,
+              "stroke_type": "muted",
+              "pitch_register": "mid",
+              "duration_pulses": 1,
+              "dynamics": "mf",
+              "pitch_glide": null
+            },
+            {
+              "event_id": "DP-1009-E3",
+              "pulse_position": 5,
+              "stroke_type": "slap",
+              "pitch_register": "low",
+              "duration_pulses": 1,
+              "dynamics": "mf",
+              "pitch_glide": null
+            },
+            {
+              "event_id": "DP-1009-E4",
+              "pulse_position": 9,
+              "stroke_type": "open",
+              "pitch_register": "glide",
+              "duration_pulses": 2,
+              "dynamics": "f",
+              "pitch_glide": {
+                "start_register": "mid",
+                "end_register": "high",
+                "glide_direction": "ascending",
+                "duration_pulses": 2
+              }
+            }
+          ]
+        },
+        {
+          "layer_id": "DP-1009-L2",
+          "instrument_role": "kerikeri",
+          "pulse_unit": "semiquaver",
+          "metric_cycle_length": 8,
+          "offset_pulses": 0,
+          "stroke_events": [
+            {
+              "event_id": "DP-1009-F1",
+              "pulse_position": 1,
+              "stroke_type": "open",
+              "pitch_register": "low",
+              "duration_pulses": 1,
+              "dynamics": "mp",
+              "pitch_glide": null
+            },
+            {
+              "event_id": "DP-1009-F2",
+              "pulse_position": 5,
+              "stroke_type": "open",
+              "pitch_register": "low",
+              "duration_pulses": 1,
+              "dynamics": "mp",
+              "pitch_glide": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pattern_id": "DP-1010",
+      "title": "Sango salute (omele-abo)",
+      "family": "Bata",
+      "tempo_bpm": 132,
+      "metric_ratio": "3:4",
+      "cultural_annotation": {
+        "orisha_id": "Sango",
+        "ceremony": "Sango-Worship",
+        "occasion": "naming",
+        "regional_variant": "Osun",
+        "lineage": "Ayan-Bisi",
+        "source_drummer_id": "Bisi Ayanniyi",
+        "lead_instrument": "omele-abo",
+        "validation_status": "faculty-reviewed",
+        "recording_uri": "corpus/DP-1010.wav"
+      },
+      "rhythmic_layers": [
+        {
+          "layer_id": "DP-1010-L1",
+          "instrument_role": "omele-abo",
+          "pulse_unit": "semiquaver",
+          "metric_cycle_length": 12,
+          "offset_pulses": 0,
+          "stroke_events": [
+            {
+              "event_id": "DP-1010-E1",
+              "pulse_position": 1,
+              "stroke_type": "open",
+              "pitch_register": "high",
+              "duration_pulses": 1,
+              "dynamics": "f",
+              "pitch_glide": null
+            },
+            {
+              "event_id": "DP-1010-E2",
+              "pulse_position": 3,
+              "stroke_type": "muted",
+              "pitch_register": "mid",
+              "duration_pulses": 1,
+              "dynamics": "mf",
+              "pitch_glide": null
+            },
+            {
+              "event_id": "DP-1010-E3",
+              "pulse_position": 5,
+              "stroke_type": "slap",
+              "pitch_register": "low",
+              "duration_pulses": 1,
+              "dynamics": "mf",
+              "pitch_glide": null
+            },
+            {
+              "event_id": "DP-1010-E4",
+              "pulse_position": 9,
+              "stroke_type": "open",
+              "pitch_register": "glide",
+              "duration_pulses": 2,
+              "dynamics": "f",
+              "pitch_glide": {
+                "start_register": "mid",
+                "end_register": "high",
+                "glide_direction": "ascending",
+                "duration_pulses": 2
+              }
+            }
+          ]
+        },
+        {
+          "layer_id": "DP-1010-L2",
+          "instrument_role": "omele-ako",
+          "pulse_unit": "semiquaver",
+          "metric_cycle_length": 8,
+          "offset_pulses": 0,
+          "stroke_events": [
+            {
+              "event_id": "DP-1010-F1",
+              "pulse_position": 1,
+              "stroke_type": "open",
+              "pitch_register": "low",
+              "duration_pulses": 1,
+              "dynamics": "mp",
+              "pitch_glide": null
+            },
+            {
+              "event_id": "DP-1010-F2",
+              "pulse_position": 5,
+              "stroke_type": "open",
+              "pitch_register": "low",
+              "duration_pulses": 1,
+              "dynamics": "mp",
+              "pitch_glide": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pattern_id": "DP-1011",
+      "title": "Ogun praise (gangan)",
+      "family": "Dundun",
+      "tempo_bpm": 136,
+      "metric_ratio": "3:8",
+      "cultural_annotation": {
+        "orisha_id": "Ogun",
+        "ceremony": "Ogun-Festival",
+        "occasion": "palace",
+        "regional_variant": "Ondo",
+        "lineage": "Ayan-Bisi",
+        "source_drummer_id": "Saka Ayandele",
+        "lead_instrument": "gangan",
+        "validation_status": "master-validated",
+        "recording_uri": "corpus/DP-1011.wav"
+      },
+      "rhythmic_layers": [
+        {
+          "layer_id": "DP-1011-L1",
+          "instrument_role": "gangan",
+          "pulse_unit": "semiquaver",
+          "metric_cycle_length": 8,
+          "offset_pulses": 0,
+          "stroke_events": [
+            {
+              "event_id": "DP-1011-E1",
+              "pulse_position": 1,
+              "stroke_type": "open",
+              "pitch_register": "high",
+              "duration_pulses": 1,
+              "dynamics": "f",
+              "pitch_glide": null
+            },
+            {
+              "event_id": "DP-1011-E2",
+              "pulse_position": 3,
+              "stroke_type": "muted",
+              "pitch_register": "mid",
+              "duration_pulses": 1,
+              "dynamics": "mf",
+              "pitch_glide": null
+            },
+            {
+              "event_id": "DP-1011-E3",
+              "pulse_position": 5,
+              "stroke_type": "slap",
+              "pitch_register": "low",
+              "duration_pulses": 1,
+              "dynamics": "mf",
+              "pitch_glide": null
+            },
+            {
+              "event_id": "DP-1011-E4",
+              "pulse_position": 9,
+              "stroke_type": "open",
+              "pitch_register": "glide",
+              "duration_pulses": 2,
+              "dynamics": "f",
+              "pitch_glide": {
+                "start_register": "mid",
+                "end_register": "high",
+                "glide_direction": "ascending",
+                "duration_pulses": 2
+              }
+            }
+          ]
+        },
+        {
+          "layer_id": "DP-1011-L2",
+          "instrument_role": "kerikeri",
+          "pulse_unit": "semiquaver",
+          "metric_cycle_length": 8,
+          "offset_pulses": 0,
+          "stroke_events": [
+            {
+              "event_id": "DP-1011-F1",
+              "pulse_position": 1,
+              "stroke_type": "open",
+              "pitch_register": "low",
+              "duration_pulses": 1,
+              "dynamics": "mp",
+              "pitch_glide": null
+            },
+            {
+              "event_id": "DP-1011-F2",
+              "pulse_position": 5,
+              "stroke_type": "open",
+              "pitch_register": "low",
+              "duration_pulses": 1,
+              "dynamics": "mp",
+              "pitch_glide": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pattern_id": "DP-1012",
+      "title": "Osun salute (omele-abo)",
+      "family": "Bata",
+      "tempo_bpm": 140,
+      "metric_ratio": "4:12",
+      "cultural_annotation": {
+        "orisha_id": "Osun",
+        "ceremony": "Osun-Festival",
+        "occasion": "secular",
+        "regional_variant": "Osun",
+        "lineage": "Ayan-Agalu",
+        "source_drummer_id": "Rasaki Ayanwale",
+        "lead_instrument": "omele-abo",
+        "validation_status": "faculty-reviewed",
+        "recording_uri": "corpus/DP-1012.wav"
+      },
+      "rhythmic_layers": [
+        {
+          "layer_id": "DP-1012-L1",
+          "instrument_role": "omele-abo",
+          "pulse_unit": "semiquaver",
+          "metric_cycle_length": 12,
+          "offset_pulses": 0,
+          "stroke_events": [
+            {
+              "event_id": "DP-1012-E1",
+              "pulse_position": 1,
+              "stroke_type": "open",
+              "pitch_register": "high",
+              "duration_pulses": 1,
+              "dynamics": "f",
+              "pitch_glide": null
+            },
+            {
+              "event_id": "DP-1012-E2",
+              "pulse_position": 3,
+              "stroke_type": "muted",
+              "pitch_register": "mid",
+              "duration_pulses": 1,
+              "dynamics": "mf",
+              "pitch_glide": null
+            },
+            {
+              "event_id": "DP-1012-E3",
+              "pulse_position": 5,
+              "stroke_type": "slap",
+              "pitch_register": "low",
+              "duration_pulses": 1,
+              "dynamics": "mf",
+              "pitch_glide": null
+            },
+            {
+              "event_id": "DP-1012-E4",
+              "pulse_position": 9,
+              "stroke_type": "open",
+              "pitch_register": "glide",
+              "duration_pulses": 2,
+              "dynamics": "f",
+              "pitch_glide": {
+                "start_register": "mid",
+                "end_register": "high",
+                "glide_direction": "ascending",
+                "duration_pulses": 2
+              }
+            }
+          ]
+        },
+        {
+          "layer_id": "DP-1012-L2",
+          "instrument_role": "omele-ako",
+          "pulse_unit": "semiquaver",
+          "metric_cycle_length": 8,
+          "offset_pulses": 0,
+          "stroke_events": [
+            {
+              "event_id": "DP-1012-F1",
+              "pulse_position": 1,
+              "stroke_type": "open",
+              "pitch_register": "low",
+              "duration_pulses": 1,
+              "dynamics": "mp",
+              "pitch_glide": null
+            },
+            {
+              "event_id": "DP-1012-F2",
+              "pulse_position": 5,
+              "stroke_type": "open",
+              "pitch_register": "low",
+              "duration_pulses": 1,
+              "dynamics": "mp",
+              "pitch_glide": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pattern_id": "DP-1013",
+      "title": "Yemoja salute (iya-ilu)",
+      "family": "Bata",
+      "tempo_bpm": 144,
+      "metric_ratio": "2:3",
+      "cultural_annotation": {
+        "orisha_id": null,
+        "ceremony": "Yemoja-Rite",
+        "occasion": "festival",
+        "regional_variant": "Lagos",
+        "lineage": "Ayan-Agalu",
+        "source_drummer_id": "Alhaji Adewale Ayinla",
+        "lead_instrument": "iya-ilu",
+        "validation_status": "draft",
+        "recording_uri": "corpus/DP-1013.wav"
+      },
+      "rhythmic_layers": [
+        {
+          "layer_id": "DP-1013-L1",
+          "instrument_role": "iya-ilu",
+          "pulse_unit": "semiquaver",
+          "metric_cycle_length": 6,
+          "offset_pulses": 0,
+          "stroke_events": [
+            {
+              "event_id": "DP-1013-E1",
+              "pulse_position": 1,
+              "stroke_type": "open",
+              "pitch_register": "high",
+              "duration_pulses": 1,
+              "dynamics": "f",
+              "pitch_glide": null
+            },
+            {
+              "event_id": "DP-1013-E2",
+              "pulse_position": 3,
+              "stroke_type": "muted",
+              "pitch_register": "mid",
+              "duration_pulses": 1,
+              "dynamics": "mf",
+              "pitch_glide": null
+            },
+            {
+              "event_id": "DP-1013-E3",
+              "pulse_position": 5,
+              "stroke_type": "slap",
+              "pitch_register": "low",
+              "duration_pulses": 1,
+              "dynamics": "mf",
+              "pitch_glide": null
+            },
+            {
+              "event_id": "DP-1013-E4",
+              "pulse_position": 9,
+              "stroke_type": "open",
+              "pitch_register": "glide",
+              "duration_pulses": 2,
+              "dynamics": "f",
+              "pitch_glide": {
+                "start_register": "mid",
+                "end_register": "high",
+                "glide_direction": "ascending",
+                "duration_pulses": 2
+              }
+            }
+          ]
+        },
+        {
+          "layer_id": "DP-1013-L2",
+          "instrument_role": "omele-ako",
+          "pulse_unit": "semiquaver",
+          "metric_cycle_length": 8,
+          "offset_pulses": 0,
+          "stroke_events": [
+            {
+              "event_id": "DP-1013-F1",
+              "pulse_position": 1,
+              "stroke_type": "open",
+              "pitch_register": "low",
+              "duration_pulses": 1,
+              "dynamics": "mp",
+              "pitch_glide": null
+            },
+            {
+              "event_id": "DP-1013-F2",
+              "pulse_position": 5,
+              "stroke_type": "open",
+              "pitch_register": "low",
+              "duration_pulses": 1,
+              "dynamics": "mp",
+              "pitch_glide": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pattern_id": "DP-1014",
+      "title": "Obatala praise (gangan)",
+      "family": "Dundun",
+      "tempo_bpm": 148,
+      "metric_ratio": "12:8",
+      "cultural_annotation": {
+        "orisha_id": "Obatala",
+        "ceremony": "Obatala-Worship",
+        "occasion": "initiation",
+        "regional_variant": "Ekiti",
+        "lineage": "Ayan-Bisi",
+        "source_drummer_id": "Bisi Ayanniyi",
+        "lead_instrument": "gangan",
+        "validation_status": "faculty-reviewed",
+        "recording_uri": "corpus/DP-1014.wav"
+      },
+      "rhythmic_layers": [
+        {
+          "layer_id": "DP-1014-L1",
+          "instrument_role": "gangan",
+          "pulse_unit": "semiquaver",
+          "metric_cycle_length": 12,
+          "offset_pulses": 0,
+          "stroke_events": [
+            {
+              "event_id": "DP-1014-E1",
+              "pulse_position": 1,
+              "stroke_type": "open",
+              "pitch_register": "high",
+              "duration_pulses": 1,
+              "dynamics": "f",
+              "pitch_glide": null
+            },
+            {
+              "event_id": "DP-1014-E2",
+              "pulse_position": 3,
+              "stroke_type": "muted",
+              "pitch_register": "mid",
+              "duration_pulses": 1,
+              "dynamics": "mf",
+              "pitch_glide": null
+            },
+            {
+              "event_id": "DP-1014-E3",
+              "pulse_position": 5,
+              "stroke_type": "slap",
+              "pitch_register": "low",
+              "duration_pulses": 1,
+              "dynamics": "mf",
+              "pitch_glide": null
+            },
+            {
+              "event_id": "DP-1014-E4",
+              "pulse_position": 9,
+              "stroke_type": "open",
+              "pitch_register": "glide",
+              "duration_pulses": 2,
+              "dynamics": "f",
+              "pitch_glide": {
+                "start_register": "mid",
+                "end_register": "high",
+                "glide_direction": "ascending",
+                "duration_pulses": 2
+              }
+            }
+          ]
+        },
+        {
+          "layer_id": "DP-1014-L2",
+          "instrument_role": "kerikeri",
+          "pulse_unit": "semiquaver",
+          "metric_cycle_length": 8,
+          "offset_pulses": 0,
+          "stroke_events": [
+            {
+              "event_id": "DP-1014-F1",
+              "pulse_position": 1,
+              "stroke_type": "open",
+              "pitch_register": "low",
+              "duration_pulses": 1,
+              "dynamics": "mp",
+              "pitch_glide": null
+            },
+            {
+              "event_id": "DP-1014-F2",
+              "pulse_position": 5,
+              "stroke_type": "open",
+              "pitch_register": "low",
+              "duration_pulses": 1,
+              "dynamics": "mp",
+              "pitch_glide": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pattern_id": "DP-1015",
+      "title": "Egungun salute (iya-ilu)",
+      "family": "Bata",
+      "tempo_bpm": 152,
+      "metric_ratio": "3:4",
+      "cultural_annotation": {
+        "orisha_id": "Egungun",
+        "ceremony": "Egungun-Masquerade",
+        "occasion": "funeral",
+        "regional_variant": "Oyo",
+        "lineage": "Ayan-Bisi",
+        "source_drummer_id": "Saka Ayandele",
+        "lead_instrument": "iya-ilu",
+        "validation_status": "draft",
+        "recording_uri": "corpus/DP-1015.wav"
+      },
+      "rhythmic_layers": [
+        {
+          "layer_id": "DP-1015-L1",
+          "instrument_role": "iya-ilu",
+          "pulse_unit": "semiquaver",
+          "metric_cycle_length": 12,
+          "offset_pulses": 0,
+          "stroke_events": [
+            {
+              "event_id": "DP-1015-E1",
+              "pulse_position": 1,
+              "stroke_type": "open",
+              "pitch_register": "high",
+              "duration_pulses": 1,
+              "dynamics": "f",
+              "pitch_glide": null
+            },
+            {
+              "event_id": "DP-1015-E2",
+              "pulse_position": 3,
+              "stroke_type": "muted",
+              "pitch_register": "mid",
+              "duration_pulses": 1,
+              "dynamics": "mf",
+              "pitch_glide": null
+            },
+            {
+              "event_id": "DP-1015-E3",
+              "pulse_position": 5,
+              "stroke_type": "slap",
+              "pitch_register": "low",
+              "duration_pulses": 1,
+              "dynamics": "mf",
+              "pitch_glide": null
+            },
+            {
+              "event_id": "DP-1015-E4",
+              "pulse_position": 9,
+              "stroke_type": "open",
+              "pitch_register": "glide",
+              "duration_pulses": 2,
+              "dynamics": "f",
+              "pitch_glide": {
+                "start_register": "mid",
+                "end_register": "high",
+                "glide_direction": "ascending",
+                "duration_pulses": 2
+              }
+            }
+          ]
+        },
+        {
+          "layer_id": "DP-1015-L2",
+          "instrument_role": "omele-ako",
+          "pulse_unit": "semiquaver",
+          "metric_cycle_length": 8,
+          "offset_pulses": 0,
+          "stroke_events": [
+            {
+              "event_id": "DP-1015-F1",
+              "pulse_position": 1,
+              "stroke_type": "open",
+              "pitch_register": "low",
+              "duration_pulses": 1,
+              "dynamics": "mp",
+              "pitch_glide": null
+            },
+            {
+              "event_id": "DP-1015-F2",
+              "pulse_position": 5,
+              "stroke_type": "open",
+              "pitch_register": "low",
+              "duration_pulses": 1,
+              "dynamics": "mp",
+              "pitch_glide": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pattern_id": "DP-1016",
+      "title": "Oya salute (omele-abo)",
+      "family": "Bata",
+      "tempo_bpm": 96,
+      "metric_ratio": "3:8",
+      "cultural_annotation": {
+        "orisha_id": "Oya",
+        "ceremony": "Oya-Rite",
+        "occasion": "naming",
+        "regional_variant": "Ondo",
+        "lineage": "Ayan-Agalu",
+        "source_drummer_id": "Rasaki Ayanwale",
+        "lead_instrument": "omele-abo",
+        "validation_status": "master-validated",
+        "recording_uri": "corpus/DP-1016.wav"
+      },
+      "rhythmic_layers": [
+        {
+          "layer_id": "DP-1016-L1",
+          "instrument_role": "omele-abo",
+          "pulse_unit": "semiquaver",
+          "metric_cycle_length": 8,
+          "offset_pulses": 0,
+          "stroke_events": [
+            {
+              "event_id": "DP-1016-E1",
+              "pulse_position": 1,
+              "stroke_type": "open",
+              "pitch_register": "high",
+              "duration_pulses": 1,
+              "dynamics": "f",
+              "pitch_glide": null
+            },
+            {
+              "event_id": "DP-1016-E2",
+              "pulse_position": 3,
+              "stroke_type": "muted",
+              "pitch_register": "mid",
+              "duration_pulses": 1,
+              "dynamics": "mf",
+              "pitch_glide": null
+            },
+            {
+              "event_id": "DP-1016-E3",
+              "pulse_position": 5,
+              "stroke_type": "slap",
+              "pitch_register": "low",
+              "duration_pulses": 1,
+              "dynamics": "mf",
+              "pitch_glide": null
+            },
+            {
+              "event_id": "DP-1016-E4",
+              "pulse_position": 9,
+              "stroke_type": "open",
+              "pitch_register": "glide",
+              "duration_pulses": 2,
+              "dynamics": "f",
+              "pitch_glide": {
+                "start_register": "mid",
+                "end_register": "high",
+                "glide_direction": "ascending",
+                "duration_pulses": 2
+              }
+            }
+          ]
+        },
+        {
+          "layer_id": "DP-1016-L2",
+          "instrument_role": "omele-ako",
+          "pulse_unit": "semiquaver",
+          "metric_cycle_length": 8,
+          "offset_pulses": 0,
+          "stroke_events": [
+            {
+              "event_id": "DP-1016-F1",
+              "pulse_position": 1,
+              "stroke_type": "open",
+              "pitch_register": "low",
+              "duration_pulses": 1,
+              "dynamics": "mp",
+              "pitch_glide": null
+            },
+            {
+              "event_id": "DP-1016-F2",
+              "pulse_position": 5,
+              "stroke_type": "open",
+              "pitch_register": "low",
+              "duration_pulses": 1,
+              "dynamics": "mp",
+              "pitch_glide": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pattern_id": "DP-1017",
+      "title": "Orunmila praise (gangan)",
+      "family": "Dundun",
+      "tempo_bpm": 100,
+      "metric_ratio": "4:12",
+      "cultural_annotation": {
+        "orisha_id": null,
+        "ceremony": "Ifa-Divination",
+        "occasion": "palace",
+        "regional_variant": "Osun",
+        "lineage": "Ayan-Agalu",
+        "source_drummer_id": "Alhaji Adewale Ayinla",
+        "lead_instrument": "gangan",
+        "validation_status": "draft",
+        "recording_uri": "corpus/DP-1017.wav"
+      },
+      "rhythmic_layers": [
+        {
+          "layer_id": "DP-1017-L1",
+          "instrument_role": "gangan",
+          "pulse_unit": "semiquaver",
+          "metric_cycle_length": 12,
+          "offset_pulses": 0,
+          "stroke_events": [
+            {
+              "event_id": "DP-1017-E1",
+              "pulse_position": 1,
+              "stroke_type": "open",
+              "pitch_register": "high",
+              "duration_pulses": 1,
+              "dynamics": "f",
+              "pitch_glide": null
+            },
+            {
+              "event_id": "DP-1017-E2",
+              "pulse_position": 3,
+              "stroke_type": "muted",
+              "pitch_register": "mid",
+              "duration_pulses": 1,
+              "dynamics": "mf",
+              "pitch_glide": null
+            },
+            {
+              "event_id": "DP-1017-E3",
+              "pulse_position": 5,
+              "stroke_type": "slap",
+              "pitch_register": "low",
+              "duration_pulses": 1,
+              "dynamics": "mf",
+              "pitch_glide": null
+            },
+            {
+              "event_id": "DP-1017-E4",
+              "pulse_position": 9,
+              "stroke_type": "open",
+              "pitch_register": "glide",
+              "duration_pulses": 2,
+              "dynamics": "f",
+              "pitch_glide": {
+                "start_register": "mid",
+                "end_register": "high",
+                "glide_direction": "ascending",
+                "duration_pulses": 2
+              }
+            }
+          ]
+        },
+        {
+          "layer_id": "DP-1017-L2",
+          "instrument_role": "kerikeri",
+          "pulse_unit": "semiquaver",
+          "metric_cycle_length": 8,
+          "offset_pulses": 0,
+          "stroke_events": [
+            {
+              "event_id": "DP-1017-F1",
+              "pulse_position": 1,
+              "stroke_type": "open",
+              "pitch_register": "low",
+              "duration_pulses": 1,
+              "dynamics": "mp",
+              "pitch_glide": null
+            },
+            {
+              "event_id": "DP-1017-F2",
+              "pulse_position": 5,
+              "stroke_type": "open",
+              "pitch_register": "low",
+              "duration_pulses": 1,
+              "dynamics": "mp",
+              "pitch_glide": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pattern_id": "DP-1018",
+      "title": "Eshu praise (gudugudu)",
+      "family": "Dundun",
+      "tempo_bpm": 104,
+      "metric_ratio": "2:3",
+      "cultural_annotation": {
+        "orisha_id": "Eshu",
+        "ceremony": "Eshu-Invocation",
+        "occasion": "secular",
+        "regional_variant": "Lagos",
+        "lineage": "Ayan-Bisi",
+        "source_drummer_id": "Bisi Ayanniyi",
+        "lead_instrument": "gudugudu",
+        "validation_status": "faculty-reviewed",
+        "recording_uri": "corpus/DP-1018.wav"
+      },
+      "rhythmic_layers": [
+        {
+          "layer_id": "DP-1018-L1",
+          "instrument_role": "gudugudu",
+          "pulse_unit": "semiquaver",
+          "metric_cycle_length": 6,
+          "offset_pulses": 0,
+          "stroke_events": [
+            {
+              "event_id": "DP-1018-E1",
+              "pulse_position": 1,
+              "stroke_type": "open",
+              "pitch_register": "high",
+              "duration_pulses": 1,
+              "dynamics": "f",
+              "pitch_glide": null
+            },
+            {
+              "event_id": "DP-1018-E2",
+              "pulse_position": 3,
+              "stroke_type": "muted",
+              "pitch_register": "mid",
+              "duration_pulses": 1,
+              "dynamics": "mf",
+              "pitch_glide": null
+            },
+            {
+              "event_id": "DP-1018-E3",
+              "pulse_position": 5,
+              "stroke_type": "slap",
+              "pitch_register": "low",
+              "duration_pulses": 1,
+              "dynamics": "mf",
+              "pitch_glide": null
+            },
+            {
+              "event_id": "DP-1018-E4",
+              "pulse_position": 9,
+              "stroke_type": "open",
+              "pitch_register": "glide",
+              "duration_pulses": 2,
+              "dynamics": "f",
+              "pitch_glide": {
+                "start_register": "mid",
+                "end_register": "high",
+                "glide_direction": "ascending",
+                "duration_pulses": 2
+              }
+            }
+          ]
+        },
+        {
+          "layer_id": "DP-1018-L2",
+          "instrument_role": "kerikeri",
+          "pulse_unit": "semiquaver",
+          "metric_cycle_length": 8,
+          "offset_pulses": 0,
+          "stroke_events": [
+            {
+              "event_id": "DP-1018-F1",
+              "pulse_position": 1,
+              "stroke_type": "open",
+              "pitch_register": "low",
+              "duration_pulses": 1,
+              "dynamics": "mp",
+              "pitch_glide": null
+            },
+            {
+              "event_id": "DP-1018-F2",
+              "pulse_position": 5,
+              "stroke_type": "open",
+              "pitch_register": "low",
+              "duration_pulses": 1,
+              "dynamics": "mp",
+              "pitch_glide": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pattern_id": "DP-1019",
+      "title": "Sango salute (iya-ilu)",
+      "family": "Bata",
+      "tempo_bpm": 108,
+      "metric_ratio": "12:8",
+      "cultural_annotation": {
+        "orisha_id": "Sango",
+        "ceremony": "Sango-Worship",
+        "occasion": "festival",
+        "regional_variant": "Oyo",
+        "lineage": "Ayan-Bisi",
+        "source_drummer_id": "Saka Ayandele",
+        "lead_instrument": "iya-ilu",
+        "validation_status": "draft",
+        "recording_uri": "corpus/DP-1019.wav"
+      },
+      "rhythmic_layers": [
+        {
+          "layer_id": "DP-1019-L1",
+          "instrument_role": "iya-ilu",
+          "pulse_unit": "semiquaver",
+          "metric_cycle_length": 12,
+          "offset_pulses": 0,
+          "stroke_events": [
+            {
+              "event_id": "DP-1019-E1",
+              "pulse_position": 1,
+              "stroke_type": "open",
+              "pitch_register": "high",
+              "duration_pulses": 1,
+              "dynamics": "f",
+              "pitch_glide": null
+            },
+            {
+              "event_id": "DP-1019-E2",
+              "pulse_position": 3,
+              "stroke_type": "muted",
+              "pitch_register": "mid",
+              "duration_pulses": 1,
+              "dynamics": "mf",
+              "pitch_glide": null
+            },
+            {
+              "event_id": "DP-1019-E3",
+              "pulse_position": 5,
+              "stroke_type": "slap",
+              "pitch_register": "low",
+              "duration_pulses": 1,
+              "dynamics": "mf",
+              "pitch_glide": null
+            },
+            {
+              "event_id": "DP-1019-E4",
+              "pulse_position": 9,
+              "stroke_type": "open",
+              "pitch_register": "glide",
+              "duration_pulses": 2,
+              "dynamics": "f",
+              "pitch_glide": {
+                "start_register": "mid",
+                "end_register": "high",
+                "glide_direction": "ascending",
+                "duration_pulses": 2
+              }
+            }
+          ]
+        },
+        {
+          "layer_id": "DP-1019-L2",
+          "instrument_role": "omele-ako",
+          "pulse_unit": "semiquaver",
+          "metric_cycle_length": 8,
+          "offset_pulses": 0,
+          "stroke_events": [
+            {
+              "event_id": "DP-1019-F1",
+              "pulse_position": 1,
+              "stroke_type": "open",
+              "pitch_register": "low",
+              "duration_pulses": 1,
+              "dynamics": "mp",
+              "pitch_glide": null
+            },
+            {
+              "event_id": "DP-1019-F2",
+              "pulse_position": 5,
+              "stroke_type": "open",
+              "pitch_register": "low",
+              "duration_pulses": 1,
+              "dynamics": "mp",
+              "pitch_glide": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pattern_id": "DP-1020",
+      "title": "Ogun praise (gangan)",
+      "family": "Dundun",
+      "tempo_bpm": 112,
+      "metric_ratio": "3:4",
+      "cultural_annotation": {
+        "orisha_id": "Ogun",
+        "ceremony": "Ogun-Festival",
+        "occasion": "initiation",
+        "regional_variant": "Ekiti",
+        "lineage": "Ayan-Agalu",
+        "source_drummer_id": "Rasaki Ayanwale",
+        "lead_instrument": "gangan",
+        "validation_status": "faculty-reviewed",
+        "recording_uri": "corpus/DP-1020.wav"
+      },
+      "rhythmic_layers": [
+        {
+          "layer_id": "DP-1020-L1",
+          "instrument_role": "gangan",
+          "pulse_unit": "semiquaver",
+          "metric_cycle_length": 12,
+          "offset_pulses": 0,
+          "stroke_events": [
+            {
+              "event_id": "DP-1020-E1",
+              "pulse_position": 1,
+              "stroke_type": "open",
+              "pitch_register": "high",
+              "duration_pulses": 1,
+              "dynamics": "f",
+              "pitch_glide": null
+            },
+            {
+              "event_id": "DP-1020-E2",
+              "pulse_position": 3,
+              "stroke_type": "muted",
+              "pitch_register": "mid",
+              "duration_pulses": 1,
+              "dynamics": "mf",
+              "pitch_glide": null
+            },
+            {
+              "event_id": "DP-1020-E3",
+              "pulse_position": 5,
+              "stroke_type": "slap",
+              "pitch_register": "low",
+              "duration_pulses": 1,
+              "dynamics": "mf",
+              "pitch_glide": null
+            },
+            {
+              "event_id": "DP-1020-E4",
+              "pulse_position": 9,
+              "stroke_type": "open",
+              "pitch_register": "glide",
+              "duration_pulses": 2,
+              "dynamics": "f",
+              "pitch_glide": {
+                "start_register": "mid",
+                "end_register": "high",
+                "glide_direction": "ascending",
+                "duration_pulses": 2
+              }
+            }
+          ]
+        },
+        {
+          "layer_id": "DP-1020-L2",
+          "instrument_role": "kerikeri",
+          "pulse_unit": "semiquaver",
+          "metric_cycle_length": 8,
+          "offset_pulses": 0,
+          "stroke_events": [
+            {
+              "event_id": "DP-1020-F1",
+              "pulse_position": 1,
+              "stroke_type": "open",
+              "pitch_register": "low",
+              "duration_pulses": 1,
+              "dynamics": "mp",
+              "pitch_glide": null
+            },
+            {
+              "event_id": "DP-1020-F2",
+              "pulse_position": 5,
+              "stroke_type": "open",
+              "pitch_register": "low",
+              "duration_pulses": 1,
+              "dynamics": "mp",
+              "pitch_glide": null
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
