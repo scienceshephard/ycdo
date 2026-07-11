@@ -1,0 +1,37 @@
+@prefix :       <#> .
+@prefix fuseki: <http://jena.apache.org/fuseki#> .
+@prefix rdf:    <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs:   <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix ja:     <http://jena.hpl.hp.com/2005/11/Assembler#> .
+
+:service a fuseki:Service ;
+    fuseki:name "ycdo" ;
+    fuseki:endpoint [ fuseki:operation fuseki:query ] ;
+    fuseki:endpoint [ fuseki:operation fuseki:query ; fuseki:name "sparql" ] ;
+    fuseki:dataset :dataset .
+
+# The same data without inference. Querying this service instead of /ycdo is
+# the "reasoner off" condition: the keyword baseline in the evaluation, and the
+# asserted-only side of the UI's ontology-expansion toggle.
+:serviceBase a fuseki:Service ;
+    fuseki:name "ycdo-base" ;
+    fuseki:endpoint [ fuseki:operation fuseki:query ] ;
+    fuseki:endpoint [ fuseki:operation fuseki:query ; fuseki:name "sparql" ] ;
+    fuseki:dataset :baseDataset .
+
+:dataset a ja:RDFDataset ;
+    ja:defaultGraph :inferenceModel .
+
+:baseDataset a ja:RDFDataset ;
+    ja:defaultGraph :baseModel .
+
+:inferenceModel a ja:InfModel ;
+    ja:baseModel :baseModel ;
+    ja:reasoner [
+        ja:reasonerURL <http://jena.hpl.hp.com/2003/GenericRuleReasoner> ;
+        ja:rulesFrom <file:ycdo.rules>
+    ] .
+
+:baseModel a ja:MemoryModel ;
+    ja:content [ ja:externalContent <file:../ontology/ycdo.ttl> ] ;
+    ja:content [ ja:externalContent <file:../data/corpus.ttl> ] .

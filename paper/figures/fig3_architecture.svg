@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1700" height="1000" viewBox="0 0 1700 1000">
+  <defs>
+    <marker id="a3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#334155"/>
+    </marker>
+  </defs>
+  <style>
+    .layer  { font:bold 24px 'DejaVu Sans'; fill:#0f172a; }
+    .comp   { font:bold 18px 'DejaVu Sans'; fill:#0f172a; }
+    .detail { font:15px 'DejaVu Sans'; fill:#334155; }
+    .flow   { font:italic 16px 'DejaVu Sans'; fill:#334155; }
+  </style>
+  <rect width="1700" height="1000" fill="white"/>
+
+  <!-- ===================== PRESENTATION LAYER ===================== -->
+  <rect x="40" y="30" width="1180" height="150" rx="12" fill="#eff6ff" stroke="#1d4ed8" stroke-width="3"/>
+  <text class="layer" x="70" y="70">Presentation layer &#8212; React single-page interface</text>
+  <g>
+    <rect x="70"  y="95" width="200" height="60" rx="8" fill="white" stroke="#1d4ed8" stroke-width="2"/>
+    <text class="comp" x="170" y="122" text-anchor="middle">Faceted search</text>
+    <text class="detail" x="170" y="144" text-anchor="middle">expansion toggle</text>
+    <rect x="290" y="95" width="200" height="60" rx="8" fill="white" stroke="#1d4ed8" stroke-width="2"/>
+    <text class="comp" x="390" y="122" text-anchor="middle">Pattern detail</text>
+    <text class="detail" x="390" y="144" text-anchor="middle">triples + instance graph</text>
+    <rect x="510" y="95" width="200" height="60" rx="8" fill="white" stroke="#1d4ed8" stroke-width="2"/>
+    <text class="comp" x="610" y="122" text-anchor="middle">SPARQL console</text>
+    <text class="detail" x="610" y="144" text-anchor="middle">live endpoint</text>
+    <rect x="730" y="95" width="200" height="60" rx="8" fill="white" stroke="#1d4ed8" stroke-width="2"/>
+    <text class="comp" x="830" y="122" text-anchor="middle">Evaluation view</text>
+    <text class="detail" x="830" y="144" text-anchor="middle">per-CQ breakdown</text>
+    <rect x="950" y="95" width="200" height="60" rx="8" fill="white" stroke="#1d4ed8" stroke-width="2"/>
+    <text class="comp" x="1050" y="122" text-anchor="middle">Ontology browser</text>
+    <text class="detail" x="1050" y="144" text-anchor="middle">classes + properties</text>
+  </g>
+
+  <!-- ===================== SERVICE LAYER ===================== -->
+  <rect x="40" y="240" width="1180" height="140" rx="12" fill="#f8fafc" stroke="#475569" stroke-width="3"/>
+  <text class="layer" x="70" y="280">Service layer &#8212; Express REST API (port 4000)</text>
+  <text class="detail" x="70" y="312">POST /api/search &#183; GET /api/patterns/:code &#183; POST /api/sparql &#183; GET /api/evaluation &#183; GET /api/ontology &#183; GET /api/stats</text>
+  <text class="detail" x="70" y="338">Builds a presentation index at startup with both Orisha value sets per pattern: asserted-only and asserted-plus-inferred</text>
+
+  <!-- ===================== SEMANTIC LAYER ===================== -->
+  <rect x="40" y="440" width="1180" height="240" rx="12" fill="#f0fdf4" stroke="#15803d" stroke-width="3"/>
+  <text class="layer" x="70" y="480">Semantic layer &#8212; Apache Jena Fuseki triplestore (port 3030)</text>
+  <g>
+    <rect x="70" y="505" width="540" height="150" rx="8" fill="white" stroke="#15803d" stroke-width="2"/>
+    <text class="comp" x="90" y="535">/ycdo &#8212; SPARQL endpoint with inference</text>
+    <text class="detail" x="90" y="562">GenericRuleReasoner over ycdo.rules:</text>
+    <text class="detail" x="90" y="586">&#8226; Orisha property chain (performedInCeremony &#8728; forOrisha)</text>
+    <text class="detail" x="90" y="610">&#8226; inverse-property rules &#8226; sub-property rules</text>
+    <text class="detail" x="90" y="640">Serves the semantic retrieval condition</text>
+    <rect x="640" y="505" width="540" height="150" rx="8" fill="white" stroke="#64748b" stroke-width="2"/>
+    <text class="comp" x="660" y="535">/ycdo-base &#8212; SPARQL endpoint, no inference</text>
+    <text class="detail" x="660" y="562">Same in-memory model, asserted triples only</text>
+    <text class="detail" x="660" y="586">Serves the keyword-baseline condition;</text>
+    <text class="detail" x="660" y="610">the difference between the two endpoints is the</text>
+    <text class="detail" x="660" y="634">experiment&#8217;s controlled variable</text>
+  </g>
+
+  <!-- ===================== DATA LAYER ===================== -->
+  <rect x="40" y="740" width="1180" height="220" rx="12" fill="#fffbeb" stroke="#a16207" stroke-width="3"/>
+  <text class="layer" x="70" y="780">Data and authoring layer</text>
+  <g>
+    <rect x="70" y="805" width="340" height="130" rx="8" fill="white" stroke="#a16207" stroke-width="2"/>
+    <text class="comp" x="90" y="835">ycdo.ttl &#8212; YCDO ontology</text>
+    <text class="detail" x="90" y="862">OWL 2; authored and verified</text>
+    <text class="detail" x="90" y="886">in Prot&#233;g&#233; (HermiT reasoner);</text>
+    <text class="detail" x="90" y="910">11 classes, 17 object properties</text>
+    <rect x="440" y="805" width="380" height="130" rx="8" fill="white" stroke="#a16207" stroke-width="2"/>
+    <text class="comp" x="460" y="835">corpus.json &#8594; corpus.ttl</text>
+    <text class="detail" x="460" y="862">31 archival records (Folkways FE 4441,</text>
+    <text class="detail" x="460" y="886">SF 40440) converted to RDF with</text>
+    <text class="detail" x="460" y="910">Dublin Core / CIDOC CRM alignment</text>
+    <rect x="850" y="805" width="330" height="130" rx="8" fill="white" stroke="#a16207" stroke-width="2"/>
+    <text class="comp" x="870" y="835">gold-standard.json</text>
+    <text class="detail" x="870" y="862">Curator relevance judgements</text>
+    <text class="detail" x="870" y="886">for the six competency questions;</text>
+    <text class="detail" x="870" y="910">fixed before evaluation</text>
+  </g>
+
+  <!-- ===================== EVALUATION HARNESS (side) ===================== -->
+  <rect x="1290" y="240" width="370 " height="440" rx="12" fill="#fdf2f8" stroke="#9d174d" stroke-width="3"/>
+  <text class="layer" x="1320" y="280">Evaluation harness</text>
+  <text class="detail" x="1320" y="315">1. Live: GET /api/evaluation scores</text>
+  <text class="detail" x="1320" y="339">faceted retrieval on both endpoints</text>
+  <text class="detail" x="1320" y="375">2. Independent: tools/evaluate.py</text>
+  <text class="detail" x="1320" y="399">(rdflib + owlrl OWL 2 RL) re-runs</text>
+  <text class="detail" x="1320" y="423">the six CQs as SPARQL</text>
+  <text class="detail" x="1320" y="459">Metrics: precision, recall, F1,</text>
+  <text class="detail" x="1320" y="483">MAP, CQ coverage &#8212; keyword</text>
+  <text class="detail" x="1320" y="507">baseline vs semantic condition</text>
+
+  <!-- Arrows between layers -->
+  <line x1="630" y1="180" x2="630" y2="232" stroke="#334155" stroke-width="3" marker-end="url(#a3)"/>
+  <text class="flow" x="650" y="215">JSON over HTTP</text>
+  <line x1="630" y1="380" x2="630" y2="432" stroke="#334155" stroke-width="3" marker-end="url(#a3)"/>
+  <text class="flow" x="650" y="415">SPARQL 1.1 (both endpoints)</text>
+  <line x1="630" y1="680" x2="630" y2="732" stroke="#334155" stroke-width="3" marker-end="url(#a3)"/>
+  <text class="flow" x="650" y="715">loaded into the in-memory model at startup</text>
+
+  <!-- Harness arrows -->
+  <line x1="1290" y1="460" x2="1228" y2="560" stroke="#9d174d" stroke-width="2.5" stroke-dasharray="8 6" marker-end="url(#a3)"/>
+  <line x1="1475" y1="680" x2="1220" y2="870" stroke="#9d174d" stroke-width="2.5" stroke-dasharray="8 6" marker-end="url(#a3)"/>
+</svg>

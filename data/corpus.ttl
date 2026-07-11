@@ -1,0 +1,517 @@
+@prefix ycdo: <https://ycdo.org/ontology/> .
+@prefix id:   <https://ycdo.org/id/> .
+@prefix dct:  <http://purl.org/dc/terms/> .
+@prefix rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+
+id:FE4441-01 a ycdo:DrumPattern ;
+    dct:title "Igbin Drums — Band 1" ;
+    dct:identifier "FE4441-01" ;
+    ycdo:family ycdo:Igbin ;
+    ycdo:leadInstrument ycdo:iya-igbin ;
+    ycdo:performedInCeremony ycdo:Orishanla-Festival ;
+    ycdo:occasion "festival" ;
+    ycdo:validationStatus "archival-source" ;
+    ycdo:hasRecording id:rec-FE4441-01 .
+
+id:rec-FE4441-01 a ycdo:Recording ;
+    ycdo:recordedInRegion ycdo:Oyo ;
+    ycdo:recordingUri "https://folkways.si.edu/drums-of-the-yoruba-of-nigeria/world/music/album/smithsonian" ;
+    dct:source "Drums of the Yoruba of Nigeria, Ethnic Folkways Library FE 4441, Side I Band 1, recorded by William Bascom, Oyo, Nigeria, 1951" ;
+    dct:date "1953"^^xsd:gYear .
+
+id:FE4441-02 a ycdo:DrumPattern ;
+    dct:title "Igbin Drums — Band 2" ;
+    dct:identifier "FE4441-02" ;
+    ycdo:family ycdo:Igbin ;
+    ycdo:leadInstrument ycdo:iya-igbin ;
+    ycdo:performedInCeremony ycdo:Orishanla-Festival ;
+    ycdo:occasion "festival" ;
+    ycdo:validationStatus "archival-source" ;
+    ycdo:hasRecording id:rec-FE4441-02 .
+
+id:rec-FE4441-02 a ycdo:Recording ;
+    ycdo:recordedInRegion ycdo:Oyo ;
+    ycdo:recordingUri "https://folkways.si.edu/drums-of-the-yoruba-of-nigeria/world/music/album/smithsonian" ;
+    dct:source "Drums of the Yoruba of Nigeria, Ethnic Folkways Library FE 4441, Side I Band 2, recorded by William Bascom, Oyo, Nigeria, 1951" ;
+    dct:date "1953"^^xsd:gYear .
+
+id:FE4441-03 a ycdo:DrumPattern ;
+    dct:title "Igbin Drums — Band 3" ;
+    dct:identifier "FE4441-03" ;
+    ycdo:family ycdo:Igbin ;
+    ycdo:leadInstrument ycdo:iya-igbin ;
+    ycdo:performedInCeremony ycdo:Orishanla-Festival ;
+    ycdo:occasion "festival" ;
+    ycdo:validationStatus "archival-source" ;
+    ycdo:hasRecording id:rec-FE4441-03 .
+
+id:rec-FE4441-03 a ycdo:Recording ;
+    ycdo:recordedInRegion ycdo:Oyo ;
+    ycdo:recordingUri "https://folkways.si.edu/drums-of-the-yoruba-of-nigeria/world/music/album/smithsonian" ;
+    dct:source "Drums of the Yoruba of Nigeria, Ethnic Folkways Library FE 4441, Side I Band 3, recorded by William Bascom, Oyo, Nigeria, 1951" ;
+    dct:date "1953"^^xsd:gYear .
+
+id:FE4441-04 a ycdo:DrumPattern ;
+    dct:title "Dundun Drums (Talking Drums)" ;
+    dct:identifier "FE4441-04" ;
+    ycdo:family ycdo:Dundun ;
+    ycdo:leadInstrument ycdo:iya-ilu-dundun ;
+    ycdo:occasion "praise drumming" ;
+    ycdo:validationStatus "archival-source" ;
+    ycdo:hasRecording id:rec-FE4441-04 .
+
+id:rec-FE4441-04 a ycdo:Recording ;
+    ycdo:recordedInRegion ycdo:Oyo ;
+    ycdo:recordingUri "https://folkways.si.edu/drums-of-the-yoruba-of-nigeria/world/music/album/smithsonian" ;
+    dct:source "Drums of the Yoruba of Nigeria, Ethnic Folkways Library FE 4441, Side II Band 1, recorded by William Bascom, Oyo, Nigeria, 1951" ;
+    dct:date "1953"^^xsd:gYear .
+
+id:FE4441-05 a ycdo:DrumPattern ;
+    dct:title "Dundun Drums (Individual Parts)" ;
+    dct:identifier "FE4441-05" ;
+    ycdo:family ycdo:Dundun ;
+    ycdo:leadInstrument ycdo:iya-ilu-dundun ;
+    ycdo:occasion "demonstration" ;
+    ycdo:validationStatus "archival-source" ;
+    ycdo:hasRecording id:rec-FE4441-05 .
+
+id:rec-FE4441-05 a ycdo:Recording ;
+    ycdo:recordedInRegion ycdo:Oyo ;
+    ycdo:recordingUri "https://folkways.si.edu/drums-of-the-yoruba-of-nigeria/world/music/album/smithsonian" ;
+    dct:source "Drums of the Yoruba of Nigeria, Ethnic Folkways Library FE 4441, Side II Band 2, recorded by William Bascom, Oyo, Nigeria, 1951" ;
+    dct:date "1953"^^xsd:gYear .
+
+id:FE4441-06 a ycdo:DrumPattern ;
+    dct:title "Dundun Drums and Shekere Rattles" ;
+    dct:identifier "FE4441-06" ;
+    ycdo:family ycdo:Dundun ;
+    ycdo:leadInstrument ycdo:iya-ilu-dundun ;
+    ycdo:occasion "social dance" ;
+    ycdo:validationStatus "archival-source" ;
+    ycdo:hasRecording id:rec-FE4441-06 .
+
+id:rec-FE4441-06 a ycdo:Recording ;
+    ycdo:recordedInRegion ycdo:Oyo ;
+    ycdo:recordingUri "https://folkways.si.edu/drums-of-the-yoruba-of-nigeria/world/music/album/smithsonian" ;
+    dct:source "Drums of the Yoruba of Nigeria, Ethnic Folkways Library FE 4441, Side II Band 3, recorded by William Bascom, Oyo, Nigeria, 1951" ;
+    dct:date "1953"^^xsd:gYear .
+
+id:FE4441-07 a ycdo:DrumPattern ;
+    dct:title "Bata Drums: For Shango" ;
+    dct:identifier "FE4441-07" ;
+    ycdo:family ycdo:Bata ;
+    ycdo:leadInstrument ycdo:iya-ilu ;
+    ycdo:occasion "cult rhythm" ;
+    ycdo:validationStatus "archival-source" ;
+    ycdo:hasRecording id:rec-FE4441-07 ;
+    ycdo:hasOrishaAssociation ycdo:Sango .
+
+id:rec-FE4441-07 a ycdo:Recording ;
+    ycdo:recordedInRegion ycdo:Oyo ;
+    ycdo:recordingUri "https://folkways.si.edu/drums-of-the-yoruba-of-nigeria/world/music/album/smithsonian" ;
+    dct:source "Drums of the Yoruba of Nigeria, Ethnic Folkways Library FE 4441, Side II Band 4, recorded by William Bascom, Oyo, Nigeria, 1951" ;
+    dct:date "1953"^^xsd:gYear .
+
+id:FE4441-08 a ycdo:DrumPattern ;
+    dct:title "Bata Drums: For Oya" ;
+    dct:identifier "FE4441-08" ;
+    ycdo:family ycdo:Bata ;
+    ycdo:leadInstrument ycdo:iya-ilu ;
+    ycdo:occasion "cult rhythm" ;
+    ycdo:validationStatus "archival-source" ;
+    ycdo:hasRecording id:rec-FE4441-08 ;
+    ycdo:hasOrishaAssociation ycdo:Oya .
+
+id:rec-FE4441-08 a ycdo:Recording ;
+    ycdo:recordedInRegion ycdo:Oyo ;
+    ycdo:recordingUri "https://folkways.si.edu/drums-of-the-yoruba-of-nigeria/world/music/album/smithsonian" ;
+    dct:source "Drums of the Yoruba of Nigeria, Ethnic Folkways Library FE 4441, Side II Band 5, recorded by William Bascom, Oyo, Nigeria, 1951" ;
+    dct:date "1953"^^xsd:gYear .
+
+id:FE4441-09 a ycdo:DrumPattern ;
+    dct:title "Bata Drums: For Egungun" ;
+    dct:identifier "FE4441-09" ;
+    ycdo:family ycdo:Bata ;
+    ycdo:leadInstrument ycdo:iya-ilu ;
+    ycdo:occasion "cult rhythm" ;
+    ycdo:validationStatus "archival-source" ;
+    ycdo:hasRecording id:rec-FE4441-09 ;
+    ycdo:hasOrishaAssociation ycdo:Egungun .
+
+id:rec-FE4441-09 a ycdo:Recording ;
+    ycdo:recordedInRegion ycdo:Oyo ;
+    ycdo:recordingUri "https://folkways.si.edu/drums-of-the-yoruba-of-nigeria/world/music/album/smithsonian" ;
+    dct:source "Drums of the Yoruba of Nigeria, Ethnic Folkways Library FE 4441, Side II Band 6, recorded by William Bascom, Oyo, Nigeria, 1951" ;
+    dct:date "1953"^^xsd:gYear .
+
+id:FE4441-10 a ycdo:DrumPattern ;
+    dct:title "Bata Drums: For Shapana" ;
+    dct:identifier "FE4441-10" ;
+    ycdo:family ycdo:Bata ;
+    ycdo:leadInstrument ycdo:iya-ilu ;
+    ycdo:occasion "cult rhythm" ;
+    ycdo:validationStatus "archival-source" ;
+    ycdo:hasRecording id:rec-FE4441-10 ;
+    ycdo:hasOrishaAssociation ycdo:Shapana .
+
+id:rec-FE4441-10 a ycdo:Recording ;
+    ycdo:recordedInRegion ycdo:Oyo ;
+    ycdo:recordingUri "https://folkways.si.edu/drums-of-the-yoruba-of-nigeria/world/music/album/smithsonian" ;
+    dct:source "Drums of the Yoruba of Nigeria, Ethnic Folkways Library FE 4441, Side II Band 7, recorded by William Bascom, Oyo, Nigeria, 1951" ;
+    dct:date "1953"^^xsd:gYear .
+
+id:FE4441-11 a ycdo:DrumPattern ;
+    dct:title "Bata Drums: For Orishanla" ;
+    dct:identifier "FE4441-11" ;
+    ycdo:family ycdo:Bata ;
+    ycdo:leadInstrument ycdo:iya-ilu ;
+    ycdo:occasion "cult rhythm" ;
+    ycdo:validationStatus "archival-source" ;
+    ycdo:hasRecording id:rec-FE4441-11 ;
+    ycdo:hasOrishaAssociation ycdo:Obatala .
+
+id:rec-FE4441-11 a ycdo:Recording ;
+    ycdo:recordedInRegion ycdo:Oyo ;
+    ycdo:recordingUri "https://folkways.si.edu/drums-of-the-yoruba-of-nigeria/world/music/album/smithsonian" ;
+    dct:source "Drums of the Yoruba of Nigeria, Ethnic Folkways Library FE 4441, Side II Band 8, recorded by William Bascom, Oyo, Nigeria, 1951" ;
+    dct:date "1953"^^xsd:gYear .
+
+id:FE4441-12 a ycdo:DrumPattern ;
+    dct:title "Bata Drums: For Eshu" ;
+    dct:identifier "FE4441-12" ;
+    ycdo:family ycdo:Bata ;
+    ycdo:leadInstrument ycdo:iya-ilu ;
+    ycdo:occasion "cult rhythm" ;
+    ycdo:validationStatus "archival-source" ;
+    ycdo:hasRecording id:rec-FE4441-12 ;
+    ycdo:hasOrishaAssociation ycdo:Eshu .
+
+id:rec-FE4441-12 a ycdo:Recording ;
+    ycdo:recordedInRegion ycdo:Oyo ;
+    ycdo:recordingUri "https://folkways.si.edu/drums-of-the-yoruba-of-nigeria/world/music/album/smithsonian" ;
+    dct:source "Drums of the Yoruba of Nigeria, Ethnic Folkways Library FE 4441, Side II Band 9, recorded by William Bascom, Oyo, Nigeria, 1951" ;
+    dct:date "1953"^^xsd:gYear .
+
+id:SFW40440-01 a ycdo:DrumPattern ;
+    dct:title "Ako" ;
+    dct:identifier "SFW40440-01" ;
+    ycdo:family ycdo:Bata ;
+    ycdo:tempoBpm "120"^^xsd:integer ;
+    ycdo:hasRhythmicRatio ycdo:Ratio-Binary ;
+    ycdo:leadInstrument ycdo:iya-ilu ;
+    ycdo:performedInCeremony ycdo:Egungun-Masquerade ;
+    ycdo:occasion "cult repertoire" ;
+    ycdo:validationStatus "scholar-annotated" ;
+    ycdo:hasRecording id:rec-SFW40440-01 ;
+    ycdo:hasOrishaAssociation ycdo:Egungun .
+
+id:rec-SFW40440-01 a ycdo:Recording ;
+    ycdo:recordedInRegion ycdo:Pobe ;
+    ycdo:recordingUri "https://folkways.si.edu/yoruba-drums-from-benin-west-africa/world/music/album/smithsonian" ;
+    dct:source "Yoruba Drums from Benin, West Africa, Smithsonian Folkways SF 40440 (The World's Musical Traditions 8), Track 1 (2:43), recorded by Marcos Branda Lacerda, Republic of Benin, 1987" ;
+    dct:date "1996"^^xsd:gYear .
+
+id:SFW40440-02 a ycdo:DrumPattern ;
+    dct:title "Alujo" ;
+    dct:identifier "SFW40440-02" ;
+    ycdo:family ycdo:Bata ;
+    ycdo:hasRhythmicRatio ycdo:Ratio-Ternary ;
+    ycdo:leadInstrument ycdo:iya-ilu ;
+    ycdo:performedInCeremony ycdo:Egungun-Masquerade ;
+    ycdo:occasion "cult repertoire" ;
+    ycdo:validationStatus "scholar-annotated" ;
+    ycdo:hasRecording id:rec-SFW40440-02 ;
+    ycdo:hasOrishaAssociation ycdo:Egungun .
+
+id:rec-SFW40440-02 a ycdo:Recording ;
+    ycdo:recordedInRegion ycdo:Pobe ;
+    ycdo:recordingUri "https://folkways.si.edu/yoruba-drums-from-benin-west-africa/world/music/album/smithsonian" ;
+    dct:source "Yoruba Drums from Benin, West Africa, Smithsonian Folkways SF 40440 (The World's Musical Traditions 8), Track 2 (4:24), recorded by Marcos Branda Lacerda, Republic of Benin, 1987" ;
+    dct:date "1996"^^xsd:gYear .
+
+id:SFW40440-03 a ycdo:DrumPattern ;
+    dct:title "Kiriboto" ;
+    dct:identifier "SFW40440-03" ;
+    ycdo:family ycdo:Bata ;
+    ycdo:hasRhythmicRatio ycdo:Ratio-Ternary ;
+    ycdo:leadInstrument ycdo:iya-ilu ;
+    ycdo:performedInCeremony ycdo:Egungun-Masquerade ;
+    ycdo:occasion "cult repertoire" ;
+    ycdo:validationStatus "scholar-annotated" ;
+    ycdo:hasRecording id:rec-SFW40440-03 ;
+    ycdo:hasOrishaAssociation ycdo:Egungun .
+
+id:rec-SFW40440-03 a ycdo:Recording ;
+    ycdo:recordedInRegion ycdo:Pobe ;
+    ycdo:recordingUri "https://folkways.si.edu/yoruba-drums-from-benin-west-africa/world/music/album/smithsonian" ;
+    dct:source "Yoruba Drums from Benin, West Africa, Smithsonian Folkways SF 40440 (The World's Musical Traditions 8), Track 3 (2:04), recorded by Marcos Branda Lacerda, Republic of Benin, 1987" ;
+    dct:date "1996"^^xsd:gYear .
+
+id:SFW40440-04 a ycdo:DrumPattern ;
+    dct:title "Ogogo" ;
+    dct:identifier "SFW40440-04" ;
+    ycdo:family ycdo:Bata ;
+    ycdo:hasRhythmicRatio ycdo:Ratio-Binary ;
+    ycdo:leadInstrument ycdo:iya-ilu ;
+    ycdo:performedInCeremony ycdo:Egungun-Masquerade ;
+    ycdo:occasion "cult repertoire" ;
+    ycdo:validationStatus "scholar-annotated" ;
+    ycdo:hasRecording id:rec-SFW40440-04 ;
+    ycdo:hasOrishaAssociation ycdo:Egungun .
+
+id:rec-SFW40440-04 a ycdo:Recording ;
+    ycdo:recordedInRegion ycdo:Pobe ;
+    ycdo:recordingUri "https://folkways.si.edu/yoruba-drums-from-benin-west-africa/world/music/album/smithsonian" ;
+    dct:source "Yoruba Drums from Benin, West Africa, Smithsonian Folkways SF 40440 (The World's Musical Traditions 8), Track 4 (3:44), recorded by Marcos Branda Lacerda, Republic of Benin, 1987" ;
+    dct:date "1996"^^xsd:gYear .
+
+id:SFW40440-05 a ycdo:DrumPattern ;
+    dct:title "Potpourri" ;
+    dct:identifier "SFW40440-05" ;
+    ycdo:family ycdo:Bata ;
+    ycdo:leadInstrument ycdo:iya-ilu ;
+    ycdo:performedInCeremony ycdo:Egungun-Masquerade ;
+    ycdo:occasion "cult repertoire" ;
+    ycdo:validationStatus "scholar-annotated" ;
+    ycdo:hasRecording id:rec-SFW40440-05 ;
+    ycdo:hasOrishaAssociation ycdo:Egungun .
+
+id:rec-SFW40440-05 a ycdo:Recording ;
+    ycdo:recordedInRegion ycdo:Pobe ;
+    ycdo:recordingUri "https://folkways.si.edu/yoruba-drums-from-benin-west-africa/world/music/album/smithsonian" ;
+    dct:source "Yoruba Drums from Benin, West Africa, Smithsonian Folkways SF 40440 (The World's Musical Traditions 8), Track 5 (3:16), recorded by Marcos Branda Lacerda, Republic of Benin, 1987" ;
+    dct:date "1996"^^xsd:gYear .
+
+id:SFW40440-06 a ycdo:DrumPattern ;
+    dct:title "Aluja" ;
+    dct:identifier "SFW40440-06" ;
+    ycdo:family ycdo:Bata ;
+    ycdo:leadInstrument ycdo:iya-ilu ;
+    ycdo:performedInCeremony ycdo:Sango-Worship ;
+    ycdo:occasion "cult repertoire" ;
+    ycdo:validationStatus "scholar-annotated" ;
+    ycdo:hasRecording id:rec-SFW40440-06 ;
+    ycdo:hasOrishaAssociation ycdo:Sango .
+
+id:rec-SFW40440-06 a ycdo:Recording ;
+    ycdo:recordedInRegion ycdo:Pobe ;
+    ycdo:recordingUri "https://folkways.si.edu/yoruba-drums-from-benin-west-africa/world/music/album/smithsonian" ;
+    dct:source "Yoruba Drums from Benin, West Africa, Smithsonian Folkways SF 40440 (The World's Musical Traditions 8), Track 6 (3:24), recorded by Marcos Branda Lacerda, Republic of Benin, 1987" ;
+    dct:date "1996"^^xsd:gYear .
+
+id:SFW40440-07 a ycdo:DrumPattern ;
+    dct:title "Oba Koso" ;
+    dct:identifier "SFW40440-07" ;
+    ycdo:family ycdo:Bata ;
+    ycdo:leadInstrument ycdo:iya-ilu ;
+    ycdo:performedInCeremony ycdo:Sango-Worship ;
+    ycdo:occasion "cult repertoire" ;
+    ycdo:validationStatus "scholar-annotated" ;
+    ycdo:hasRecording id:rec-SFW40440-07 ;
+    ycdo:hasOrishaAssociation ycdo:Sango .
+
+id:rec-SFW40440-07 a ycdo:Recording ;
+    ycdo:recordedInRegion ycdo:Sakete ;
+    ycdo:recordingUri "https://folkways.si.edu/yoruba-drums-from-benin-west-africa/world/music/album/smithsonian" ;
+    dct:source "Yoruba Drums from Benin, West Africa, Smithsonian Folkways SF 40440 (The World's Musical Traditions 8), Track 7 (2:56), recorded by Marcos Branda Lacerda, Republic of Benin, 1987" ;
+    dct:date "1996"^^xsd:gYear .
+
+id:SFW40440-08 a ycdo:DrumPattern ;
+    dct:title "Omenega" ;
+    dct:identifier "SFW40440-08" ;
+    ycdo:family ycdo:Bata ;
+    ycdo:leadInstrument ycdo:iya-ilu ;
+    ycdo:performedInCeremony ycdo:Sango-Worship ;
+    ycdo:occasion "cult repertoire" ;
+    ycdo:validationStatus "scholar-annotated" ;
+    ycdo:hasRecording id:rec-SFW40440-08 ;
+    ycdo:hasOrishaAssociation ycdo:Sango .
+
+id:rec-SFW40440-08 a ycdo:Recording ;
+    ycdo:recordedInRegion ycdo:Sakete ;
+    ycdo:recordingUri "https://folkways.si.edu/yoruba-drums-from-benin-west-africa/world/music/album/smithsonian" ;
+    dct:source "Yoruba Drums from Benin, West Africa, Smithsonian Folkways SF 40440 (The World's Musical Traditions 8), Track 8 (4:29), recorded by Marcos Branda Lacerda, Republic of Benin, 1987" ;
+    dct:date "1996"^^xsd:gYear .
+
+id:SFW40440-09 a ycdo:DrumPattern ;
+    dct:title "Lade Lade" ;
+    dct:identifier "SFW40440-09" ;
+    ycdo:family ycdo:Bata ;
+    ycdo:leadInstrument ycdo:iya-ilu ;
+    ycdo:performedInCeremony ycdo:Sango-Worship ;
+    ycdo:occasion "cult repertoire" ;
+    ycdo:validationStatus "scholar-annotated" ;
+    ycdo:hasRecording id:rec-SFW40440-09 ;
+    ycdo:hasOrishaAssociation ycdo:Sango .
+
+id:rec-SFW40440-09 a ycdo:Recording ;
+    ycdo:recordedInRegion ycdo:Sakete ;
+    ycdo:recordingUri "https://folkways.si.edu/yoruba-drums-from-benin-west-africa/world/music/album/smithsonian" ;
+    dct:source "Yoruba Drums from Benin, West Africa, Smithsonian Folkways SF 40440 (The World's Musical Traditions 8), Track 9 (2:31), recorded by Marcos Branda Lacerda, Republic of Benin, 1987" ;
+    dct:date "1996"^^xsd:gYear .
+
+id:SFW40440-10 a ycdo:DrumPattern ;
+    dct:title "Oke" ;
+    dct:identifier "SFW40440-10" ;
+    ycdo:family ycdo:Bata ;
+    ycdo:leadInstrument ycdo:iya-ilu ;
+    ycdo:performedInCeremony ycdo:Sango-Worship ;
+    ycdo:occasion "cult repertoire" ;
+    ycdo:validationStatus "scholar-annotated" ;
+    ycdo:hasRecording id:rec-SFW40440-10 ;
+    ycdo:hasOrishaAssociation ycdo:Sango .
+
+id:rec-SFW40440-10 a ycdo:Recording ;
+    ycdo:recordedInRegion ycdo:Sakete ;
+    ycdo:recordingUri "https://folkways.si.edu/yoruba-drums-from-benin-west-africa/world/music/album/smithsonian" ;
+    dct:source "Yoruba Drums from Benin, West Africa, Smithsonian Folkways SF 40440 (The World's Musical Traditions 8), Track 10 (4:10), recorded by Marcos Branda Lacerda, Republic of Benin, 1987" ;
+    dct:date "1996"^^xsd:gYear .
+
+id:SFW40440-11 a ycdo:DrumPattern ;
+    dct:title "Ajagunan" ;
+    dct:identifier "SFW40440-11" ;
+    ycdo:family ycdo:Bata ;
+    ycdo:leadInstrument ycdo:iya-ilu ;
+    ycdo:performedInCeremony ycdo:Sango-Worship ;
+    ycdo:occasion "cult repertoire" ;
+    ycdo:validationStatus "scholar-annotated" ;
+    ycdo:hasRecording id:rec-SFW40440-11 ;
+    ycdo:hasOrishaAssociation ycdo:Sango .
+
+id:rec-SFW40440-11 a ycdo:Recording ;
+    ycdo:recordedInRegion ycdo:Sakete ;
+    ycdo:recordingUri "https://folkways.si.edu/yoruba-drums-from-benin-west-africa/world/music/album/smithsonian" ;
+    dct:source "Yoruba Drums from Benin, West Africa, Smithsonian Folkways SF 40440 (The World's Musical Traditions 8), Track 11 (2:30), recorded by Marcos Branda Lacerda, Republic of Benin, 1987" ;
+    dct:date "1996"^^xsd:gYear .
+
+id:SFW40440-12 a ycdo:DrumPattern ;
+    dct:title "Esikesi (for wedding)" ;
+    dct:identifier "SFW40440-12" ;
+    ycdo:family ycdo:Dundun ;
+    ycdo:leadInstrument ycdo:iya-ilu-dundun ;
+    ycdo:performedInCeremony ycdo:Wedding ;
+    ycdo:occasion "wedding" ;
+    ycdo:validationStatus "scholar-annotated" ;
+    ycdo:hasRecording id:rec-SFW40440-12 .
+
+id:rec-SFW40440-12 a ycdo:Recording ;
+    ycdo:recordedInRegion ycdo:Adjarra ;
+    ycdo:recordingUri "https://folkways.si.edu/yoruba-drums-from-benin-west-africa/world/music/album/smithsonian" ;
+    dct:source "Yoruba Drums from Benin, West Africa, Smithsonian Folkways SF 40440 (The World's Musical Traditions 8), Track 12 (3:50), recorded by Marcos Branda Lacerda, Republic of Benin, 1987" ;
+    dct:date "1996"^^xsd:gYear .
+
+id:SFW40440-13 a ycdo:DrumPattern ;
+    dct:title "Olomelekan (for Egungun)" ;
+    dct:identifier "SFW40440-13" ;
+    ycdo:family ycdo:Dundun ;
+    ycdo:leadInstrument ycdo:iya-ilu-dundun ;
+    ycdo:performedInCeremony ycdo:Egungun-Masquerade ;
+    ycdo:occasion "cult repertoire" ;
+    ycdo:validationStatus "scholar-annotated" ;
+    ycdo:hasRecording id:rec-SFW40440-13 ;
+    ycdo:hasOrishaAssociation ycdo:Egungun .
+
+id:rec-SFW40440-13 a ycdo:Recording ;
+    ycdo:recordedInRegion ycdo:Adjarra ;
+    ycdo:recordingUri "https://folkways.si.edu/yoruba-drums-from-benin-west-africa/world/music/album/smithsonian" ;
+    dct:source "Yoruba Drums from Benin, West Africa, Smithsonian Folkways SF 40440 (The World's Musical Traditions 8), Track 13 (4:55), recorded by Marcos Branda Lacerda, Republic of Benin, 1987" ;
+    dct:date "1996"^^xsd:gYear .
+
+id:SFW40440-14 a ycdo:DrumPattern ;
+    dct:title "Jagun Jagun (for Egungun)" ;
+    dct:identifier "SFW40440-14" ;
+    ycdo:family ycdo:Dundun ;
+    ycdo:leadInstrument ycdo:iya-ilu-dundun ;
+    ycdo:performedInCeremony ycdo:Egungun-Masquerade ;
+    ycdo:occasion "cult repertoire" ;
+    ycdo:validationStatus "scholar-annotated" ;
+    ycdo:hasRecording id:rec-SFW40440-14 ;
+    ycdo:hasOrishaAssociation ycdo:Egungun .
+
+id:rec-SFW40440-14 a ycdo:Recording ;
+    ycdo:recordedInRegion ycdo:Adjarra ;
+    ycdo:recordingUri "https://folkways.si.edu/yoruba-drums-from-benin-west-africa/world/music/album/smithsonian" ;
+    dct:source "Yoruba Drums from Benin, West Africa, Smithsonian Folkways SF 40440 (The World's Musical Traditions 8), Track 14 (4:35), recorded by Marcos Branda Lacerda, Republic of Benin, 1987" ;
+    dct:date "1996"^^xsd:gYear .
+
+id:SFW40440-15 a ycdo:DrumPattern ;
+    dct:title "Ale Ile (for Egungun)" ;
+    dct:identifier "SFW40440-15" ;
+    ycdo:family ycdo:Dundun ;
+    ycdo:leadInstrument ycdo:iya-ilu-dundun ;
+    ycdo:performedInCeremony ycdo:Egungun-Masquerade ;
+    ycdo:occasion "cult repertoire" ;
+    ycdo:validationStatus "scholar-annotated" ;
+    ycdo:hasRecording id:rec-SFW40440-15 ;
+    ycdo:hasOrishaAssociation ycdo:Egungun .
+
+id:rec-SFW40440-15 a ycdo:Recording ;
+    ycdo:recordedInRegion ycdo:Atchoukpa ;
+    ycdo:recordingUri "https://folkways.si.edu/yoruba-drums-from-benin-west-africa/world/music/album/smithsonian" ;
+    dct:source "Yoruba Drums from Benin, West Africa, Smithsonian Folkways SF 40440 (The World's Musical Traditions 8), Track 15 (2:57), recorded by Marcos Branda Lacerda, Republic of Benin, 1987" ;
+    dct:date "1996"^^xsd:gYear .
+
+id:SFW40440-16 a ycdo:DrumPattern ;
+    dct:title "Okele Ladji Ladji (for Shango)" ;
+    dct:identifier "SFW40440-16" ;
+    ycdo:family ycdo:Dundun ;
+    ycdo:leadInstrument ycdo:iya-ilu-dundun ;
+    ycdo:performedInCeremony ycdo:Sango-Worship ;
+    ycdo:occasion "cult repertoire" ;
+    ycdo:validationStatus "scholar-annotated" ;
+    ycdo:hasRecording id:rec-SFW40440-16 ;
+    ycdo:hasOrishaAssociation ycdo:Sango .
+
+id:rec-SFW40440-16 a ycdo:Recording ;
+    ycdo:recordedInRegion ycdo:Atchoukpa ;
+    ycdo:recordingUri "https://folkways.si.edu/yoruba-drums-from-benin-west-africa/world/music/album/smithsonian" ;
+    dct:source "Yoruba Drums from Benin, West Africa, Smithsonian Folkways SF 40440 (The World's Musical Traditions 8), Track 16 (4:23), recorded by Marcos Branda Lacerda, Republic of Benin, 1987" ;
+    dct:date "1996"^^xsd:gYear .
+
+id:SFW40440-17 a ycdo:DrumPattern ;
+    dct:title "Rhythm for the Afternoon" ;
+    dct:identifier "SFW40440-17" ;
+    ycdo:family ycdo:Gelede-Ensemble ;
+    ycdo:performedInCeremony ycdo:Gelede-Ceremony ;
+    ycdo:occasion "masquerade (day)" ;
+    ycdo:validationStatus "scholar-annotated" ;
+    ycdo:hasRecording id:rec-SFW40440-17 .
+
+id:rec-SFW40440-17 a ycdo:Recording ;
+    ycdo:recordedInRegion ycdo:Ketou ;
+    ycdo:recordingUri "https://folkways.si.edu/yoruba-drums-from-benin-west-africa/world/music/album/smithsonian" ;
+    dct:source "Yoruba Drums from Benin, West Africa, Smithsonian Folkways SF 40440 (The World's Musical Traditions 8), Track 17 (3:59), recorded by Marcos Branda Lacerda, Republic of Benin, 1987" ;
+    dct:date "1996"^^xsd:gYear .
+
+id:SFW40440-18 a ycdo:DrumPattern ;
+    dct:title "Rhythm for the Night" ;
+    dct:identifier "SFW40440-18" ;
+    ycdo:family ycdo:Gelede-Ensemble ;
+    ycdo:performedInCeremony ycdo:Gelede-Ceremony ;
+    ycdo:occasion "masquerade (night)" ;
+    ycdo:validationStatus "scholar-annotated" ;
+    ycdo:hasRecording id:rec-SFW40440-18 .
+
+id:rec-SFW40440-18 a ycdo:Recording ;
+    ycdo:recordedInRegion ycdo:Ketou ;
+    ycdo:recordingUri "https://folkways.si.edu/yoruba-drums-from-benin-west-africa/world/music/album/smithsonian" ;
+    dct:source "Yoruba Drums from Benin, West Africa, Smithsonian Folkways SF 40440 (The World's Musical Traditions 8), Track 18 (2:30), recorded by Marcos Branda Lacerda, Republic of Benin, 1987" ;
+    dct:date "1996"^^xsd:gYear .
+
+id:SFW40440-19 a ycdo:DrumPattern ;
+    dct:title "Ifa — Oro" ;
+    dct:identifier "SFW40440-19" ;
+    ycdo:family ycdo:Bata-Igba ;
+    ycdo:leadInstrument ycdo:bata-igba ;
+    ycdo:performedInCeremony ycdo:Ifa-Divination ;
+    ycdo:occasion "divination" ;
+    ycdo:validationStatus "scholar-annotated" ;
+    ycdo:hasRecording id:rec-SFW40440-19 .
+
+id:rec-SFW40440-19 a ycdo:Recording ;
+    ycdo:recordedInRegion ycdo:Ketou ;
+    ycdo:recordingUri "https://folkways.si.edu/yoruba-drums-from-benin-west-africa/world/music/album/smithsonian" ;
+    dct:source "Yoruba Drums from Benin, West Africa, Smithsonian Folkways SF 40440 (The World's Musical Traditions 8), Track 19 (5:22), recorded by Marcos Branda Lacerda, Republic of Benin, 1987" ;
+    dct:date "1996"^^xsd:gYear .

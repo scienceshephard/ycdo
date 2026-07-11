@@ -1,0 +1,25 @@
+@prefix ycdo: <https://ycdo.org/ontology/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl:  <http://www.w3.org/2002/07/owl#> .
+
+# The Orisha property chain: a pattern performed in a ceremony that is for an
+# Orisha is itself associated with that Orisha. This is the rule form of the
+# owl:propertyChainAxiom declared in ycdo.ttl, written so Jena's built-in
+# GenericRuleReasoner (which does not process OWL 2 property chains natively)
+# can materialise it at query time.
+[orishaChain:
+    (?p ycdo:performedInCeremony ?c) (?c ycdo:forOrisha ?o)
+    -> (?p ycdo:hasOrishaAssociation ?o)]
+
+# Generic sub-property propagation (e.g. leadInstrument -> usesInstrument).
+[subProperty:
+    (?a rdfs:subPropertyOf ?b) (?x ?a ?y)
+    -> (?x ?b ?y)]
+
+# Generic inverse-property propagation, both directions.
+[inverseForward:
+    (?a owl:inverseOf ?b) (?x ?a ?y)
+    -> (?y ?b ?x)]
+[inverseBackward:
+    (?a owl:inverseOf ?b) (?x ?b ?y)
+    -> (?y ?a ?x)]

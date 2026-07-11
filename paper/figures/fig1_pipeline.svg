@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1660" height="500" viewBox="0 0 1660 500">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#334155"/>
+    </marker>
+  </defs>
+  <style>
+    .box { fill:#eef2f7; stroke:#334155; stroke-width:2.5; rx:10; }
+    .head { font:bold 21px 'DejaVu Sans'; fill:#0f172a; }
+    .sub  { font:16px 'DejaVu Sans'; fill:#334155; }
+    .lbl  { font:italic 16px 'DejaVu Sans'; fill:#334155; }
+    .step { font:bold 15px 'DejaVu Sans'; fill:#64748b; }
+  </style>
+  <rect width="1660" height="500" fill="white"/>
+
+  <!-- Row 1: stages 1-3 -->
+  <rect class="box" x="30"  y="60" width="480" height="130" rx="10"/>
+  <text class="step" x="50" y="90">STAGE 1</text>
+  <text class="head" x="50" y="118">Competency question elicitation</text>
+  <text class="sub"  x="50" y="146">Queries from drummers and archive curators</text>
+  <text class="sub"  x="50" y="170">define scope and evaluation (CQ1&#8211;CQ6)</text>
+
+  <rect class="box" x="590" y="60" width="480" height="130" rx="10"/>
+  <text class="step" x="610" y="90">STAGE 2</text>
+  <text class="head" x="610" y="118">Ontology engineering (YCDO)</text>
+  <text class="sub"  x="610" y="146">OWL 2 authored in Prot&#233;g&#233;; consistency checked;</text>
+  <text class="sub"  x="610" y="170">property-chain axiom for Orisha association</text>
+
+  <rect class="box" x="1150" y="60" width="480" height="130" rx="10"/>
+  <text class="step" x="1170" y="90">STAGE 3</text>
+  <text class="head" x="1170" y="118">Standards alignment</text>
+  <text class="sub"  x="1170" y="146">Descriptive fields &#8594; Dublin Core terms;</text>
+  <text class="sub"  x="1170" y="170">event structure &#8594; CIDOC CRM classes</text>
+
+  <!-- Row 2: stages 4-6 (right to left flow) -->
+  <rect class="box" x="1150" y="300" width="480" height="130" rx="10"/>
+  <text class="step" x="1170" y="330">STAGE 4</text>
+  <text class="head" x="1170" y="358">Corpus curation and RDF population</text>
+  <text class="sub"  x="1170" y="386">31 documented Folkways records (FE 4441, SF 40440)</text>
+  <text class="sub"  x="1170" y="410">converted to RDF triples (corpus.ttl)</text>
+
+  <rect class="box" x="590" y="300" width="480" height="130" rx="10"/>
+  <text class="step" x="610" y="330">STAGE 5</text>
+  <text class="head" x="610" y="358">Triplestore deployment with reasoning</text>
+  <text class="sub"  x="610" y="386">Apache Jena Fuseki: /ycdo (rule inference) and</text>
+  <text class="sub"  x="610" y="410">/ycdo-base (asserted only) SPARQL endpoints</text>
+
+  <rect class="box" x="30" y="300" width="480" height="130" rx="10"/>
+  <text class="step" x="50" y="330">STAGE 6</text>
+  <text class="head" x="50" y="358">Retrieval and evaluation</text>
+  <text class="sub"  x="50" y="386">Faceted semantic search + SPARQL; scored against</text>
+  <text class="sub"  x="50" y="410">curator gold standard (P, R, F1, MAP, coverage)</text>
+
+  <!-- Arrows row 1 -->
+  <line x1="510" y1="125" x2="582" y2="125" stroke="#334155" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="1070" y1="125" x2="1142" y2="125" stroke="#334155" stroke-width="2.5" marker-end="url(#arr)"/>
+  <!-- Down arrow stage 3 -> 4 -->
+  <line x1="1390" y1="190" x2="1390" y2="292" stroke="#334155" stroke-width="2.5" marker-end="url(#arr)"/>
+  <!-- Arrows row 2 -->
+  <line x1="1150" y1="365" x2="1078" y2="365" stroke="#334155" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="590" y1="365" x2="518" y2="365" stroke="#334155" stroke-width="2.5" marker-end="url(#arr)"/>
+
+  <!-- Feedback arrow: CQs govern evaluation -->
+  <path d="M 270 190 L 270 245 L 270 292" stroke="#0e7490" stroke-width="2.5" stroke-dasharray="8 6" fill="none" marker-end="url(#arr)"/>
+  <text class="lbl" x="290" y="252" fill="#0e7490">competency questions double as the evaluation instrument</text>
+</svg>

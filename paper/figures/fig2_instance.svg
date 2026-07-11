@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="760" viewBox="0 0 1500 760">
+  <defs>
+    <marker id="a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#334155"/>
+    </marker>
+    <marker id="a2g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#15803d"/>
+    </marker>
+  </defs>
+  <style>
+    .nodehead { font:bold 19px 'DejaVu Sans'; fill:#0f172a; }
+    .nodetype { font:italic 15px 'DejaVu Sans'; fill:#64748b; }
+    .edge { font:15px 'DejaVu Sans'; fill:#334155; }
+    .edgeg { font:bold 15px 'DejaVu Sans'; fill:#15803d; }
+  </style>
+  <rect width="1500" height="760" fill="white"/>
+
+  <!-- Focal pattern -->
+  <rect x="530" y="310" width="400" height="110" rx="14" fill="#dbeafe" stroke="#1d4ed8" stroke-width="3"/>
+  <text class="nodehead" x="730" y="355" text-anchor="middle">FE4441-01 &#8212; Igbin Drums, Band 1</text>
+  <text class="nodetype" x="730" y="385" text-anchor="middle">ycdo:DrumPattern</text>
+
+  <!-- Family -->
+  <rect x="80" y="150" width="280" height="90" rx="12" fill="#f1f5f9" stroke="#475569" stroke-width="2.5"/>
+  <text class="nodehead" x="220" y="188" text-anchor="middle">Igbin</text>
+  <text class="nodetype" x="220" y="215" text-anchor="middle">ycdo:DrumFamily</text>
+  <line x1="565" y1="310" x2="330" y2="240" stroke="#334155" stroke-width="2.5" marker-end="url(#a2)"/>
+  <text class="edge" x="380" y="258">ycdo:family</text>
+
+  <!-- Lead instrument -->
+  <rect x="80" y="450" width="280" height="90" rx="12" fill="#f1f5f9" stroke="#475569" stroke-width="2.5"/>
+  <text class="nodehead" x="220" y="488" text-anchor="middle">&#204;y&#225; Igbin</text>
+  <text class="nodetype" x="220" y="515" text-anchor="middle">ycdo:Instrument</text>
+  <line x1="565" y1="420" x2="330" y2="480" stroke="#334155" stroke-width="2.5" marker-end="url(#a2)"/>
+  <text class="edge" x="360" y="435">ycdo:leadInstrument</text>
+
+  <!-- Ceremony -->
+  <rect x="1080" y="150" width="340" height="90" rx="12" fill="#fef9c3" stroke="#a16207" stroke-width="2.5"/>
+  <text class="nodehead" x="1250" y="188" text-anchor="middle">Festival of Orishanla</text>
+  <text class="nodetype" x="1250" y="215" text-anchor="middle">ycdo:Ceremony</text>
+  <line x1="895" y1="310" x2="1115" y2="240" stroke="#334155" stroke-width="2.5" marker-end="url(#a2)"/>
+  <text class="edge" x="900" y="262">ycdo:performedInCeremony</text>
+
+  <!-- Orisha -->
+  <rect x="1120" y="450" width="260" height="90" rx="12" fill="#dcfce7" stroke="#15803d" stroke-width="2.5"/>
+  <text class="nodehead" x="1250" y="488" text-anchor="middle">Obatala (Orishanla)</text>
+  <text class="nodetype" x="1250" y="515" text-anchor="middle">ycdo:Orisha</text>
+  <!-- ceremony -> orisha -->
+  <line x1="1250" y1="240" x2="1250" y2="442" stroke="#334155" stroke-width="2.5" marker-end="url(#a2)"/>
+  <text class="edge" x="1268" y="345">ycdo:forOrisha</text>
+  <!-- inferred pattern -> orisha -->
+  <line x1="930" y1="400" x2="1112" y2="470" stroke="#15803d" stroke-width="3" stroke-dasharray="10 7" marker-end="url(#a2g)"/>
+  <text class="edgeg" x="790" y="452">ycdo:hasOrishaAssociation</text>
+  <text class="edgeg" x="850" y="475">(inferred)</text>
+
+  <!-- Recording -->
+  <rect x="530" y="600" width="330" height="90" rx="12" fill="#f1f5f9" stroke="#475569" stroke-width="2.5"/>
+  <text class="nodehead" x="695" y="638" text-anchor="middle">rec-FE4441-01</text>
+  <text class="nodetype" x="695" y="665" text-anchor="middle">ycdo:Recording &#183; Folkways FE 4441</text>
+  <line x1="730" y1="420" x2="712" y2="592" stroke="#334155" stroke-width="2.5" marker-end="url(#a2)"/>
+  <text class="edge" x="745" y="520">ycdo:hasRecording</text>
+
+  <!-- Region -->
+  <rect x="1080" y="600" width="240" height="90" rx="12" fill="#f1f5f9" stroke="#475569" stroke-width="2.5"/>
+  <text class="nodehead" x="1200" y="638" text-anchor="middle">Oyo (Nigeria)</text>
+  <text class="nodetype" x="1200" y="665" text-anchor="middle">ycdo:Region</text>
+  <line x1="860" y1="645" x2="1072" y2="645" stroke="#334155" stroke-width="2.5" marker-end="url(#a2)"/>
+  <text class="edge" x="880" y="632">ycdo:recordedInRegion</text>
+
+  <!-- Legend -->
+  <rect x="80" y="30" width="620" height="64" rx="10" fill="white" stroke="#94a3b8" stroke-width="1.5"/>
+  <line x1="105" y1="52" x2="175" y2="52" stroke="#334155" stroke-width="2.5"/>
+  <text class="edge" x="188" y="58">asserted in the archival record</text>
+  <line x1="105" y1="80" x2="175" y2="80" stroke="#15803d" stroke-width="3" stroke-dasharray="10 7"/>
+  <text class="edgeg" x="188" y="86">materialised by the OWL 2 property chain (reasoner)</text>
+</svg>
