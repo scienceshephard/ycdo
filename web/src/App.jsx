@@ -74,8 +74,19 @@ export default function App() {
   const [stats, setStats] = useState(null);
   const [facetsMeta, setFacetsMeta] = useState([]);
   const [text, setText] = useState("");
-  const [filters, setFilters] = useState({});
-  const [expand, setExpand] = useState(true);
+  // Facet selections can be supplied in the URL (?orisha=Obatala&expand=1) so a
+  // particular view is shareable and reproducible, e.g. for figures in a paper.
+  const [filters, setFilters] = useState(() => {
+    const qs = new URLSearchParams(window.location.search);
+    const f = {};
+    for (const k of ["orisha", "ceremony", "ratio", "instrument", "family", "region", "lineage", "validation"]) {
+      const v = qs.getAll(k).flatMap((x) => x.split(","));
+      if (v.length) f[k] = v;
+    }
+    return f;
+  });
+  const [expand, setExpand] = useState(
+    () => new URLSearchParams(window.location.search).get("expand") !== "0");
   const [data, setData] = useState(null);
   const [detail, setDetail] = useState(null);
 

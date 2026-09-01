@@ -54,6 +54,40 @@ npm run server       # API on :4000
 npm run web:dev      # Vite dev server on :5173, proxies /api to :4000
 ```
 
+### The Python tools
+
+`tools/` needs `rdflib`, `owlrl` and `python-docx`, which live in the project venv.
+Plain `python tools/evaluate.py` will fail with `ModuleNotFoundError: No module
+named 'rdflib'` — activate first, or call the venv interpreter directly:
+
+```bash
+source .venv/bin/activate      # then plain `python` works
+python tools/evaluate.py       # reproduces the paper's Tables 5 and 6
+
+# or, without activating:
+.venv/bin/python tools/evaluate.py
+```
+
+If the venv is missing, recreate it with:
+
+```bash
+python3 -m venv .venv && .venv/bin/python -m pip install rdflib owlrl python-docx
+```
+
+| Script | Purpose |
+| --- | --- |
+| `tools/evaluate.py` | reproduces the published retrieval evaluation |
+| `tools/ablation.py` | the five diagnostics that can fail (see `docs/EVALUATION-PROTOCOL.md`) |
+| `tools/make_annotation_sheets.py` | builds blind relevance-judgement sheets |
+| `tools/agreement.py` | Fleiss' / Cohen's kappa, emits a consensus gold standard |
+| `tools/europeana_probe.py` | measures which YCDO properties external data can populate |
+| `tools/enrich_europeana.py` | extracts ceremony and deity tags from Europeana titles |
+
+`tools/convert_corpus.py` is **retired**: it reads a `sources` block that the
+committed `data/corpus.json` no longer has, so running it would overwrite the 31
+real records in `data/corpus.ttl` with the 20 synthetic ones. Treat
+`data/corpus.ttl` as the source of truth.
+
 Regenerate the data or the gold standard if you change the corpus:
 
 ```bash

@@ -1,0 +1,530 @@
+@prefix ycdo: <https://ycdo.org/ontology/> .
+@prefix eu:   <https://ycdo.org/id/europeana/> .
+@prefix dct:  <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+# Ceremony and deity tags extracted from Europeana titles by
+# tools/enrich_europeana.py. EVERY tag is machine-extracted, carries the
+# substring that produced it in ycdo:extractionEvidence, and is marked
+# ycdo:validationStatus "machine-extracted". None of it is curator-
+# verified. Load this file ONLY alongside an explicit statement that the
+# figures include machine-extracted metadata.
+
+# --- vocabulary missing from ontology/ycdo.ttl ---
+ycdo:Agbadji a ycdo:Orisha ; rdfs:label "Agbadji" .
+ycdo:Iyanla a ycdo:Orisha ; rdfs:label "Iyanla" .
+ycdo:Shapana a ycdo:Orisha ; rdfs:label "Shapana" .
+ycdo:Gelede-Ceremony a ycdo:Ceremony ; rdfs:label "Gelede Ceremony" .
+
+eu:2059219-data-sounds-ark-12148-cb37824231x a ycdo:DrumPattern, ycdo:ExternalHeritageItem ;
+    dct:title "Ara ni mo da : Yoruba folk song Esu gba-gbe : Yoruba folk song / Yoruba singers ; with piano accompaniment" ;
+    dct:identifier "/2059219/data_sounds_ark__12148_cb37824231x" ;
+    ycdo:validationStatus "machine-extracted" ;
+    ycdo:extractionEvidence "a folk song Esu gba-gbe : Yoruba fo" ;
+    ycdo:hasOrishaAssociation ycdo:Eshu ;
+    dct:source "National Library of France" ;
+    ycdo:hasRecording eu:rec-2059219-data-sounds-ark-12148-cb37824231x .
+
+eu:rec-2059219-data-sounds-ark-12148-cb37824231x a ycdo:Recording ;
+    ycdo:recordingUri "http://gallica.bnf.fr/ark:/12148/bpt6k127222n" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-17224 a ycdo:DrumPattern, ycdo:ExternalHeritageItem ;
+    dct:title "Danse des adeptes des divinits Agbadji et Shapanan, extrait d'une suite de chants de danse" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_17224_" ;
+    ycdo:validationStatus "machine-extracted" ;
+    ycdo:extractionEvidence "es divinits Agbadji et Shapanan" ;
+    ycdo:hasOrishaAssociation ycdo:Agbadji ;
+    ycdo:hasOrishaAssociation ycdo:Shapana ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:hasRecording eu:rec-2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-17224 .
+
+eu:rec-2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-17224 a ycdo:Recording ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/17224/" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18052 a ycdo:DrumPattern, ycdo:ExternalHeritageItem ;
+    dct:title "Ceremonie Pour Ogun Igboigbo, Dieu Du Fer** Ceremony For Ogun Igboigbo, God of the Iron * *" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_18052_" ;
+    ycdo:validationStatus "machine-extracted" ;
+    ycdo:extractionEvidence "Ceremonie Pour Ogun Igboigbo, D" ;
+    ycdo:performedInCeremony ycdo:Ogun-Festival ;
+    ycdo:hasOrishaAssociation ycdo:Ogun ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:hasRecording eu:rec-2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18052 .
+
+eu:rec-2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18052 a ycdo:Recording ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/18052/" ;
+    ycdo:recordedInRegion ycdo:Ketou .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18101 a ycdo:DrumPattern, ycdo:ExternalHeritageItem ;
+    dct:title "Ceremonie Pour Ogun Igbo Igbo, Dieu Du Fer** Ceremony For Ogun Igbo Igbo, God of the Iron * *" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_18101_" ;
+    ycdo:validationStatus "machine-extracted" ;
+    ycdo:extractionEvidence "Ceremonie Pour Ogun Igbo Igbo," ;
+    ycdo:performedInCeremony ycdo:Ogun-Festival ;
+    ycdo:hasOrishaAssociation ycdo:Ogun ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:hasRecording eu:rec-2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18101 .
+
+eu:rec-2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18101 a ycdo:Recording ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/18101/" ;
+    ycdo:recordedInRegion ycdo:Ketou .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18102 a ycdo:DrumPattern, ycdo:ExternalHeritageItem ;
+    dct:title "Offrande1eres Ignames A Shango**, Salutations Aux Orisha Offering1eres Ignames A Shango * *, Greetings To the Orisha" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_18102_" ;
+    ycdo:validationStatus "machine-extracted" ;
+    ycdo:extractionEvidence "Offrande1eres Ignames A Shango**, Salutati" ;
+    ycdo:performedInCeremony ycdo:Sango-Worship ;
+    ycdo:hasOrishaAssociation ycdo:Sango ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:hasRecording eu:rec-2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18102 .
+
+eu:rec-2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18102 a ycdo:Recording ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/18102/" ;
+    ycdo:recordedInRegion ycdo:Ketou .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18104 a ycdo:DrumPattern, ycdo:ExternalHeritageItem ;
+    dct:title "Offering1eres Ignames A Shango * *, Greetings To the Orisha Offrande1eres Ignames A Shango**, Salutations Aux Orisha" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_18104_" ;
+    ycdo:validationStatus "machine-extracted" ;
+    ycdo:extractionEvidence "Offering1eres Ignames A Shango * *, Greeti" ;
+    ycdo:performedInCeremony ycdo:Sango-Worship ;
+    ycdo:hasOrishaAssociation ycdo:Sango ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:hasRecording eu:rec-2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18104 .
+
+eu:rec-2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18104 a ycdo:Recording ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/18104/" ;
+    ycdo:recordedInRegion ycdo:Ketou .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18105 a ycdo:DrumPattern, ycdo:ExternalHeritageItem ;
+    dct:title "Offrande1eres Ignames A Shango**, Priere A  Shango" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_18105_" ;
+    ycdo:validationStatus "machine-extracted" ;
+    ycdo:extractionEvidence "Offrande1eres Ignames A Shango**, Priere A" ;
+    ycdo:performedInCeremony ycdo:Sango-Worship ;
+    ycdo:hasOrishaAssociation ycdo:Sango ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:hasRecording eu:rec-2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18105 .
+
+eu:rec-2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18105 a ycdo:Recording ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/18105/" ;
+    ycdo:recordedInRegion ycdo:Ketou .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18111 a ycdo:DrumPattern, ycdo:ExternalHeritageItem ;
+    dct:title "Offrande1eres Ignames A Shango**" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_18111_" ;
+    ycdo:validationStatus "machine-extracted" ;
+    ycdo:extractionEvidence "Offrande1eres Ignames A Shango**" ;
+    ycdo:performedInCeremony ycdo:Sango-Worship ;
+    ycdo:hasOrishaAssociation ycdo:Sango ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:hasRecording eu:rec-2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18111 .
+
+eu:rec-2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18111 a ycdo:Recording ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/18111/" ;
+    ycdo:recordedInRegion ycdo:Ketou .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18119 a ycdo:DrumPattern, ycdo:ExternalHeritageItem ;
+    dct:title "Offrande1eres Ignames A Shango**pour Appeler Les Orisha" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_18119_" ;
+    ycdo:validationStatus "machine-extracted" ;
+    ycdo:extractionEvidence "Offrande1eres Ignames A Shango**pour Appel" ;
+    ycdo:performedInCeremony ycdo:Sango-Worship ;
+    ycdo:hasOrishaAssociation ycdo:Sango ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:hasRecording eu:rec-2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18119 .
+
+eu:rec-2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18119 a ycdo:Recording ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/18119/" ;
+    ycdo:recordedInRegion ycdo:Ketou .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18120 a ycdo:DrumPattern, ycdo:ExternalHeritageItem ;
+    dct:title "Offering1eres Ignames A Shango * *, 3 / Offrande1eres Ignames A Shango**, 3/" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_18120_" ;
+    ycdo:validationStatus "machine-extracted" ;
+    ycdo:extractionEvidence "Offering1eres Ignames A Shango * *, 3 / Of" ;
+    ycdo:performedInCeremony ycdo:Sango-Worship ;
+    ycdo:hasOrishaAssociation ycdo:Sango ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:hasRecording eu:rec-2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18120 .
+
+eu:rec-2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18120 a ycdo:Recording ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/18120/" ;
+    ycdo:recordedInRegion ycdo:Ketou .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18142 a ycdo:DrumPattern, ycdo:ExternalHeritageItem ;
+    dct:title "Veillee Pour Les Revenants/1st Bob. Veillee Pour Les Revenants /1ere Bob." ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_18142_" ;
+    ycdo:validationStatus "machine-extracted" ;
+    ycdo:extractionEvidence "Veillee Pour Les Revenants/1st Bob. Ve" ;
+    ycdo:performedInCeremony ycdo:Egungun-Masquerade ;
+    ycdo:hasOrishaAssociation ycdo:Egungun ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:hasRecording eu:rec-2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18142 .
+
+eu:rec-2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18142 a ycdo:Recording ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/18142/" ;
+    ycdo:recordedInRegion ycdo:Ouidah .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18144 a ycdo:DrumPattern, ycdo:ExternalHeritageItem ;
+    dct:title "Veillee Pour Les Revenants /2me Bob.*" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_18144_" ;
+    ycdo:validationStatus "machine-extracted" ;
+    ycdo:extractionEvidence "Veillee Pour Les Revenants /2me Bob.*" ;
+    ycdo:performedInCeremony ycdo:Egungun-Masquerade ;
+    ycdo:hasOrishaAssociation ycdo:Egungun ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:hasRecording eu:rec-2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18144 .
+
+eu:rec-2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18144 a ycdo:Recording ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/18144/" ;
+    ycdo:recordedInRegion ycdo:Ouidah .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18148 a ycdo:DrumPattern, ycdo:ExternalHeritageItem ;
+    dct:title "Veillee Pour Les Revenants /3me Bob.*" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_18148_" ;
+    ycdo:validationStatus "machine-extracted" ;
+    ycdo:extractionEvidence "Veillee Pour Les Revenants /3me Bob.*" ;
+    ycdo:performedInCeremony ycdo:Egungun-Masquerade ;
+    ycdo:hasOrishaAssociation ycdo:Egungun ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:hasRecording eu:rec-2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18148 .
+
+eu:rec-2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18148 a ycdo:Recording ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/18148/" ;
+    ycdo:recordedInRegion ycdo:Ouidah .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18152 a ycdo:DrumPattern, ycdo:ExternalHeritageItem ;
+    dct:title "Veillee Pour Les Revenants /4me Bob.*" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_18152_" ;
+    ycdo:validationStatus "machine-extracted" ;
+    ycdo:extractionEvidence "Veillee Pour Les Revenants /4me Bob.*" ;
+    ycdo:performedInCeremony ycdo:Egungun-Masquerade ;
+    ycdo:hasOrishaAssociation ycdo:Egungun ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:hasRecording eu:rec-2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18152 .
+
+eu:rec-2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18152 a ycdo:Recording ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/18152/" ;
+    ycdo:recordedInRegion ycdo:Ouidah .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18156 a ycdo:DrumPattern, ycdo:ExternalHeritageItem ;
+    dct:title "Veillee Pour Les Revenants /5me Bob,fin Veillee Pour Les Revenants/5me Bob, end" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_18156_" ;
+    ycdo:validationStatus "machine-extracted" ;
+    ycdo:extractionEvidence "Veillee Pour Les Revenants /5me Bob,fi" ;
+    ycdo:performedInCeremony ycdo:Egungun-Masquerade ;
+    ycdo:hasOrishaAssociation ycdo:Egungun ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:hasRecording eu:rec-2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18156 .
+
+eu:rec-2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18156 a ycdo:Recording ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/18156/" ;
+    ycdo:recordedInRegion ycdo:Ouidah .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18208 a ycdo:DrumPattern, ycdo:ExternalHeritageItem ;
+    dct:title "Ceremonie Pour Ogun Igboigbo, Dieu Du Fer**:1ere Bob. Ceremony For Ogun Igboigbo, God Du Fer * *: 1st Bob." ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_18208_" ;
+    ycdo:validationStatus "machine-extracted" ;
+    ycdo:extractionEvidence "Ceremonie Pour Ogun Igboigbo, D" ;
+    ycdo:performedInCeremony ycdo:Ogun-Festival ;
+    ycdo:hasOrishaAssociation ycdo:Ogun ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:hasRecording eu:rec-2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18208 .
+
+eu:rec-2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18208 a ycdo:Recording ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/18208/" ;
+    ycdo:recordedInRegion ycdo:Ketou .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18225 a ycdo:DrumPattern, ycdo:ExternalHeritageItem ;
+    dct:title "Ceremony For Ogun Igboigbo, God Du Fer * *: 1st Bob. Ceremonie Pour Ogun Igboigbo, Dieu Du Fer**:1ere Bob." ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_18225_" ;
+    ycdo:validationStatus "machine-extracted" ;
+    ycdo:extractionEvidence "eremony For Ogun Igboigbo, God Du Fer" ;
+    ycdo:performedInCeremony ycdo:Ogun-Festival ;
+    ycdo:hasOrishaAssociation ycdo:Ogun ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:hasRecording eu:rec-2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18225 .
+
+eu:rec-2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18225 a ycdo:Recording ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/18225/" ;
+    ycdo:recordedInRegion ycdo:Ketou .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18226 a ycdo:DrumPattern, ycdo:ExternalHeritageItem ;
+    dct:title "Ceremonie Pour Ogun Igboigbo, Dieu Du Fer**:2emebob.,fin" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_18226_" ;
+    ycdo:validationStatus "machine-extracted" ;
+    ycdo:extractionEvidence "Ceremonie Pour Ogun Igboigbo, D" ;
+    ycdo:performedInCeremony ycdo:Ogun-Festival ;
+    ycdo:hasOrishaAssociation ycdo:Ogun ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:hasRecording eu:rec-2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18226 .
+
+eu:rec-2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18226 a ycdo:Recording ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/18226/" ;
+    ycdo:recordedInRegion ycdo:Ketou .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18230 a ycdo:DrumPattern, ycdo:ExternalHeritageItem ;
+    dct:title "Sortie De Masques -gelede_**" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_18230_" ;
+    ycdo:validationStatus "machine-extracted" ;
+    ycdo:extractionEvidence "Sortie De Masques -gelede_**" ;
+    ycdo:performedInCeremony ycdo:Gelede-Ceremony ;
+    ycdo:hasOrishaAssociation ycdo:Iyanla ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:hasRecording eu:rec-2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18230 .
+
+eu:rec-2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18230 a ycdo:Recording ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/18230/" ;
+    ycdo:recordedInRegion ycdo:Ketou .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18239 a ycdo:DrumPattern, ycdo:ExternalHeritageItem ;
+    dct:title "Ceremony For Ogun Igboigbo, God of the Iron * * Ceremonie Pour Ogun Igboigbo, Dieu Du Fer**" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_18239_" ;
+    ycdo:validationStatus "machine-extracted" ;
+    ycdo:extractionEvidence "eremony For Ogun Igboigbo, God of the" ;
+    ycdo:performedInCeremony ycdo:Ogun-Festival ;
+    ycdo:hasOrishaAssociation ycdo:Ogun ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:hasRecording eu:rec-2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18239 .
+
+eu:rec-2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18239 a ycdo:Recording ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/18239/" ;
+    ycdo:recordedInRegion ycdo:Ketou .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-2276 a ycdo:DrumPattern, ycdo:ExternalHeritageItem ;
+    dct:title "Ceremonie Pour Ogun Edeyi, Dieu Du Fer Ceremony For Ogun Edeyi, God Du Fer" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_2276_" ;
+    ycdo:validationStatus "machine-extracted" ;
+    ycdo:extractionEvidence "Ceremonie Pour Ogun Edeyi, Dieu" ;
+    ycdo:performedInCeremony ycdo:Ogun-Festival ;
+    ycdo:hasOrishaAssociation ycdo:Ogun ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:hasRecording eu:rec-2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-2276 .
+
+eu:rec-2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-2276 a ycdo:Recording ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/2276/" ;
+    ycdo:recordedInRegion ycdo:Benin .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-2279 a ycdo:DrumPattern, ycdo:ExternalHeritageItem ;
+    dct:title "Ceremony For Ogun Edeyi, God Du Fer Ceremonie Pour Ogun Edeyi, Dieu Du  Fer" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_2279_" ;
+    ycdo:validationStatus "machine-extracted" ;
+    ycdo:extractionEvidence "eremony For Ogun Edeyi, God Du Fer" ;
+    ycdo:performedInCeremony ycdo:Ogun-Festival ;
+    ycdo:hasOrishaAssociation ycdo:Ogun ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:hasRecording eu:rec-2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-2279 .
+
+eu:rec-2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-2279 a ycdo:Recording ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/2279/" ;
+    ycdo:recordedInRegion ycdo:Benin .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-28535 a ycdo:DrumPattern, ycdo:ExternalHeritageItem ;
+    dct:title "Ceremonie Pour Ogun Edeyi, Dieu Du  Fer* Ceremony For Ogun Edeyi, God Du Fer *" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_28535_" ;
+    ycdo:validationStatus "machine-extracted" ;
+    ycdo:extractionEvidence "Ceremonie Pour Ogun Edeyi, Dieu" ;
+    ycdo:performedInCeremony ycdo:Ogun-Festival ;
+    ycdo:hasOrishaAssociation ycdo:Ogun ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:hasRecording eu:rec-2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-28535 .
+
+eu:rec-2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-28535 a ycdo:Recording ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/28535/" ;
+    ycdo:recordedInRegion ycdo:Benin .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-3417 a ycdo:DrumPattern, ycdo:ExternalHeritageItem ;
+    dct:title "Salutations À Shango, Puis \"oriki\" De Shango" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_3417_" ;
+    ycdo:validationStatus "machine-extracted" ;
+    ycdo:extractionEvidence "Salutations À Shango, Puis \"orik" ;
+    ycdo:performedInCeremony ycdo:Sango-Worship ;
+    ycdo:hasOrishaAssociation ycdo:Sango ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:hasRecording eu:rec-2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-3417 .
+
+eu:rec-2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-3417 a ycdo:Recording ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/3417/" ;
+    ycdo:recordedInRegion ycdo:Sakete .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-42170 a ycdo:DrumPattern, ycdo:ExternalHeritageItem ;
+    dct:title "Chant du rituel de fertilité gèlèdè" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_42170_" ;
+    ycdo:validationStatus "machine-extracted" ;
+    ycdo:extractionEvidence "e fertilité gèlèdè" ;
+    ycdo:performedInCeremony ycdo:Gelede-Ceremony ;
+    ycdo:hasOrishaAssociation ycdo:Iyanla ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:hasRecording eu:rec-2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-42170 .
+
+eu:rec-2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-42170 a ycdo:Recording ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/42170/" ;
+    ycdo:recordedInRegion ycdo:Benin .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-49460 a ycdo:DrumPattern, ycdo:ExternalHeritageItem ;
+    dct:title "Conseils Et Proverbes Dits Par Un \"egun\" À Sa Famille Tips And Proverbs Say By An “egun” To His Family" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_49460_" ;
+    ycdo:validationStatus "machine-extracted" ;
+    ycdo:extractionEvidence "its Par Un \"egun\" À Sa Famil" ;
+    ycdo:performedInCeremony ycdo:Egungun-Masquerade ;
+    ycdo:hasOrishaAssociation ycdo:Egungun ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:hasRecording eu:rec-2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-49460 .
+
+eu:rec-2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-49460 a ycdo:Recording ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/49460/" ;
+    ycdo:recordedInRegion ycdo:Porto-Novo .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-49461 a ycdo:DrumPattern, ycdo:ExternalHeritageItem ;
+    dct:title "Histoire Des Signe D'ifa (=fa), \"itan Odu Ifa\"" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_49461_" ;
+    ycdo:validationStatus "machine-extracted" ;
+    ycdo:extractionEvidence "istoire Des Signe D'ifa (=fa), \"ita" ;
+    ycdo:performedInCeremony ycdo:Ifa-Divination ;
+    ycdo:hasOrishaAssociation ycdo:Orunmila ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:hasRecording eu:rec-2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-49461 .
+
+eu:rec-2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-49461 a ycdo:Recording ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/49461/" ;
+    ycdo:recordedInRegion ycdo:Ketou .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-49559 a ycdo:DrumPattern, ycdo:ExternalHeritageItem ;
+    dct:title "Chants at Shango Chants À Shango" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_49559_" ;
+    ycdo:validationStatus "machine-extracted" ;
+    ycdo:extractionEvidence "Chants at Shango Chants À Sh" ;
+    ycdo:performedInCeremony ycdo:Sango-Worship ;
+    ycdo:hasOrishaAssociation ycdo:Sango ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:hasRecording eu:rec-2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-49559 .
+
+eu:rec-2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-49559 a ycdo:Recording ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/49559/" ;
+    ycdo:recordedInRegion ycdo:Sakete .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-49561 a ycdo:DrumPattern, ycdo:ExternalHeritageItem ;
+    dct:title "Chants À Shango Chants at Shango" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_49561_" ;
+    ycdo:validationStatus "machine-extracted" ;
+    ycdo:extractionEvidence "Chants À Shango Chants at S" ;
+    ycdo:performedInCeremony ycdo:Sango-Worship ;
+    ycdo:hasOrishaAssociation ycdo:Sango ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:hasRecording eu:rec-2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-49561 .
+
+eu:rec-2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-49561 a ycdo:Recording ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/49561/" ;
+    ycdo:recordedInRegion ycdo:Sakete .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-49562 a ycdo:DrumPattern, ycdo:ExternalHeritageItem ;
+    dct:title "Cérémonie Annuelle De Shango (1) Odun Shango" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_49562_" ;
+    ycdo:validationStatus "machine-extracted" ;
+    ycdo:extractionEvidence "Cérémonie Annuelle De Shango (1) Odun Sh" ;
+    ycdo:performedInCeremony ycdo:Sango-Worship ;
+    ycdo:hasOrishaAssociation ycdo:Sango ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:hasRecording eu:rec-2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-49562 .
+
+eu:rec-2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-49562 a ycdo:Recording ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/49562/" ;
+    ycdo:recordedInRegion ycdo:Sakete .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-49662 a ycdo:DrumPattern, ycdo:ExternalHeritageItem ;
+    dct:title "Cérémonie Annuelle De Shango (2) Odun Shango" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_49662_" ;
+    ycdo:validationStatus "machine-extracted" ;
+    ycdo:extractionEvidence "Cérémonie Annuelle De Shango (2) Odun Sh" ;
+    ycdo:performedInCeremony ycdo:Sango-Worship ;
+    ycdo:hasOrishaAssociation ycdo:Sango ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:hasRecording eu:rec-2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-49662 .
+
+eu:rec-2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-49662 a ycdo:Recording ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/49662/" ;
+    ycdo:recordedInRegion ycdo:Sakete .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-49664 a ycdo:DrumPattern, ycdo:ExternalHeritageItem ;
+    dct:title "Odun Shango Cérémonie Annuelle De Shango (3)" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_49664_" ;
+    ycdo:validationStatus "machine-extracted" ;
+    ycdo:extractionEvidence "Odun Shango Cérémonie A" ;
+    ycdo:performedInCeremony ycdo:Sango-Worship ;
+    ycdo:hasOrishaAssociation ycdo:Sango ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:hasRecording eu:rec-2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-49664 .
+
+eu:rec-2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-49664 a ycdo:Recording ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/49664/" ;
+    ycdo:recordedInRegion ycdo:Sakete .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-49665 a ycdo:DrumPattern, ycdo:ExternalHeritageItem ;
+    dct:title "Odun Shango Cérémonie Annuelle De Shango (4)" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_49665_" ;
+    ycdo:validationStatus "machine-extracted" ;
+    ycdo:extractionEvidence "Odun Shango Cérémonie A" ;
+    ycdo:performedInCeremony ycdo:Sango-Worship ;
+    ycdo:hasOrishaAssociation ycdo:Sango ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:hasRecording eu:rec-2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-49665 .
+
+eu:rec-2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-49665 a ycdo:Recording ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/49665/" ;
+    ycdo:recordedInRegion ycdo:Sakete .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-49666 a ycdo:DrumPattern, ycdo:ExternalHeritageItem ;
+    dct:title "Odun Shango Cérémonie Annuelle De Shango (5)" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_49666_" ;
+    ycdo:validationStatus "machine-extracted" ;
+    ycdo:extractionEvidence "Odun Shango Cérémonie A" ;
+    ycdo:performedInCeremony ycdo:Sango-Worship ;
+    ycdo:hasOrishaAssociation ycdo:Sango ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:hasRecording eu:rec-2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-49666 .
+
+eu:rec-2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-49666 a ycdo:Recording ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/49666/" ;
+    ycdo:recordedInRegion ycdo:Sakete .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-49667 a ycdo:DrumPattern, ycdo:ExternalHeritageItem ;
+    dct:title "Odun Shango Cérémonie Annuelle De Shango (6): Prière À Shango" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_49667_" ;
+    ycdo:validationStatus "machine-extracted" ;
+    ycdo:extractionEvidence "Odun Shango Cérémonie A" ;
+    ycdo:performedInCeremony ycdo:Sango-Worship ;
+    ycdo:hasOrishaAssociation ycdo:Sango ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:hasRecording eu:rec-2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-49667 .
+
+eu:rec-2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-49667 a ycdo:Recording ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/49667/" ;
+    ycdo:recordedInRegion ycdo:Sakete .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-49668 a ycdo:DrumPattern, ycdo:ExternalHeritageItem ;
+    dct:title "Odun Shango Cérémonie Annuelle De Shango (7): Oriki De Shango" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_49668_" ;
+    ycdo:validationStatus "machine-extracted" ;
+    ycdo:extractionEvidence "Odun Shango Cérémonie A" ;
+    ycdo:performedInCeremony ycdo:Sango-Worship ;
+    ycdo:hasOrishaAssociation ycdo:Sango ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:hasRecording eu:rec-2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-49668 .
+
+eu:rec-2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-49668 a ycdo:Recording ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/49668/" ;
+    ycdo:recordedInRegion ycdo:Sakete .
+
+eu:2032013-Ethnologisches-Museum-Staatliche-Museen-zu-Berlin-DE-MUS-019118-1436743 a ycdo:DrumPattern, ycdo:ExternalHeritageItem ;
+    dct:title "igbin (iya nla) Zylindertrommel Cylinder drum" ;
+    dct:identifier "/2032013/Ethnologisches_Museum__Staatliche_Museen_zu_Berlin_DE_MUS_019118_1436743" ;
+    ycdo:validationStatus "machine-extracted" ;
+    ycdo:extractionEvidence "igbin (iya nla) Zylindertro" ;
+    ycdo:hasOrishaAssociation ycdo:Iyanla ;
+    dct:source "Ethnological Museum, Staatliche Museen zu Berlin" ;
+    ycdo:hasRecording eu:rec-2032013-Ethnologisches-Museum-Staatliche-Museen-zu-Berlin-DE-MUS-019118-1436 .
+
+eu:rec-2032013-Ethnologisches-Museum-Staatliche-Museen-zu-Berlin-DE-MUS-019118-1436 a ycdo:Recording ;
+    ycdo:recordingUri "http://www.smb-digital.de/eMuseumPlus?service=ExternalInterface&module=collection&objectId=1436743" .

@@ -2,13 +2,14 @@
 # Paste any single query into the Fuseki UI (http://localhost:3030/#/dataset/ycdo/query)
 # or POST it to http://localhost:3030/ycdo/sparql .
 #
-# CQ1 and CQ6 depend on inference: they return the ceremony-only patterns only
+# CQ5 and CQ6 depend on inference: they return the ceremony-only records only
 # because the endpoint materialises the Orisha property chain. Run them against
-# a non-reasoning endpoint and you will see recall drop, which is the keyword
-# vs semantic comparison in the paper.
+# /ycdo-base (no reasoning) and recall drops, which is the keyword versus
+# semantic comparison in the paper.
 
 PREFIX ycdo: <https://ycdo.org/ontology/>
 PREFIX dct:  <http://purl.org/dc/terms/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 
 # CQ1 - Which patterns are associated with the Orisha Sango?
 SELECT ?code ?title WHERE {
@@ -16,35 +17,36 @@ SELECT ?code ?title WHERE {
      ycdo:hasOrishaAssociation ycdo:Sango .
 }
 
-# CQ2 - List all patterns in a 3:4 ratio recorded in Oyo State.
+# CQ2 - List the ternary-rhythm patterns recorded in Pobe.
 SELECT ?code ?title WHERE {
   ?p a ycdo:DrumPattern ; dct:identifier ?code ; dct:title ?title ;
-     ycdo:hasRhythmicRatio ycdo:Ratio-3-4 ;
+     ycdo:hasRhythmicRatio ycdo:Ratio-Ternary ;
      ycdo:hasRecording ?r .
-  ?r ycdo:recordedInRegion ycdo:Oyo .
+  ?r ycdo:recordedInRegion ycdo:Pobe .
 }
 
-# CQ3 - Which patterns feature the Iya Ilu as the lead instrument?
+# CQ3 - Which patterns feature the iya ilu as the lead instrument?
 SELECT ?code ?title WHERE {
   ?p a ycdo:DrumPattern ; dct:identifier ?code ; dct:title ?title ;
      ycdo:leadInstrument ycdo:iya-ilu .
 }
 
-# CQ4 - Which patterns are performed in the Ogun Festival?
+# CQ4 - Which patterns are performed in the Egungun masquerade?
 SELECT ?code ?title WHERE {
   ?p a ycdo:DrumPattern ; dct:identifier ?code ; dct:title ?title ;
-     ycdo:performedInCeremony ycdo:Ogun-Festival .
+     ycdo:performedInCeremony ycdo:Egungun-Masquerade .
 }
 
-# CQ5 - Find patterns performed within the Ayan Agalu lineage.
-SELECT ?code ?title ?drummer WHERE {
-  ?p a ycdo:DrumPattern ; dct:identifier ?code ; dct:title ?title ;
-     ycdo:performedBy ?d .
-  ?d ycdo:belongsToLineage ycdo:Ayan-Agalu ; rdfs:label ?drummer .
-}
-
-# CQ6 - Which patterns are associated with Osun across regions?
+# CQ5 - Which patterns are associated with Obatala (Orishanla)?
+#       FE4441-01/-02/-03 appear only under reasoning.
 SELECT ?code ?title WHERE {
   ?p a ycdo:DrumPattern ; dct:identifier ?code ; dct:title ?title ;
-     ycdo:hasOrishaAssociation ycdo:Osun .
+     ycdo:hasOrishaAssociation ycdo:Obatala .
+}
+
+# CQ6 - Which patterns are connected to Ifa divination (Orunmila)?
+#       SFW40440-19 appears only under reasoning.
+SELECT ?code ?title WHERE {
+  ?p a ycdo:DrumPattern ; dct:identifier ?code ; dct:title ?title ;
+     ycdo:hasOrishaAssociation ycdo:Orunmila .
 }

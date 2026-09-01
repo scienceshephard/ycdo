@@ -1,13 +1,17 @@
 # Yoruba Cultural Drum Ontology (YCDO)
 # Turtle serialisation of the TBox (classes and properties) and the controlled
 # vocabulary ABox (Orisha, ceremonies, instruments, regions, ratios, lineages).
-# Loaded by the triple store at start up. Authored with spaces around all
-# punctuation so the bundled minimal Turtle reader can tokenise it cleanly.
+# Authored in Protege 5.6 and served by Apache Jena Fuseki. The property chain on
+# hasOrishaAssociation is materialised by any OWL 2 DL reasoner (verified with Pellet
+# 2.2.0 in Protege 5.6.9 and with owlrl's OWL 2 RL closure);
+# fuseki/ycdo.rules states the same rule for Jena's GenericRuleReasoner, which does
+# not process OWL 2 property chains natively.
 
 @prefix ycdo: <https://ycdo.org/ontology/> .
 @prefix rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix owl:  <http://www.w3.org/2002/07/owl#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
 
 ### Classes
 ycdo:DrumPattern    a owl:Class ; rdfs:label "Drum Pattern" .
@@ -23,6 +27,10 @@ ycdo:DrumFamily     a owl:Class ; rdfs:label "Drum Family" .
 
 ### Object properties
 ycdo:hasOrishaAssociation a owl:ObjectProperty ; rdfs:domain ycdo:DrumPattern ; rdfs:range ycdo:Orisha ; owl:inverseOf ycdo:associatedPattern .
+
+### The Orisha property chain (OWL 2). A pattern performed in a ceremony that is
+### for an Orisha is itself associated with that Orisha.
+ycdo:hasOrishaAssociation owl:propertyChainAxiom ( ycdo:performedInCeremony ycdo:forOrisha ) .
 ycdo:performedInCeremony  a owl:ObjectProperty ; rdfs:domain ycdo:DrumPattern ; rdfs:range ycdo:Ceremony ; owl:inverseOf ycdo:hasPattern .
 ycdo:forOrisha            a owl:ObjectProperty ; rdfs:domain ycdo:Ceremony ; rdfs:range ycdo:Orisha ; owl:inverseOf ycdo:associatedCeremony .
 ycdo:hasRhythmicRatio     a owl:ObjectProperty ; rdfs:domain ycdo:DrumPattern ; rdfs:range ycdo:RhythmicRatio .
@@ -35,9 +43,18 @@ ycdo:belongsToLineage     a owl:ObjectProperty ; rdfs:domain ycdo:Drummer ; rdfs
 ycdo:family               a owl:ObjectProperty ; rdfs:domain ycdo:DrumPattern ; rdfs:range ycdo:DrumFamily .
 ycdo:memberOfEnsemble     a owl:ObjectProperty ; rdfs:domain ycdo:Instrument ; rdfs:range ycdo:DrumFamily .
 
+### Datatype properties
+ycdo:tempoBpm         a owl:DatatypeProperty ; rdfs:domain ycdo:DrumPattern ; rdfs:range xsd:integer ; rdfs:label "tempo (BPM)" .
+ycdo:occasion         a owl:DatatypeProperty ; rdfs:domain ycdo:DrumPattern ; rdfs:range xsd:string  ; rdfs:label "occasion" .
+ycdo:validationStatus a owl:DatatypeProperty ; rdfs:domain ycdo:DrumPattern ; rdfs:range xsd:string  ; rdfs:label "validation status" .
+ycdo:recordingUri     a owl:DatatypeProperty ; rdfs:domain ycdo:Recording   ; rdfs:range xsd:string  ; rdfs:label "recording URI" .
+
 ### Drum families
 ycdo:Bata   a ycdo:DrumFamily ; rdfs:label "Bata ensemble" .
 ycdo:Dundun a ycdo:DrumFamily ; rdfs:label "Dundun ensemble" .
+ycdo:Igbin  a ycdo:DrumFamily ; rdfs:label "Igbin ensemble" .
+ycdo:Bata-Igba       a ycdo:DrumFamily ; rdfs:label "Bata-Igba ensemble" .
+ycdo:Gelede-Ensemble a ycdo:DrumFamily ; rdfs:label "Gelede ensemble" .
 
 ### Orisha individuals
 ycdo:Sango    a ycdo:Orisha ; rdfs:label "Sango" .
@@ -49,6 +66,8 @@ ycdo:Egungun  a ycdo:Orisha ; rdfs:label "Egungun" .
 ycdo:Oya      a ycdo:Orisha ; rdfs:label "Oya" .
 ycdo:Orunmila a ycdo:Orisha ; rdfs:label "Orunmila" .
 ycdo:Eshu     a ycdo:Orisha ; rdfs:label "Eshu" .
+ycdo:Iyanla   a ycdo:Orisha ; rdfs:label "Iyanla" .
+ycdo:Shapana  a ycdo:Orisha ; rdfs:label "Shapana" .
 
 ### Ceremony individuals and their Orisha association (drives query expansion)
 ycdo:Sango-Worship      a ycdo:Ceremony ; rdfs:label "Sango Worship"      ; ycdo:forOrisha ycdo:Sango .
@@ -60,6 +79,10 @@ ycdo:Egungun-Masquerade a ycdo:Ceremony ; rdfs:label "Egungun Masquerade" ; ycdo
 ycdo:Oya-Rite           a ycdo:Ceremony ; rdfs:label "Oya Rite"           ; ycdo:forOrisha ycdo:Oya .
 ycdo:Ifa-Divination     a ycdo:Ceremony ; rdfs:label "Ifa Divination"     ; ycdo:forOrisha ycdo:Orunmila .
 ycdo:Eshu-Invocation    a ycdo:Ceremony ; rdfs:label "Eshu Invocation"    ; ycdo:forOrisha ycdo:Eshu .
+ycdo:Orishanla-Festival a ycdo:Ceremony ; rdfs:label "Festival of Orishanla" ; ycdo:forOrisha ycdo:Obatala .
+ycdo:Gelede-Ceremony    a ycdo:Ceremony ; rdfs:label "Gelede spectacle"    ; ycdo:forOrisha ycdo:Iyanla .
+# A wedding is a social occasion, not a deity rite: deliberately no forOrisha.
+ycdo:Wedding            a ycdo:Ceremony ; rdfs:label "Wedding" .
 
 ### Instrument individuals
 ycdo:iya-ilu        a ycdo:Instrument ; rdfs:label "Iya Ilu"        ; ycdo:memberOfEnsemble ycdo:Bata .
@@ -69,6 +92,8 @@ ycdo:iya-ilu-dundun a ycdo:Instrument ; rdfs:label "Iya Ilu Dundun" ; ycdo:membe
 ycdo:gangan         a ycdo:Instrument ; rdfs:label "Gangan"         ; ycdo:memberOfEnsemble ycdo:Dundun .
 ycdo:gudugudu       a ycdo:Instrument ; rdfs:label "Gudugudu"       ; ycdo:memberOfEnsemble ycdo:Dundun .
 ycdo:kerikeri       a ycdo:Instrument ; rdfs:label "Kerikeri"       ; ycdo:memberOfEnsemble ycdo:Dundun .
+ycdo:iya-igbin      a ycdo:Instrument ; rdfs:label "Iya Igbin"      ; ycdo:memberOfEnsemble ycdo:Igbin .
+ycdo:bata-igba      a ycdo:Instrument ; rdfs:label "Bata Igba"      ; ycdo:memberOfEnsemble ycdo:Bata-Igba .
 
 ### Region individuals
 ycdo:Oyo   a ycdo:Region ; rdfs:label "Oyo State" .
@@ -77,6 +102,11 @@ ycdo:Osun-Region a ycdo:Region ; rdfs:label "Osun State" .
 ycdo:Ogun-Region a ycdo:Region ; rdfs:label "Ogun State" .
 ycdo:Lagos a ycdo:Region ; rdfs:label "Lagos State" .
 ycdo:Ekiti a ycdo:Region ; rdfs:label "Ekiti State" .
+ycdo:Pobe      a ycdo:Region ; rdfs:label "Pobe" .
+ycdo:Ketou     a ycdo:Region ; rdfs:label "Ketou" .
+ycdo:Sakete    a ycdo:Region ; rdfs:label "Sakete" .
+ycdo:Adjarra   a ycdo:Region ; rdfs:label "Adjarra" .
+ycdo:Atchoukpa a ycdo:Region ; rdfs:label "Atchoukpa" .
 
 ### Rhythmic ratio individuals
 ycdo:Ratio-3-4  a ycdo:RhythmicRatio ; rdfs:label "3:4" .
@@ -84,6 +114,8 @@ ycdo:Ratio-3-8  a ycdo:RhythmicRatio ; rdfs:label "3:8" .
 ycdo:Ratio-4-12 a ycdo:RhythmicRatio ; rdfs:label "4:12" .
 ycdo:Ratio-2-3  a ycdo:RhythmicRatio ; rdfs:label "2:3" .
 ycdo:Ratio-12-8 a ycdo:RhythmicRatio ; rdfs:label "12:8" .
+ycdo:Ratio-Binary  a ycdo:RhythmicRatio ; rdfs:label "binary" .
+ycdo:Ratio-Ternary a ycdo:RhythmicRatio ; rdfs:label "ternary" .
 
 ### Lineage individuals
 ycdo:Ayan-Agalu a ycdo:Lineage ; rdfs:label "Ayan Agalu" .

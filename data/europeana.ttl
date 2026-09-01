@@ -1,0 +1,970 @@
+@prefix ycdo: <https://ycdo.org/ontology/> .
+@prefix eu:   <https://ycdo.org/id/europeana/> .
+@prefix dct:  <http://purl.org/dc/terms/> .
+@prefix edm:  <http://www.europeana.eu/schemas/edm/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+# Mappable subset of a Europeana query, emitted for coverage testing.
+# Typed ycdo:ExternalHeritageItem, NOT ycdo:DrumPattern: these records
+# lack ceremony, instrument and rhythm, so calling them DrumPatterns
+# would silently corrupt every facet count and evaluation figure.
+
+eu:2059219-data-sounds-ark-12148-cb37928548m a ycdo:ExternalHeritageItem ;
+    dct:title "Mede mi wa [Mina nouazou nayavo] : chant pour travailler les routes / Hounsou, chant solo d'homme ; choeur d'hommes ; accompagnement de cloche de fer" ;
+    dct:identifier "/2059219/data_sounds_ark__12148_cb37928548m" ;
+    dct:source "National Library of France" ;
+    ycdo:recordingUri "http://gallica.bnf.fr/ark:/12148/bpt6k128510r" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059219-data-sounds-ark-12148-cb379285478 a ycdo:ExternalHeritageItem ;
+    dct:title "M'Bouessa : chant des conscrits résignés / Hounsou, chant solo d'homme ; choeur d'hommes ; accompagnement de cloche de fer et de battements de mains" ;
+    dct:identifier "/2059219/data_sounds_ark__12148_cb379285478" ;
+    dct:source "National Library of France" ;
+    ycdo:recordingUri "http://gallica.bnf.fr/ark:/12148/bpt6k128508f" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059219-data-sounds-ark-12148-cb37824231x a ycdo:ExternalHeritageItem ;
+    dct:title "Ara ni mo da : Yoruba folk song" ;
+    dct:identifier "/2059219/data_sounds_ark__12148_cb37824231x" ;
+    dct:source "National Library of France" ;
+    ycdo:recordingUri "http://gallica.bnf.fr/ark:/12148/bpt6k127222n" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059219-data-sounds-ark-12148-cb378242328 a ycdo:ExternalHeritageItem ;
+    dct:title "Ka du pe lowo doherty : Yoruba folk song" ;
+    dct:identifier "/2059219/data_sounds_ark__12148_cb378242328" ;
+    dct:source "National Library of France" ;
+    ycdo:recordingUri "http://gallica.bnf.fr/ark:/12148/bpt6k1272231" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059219-data-sounds-ark-12148-cb37824229c a ycdo:ExternalHeritageItem ;
+    dct:title "Adeoti : Yoruba folk song / Yoruba singers, ens. voc. ; with piano accompaniment" ;
+    dct:identifier "/2059219/data_sounds_ark__12148_cb37824229c" ;
+    dct:source "National Library of France" ;
+    ycdo:recordingUri "http://gallica.bnf.fr/ark:/12148/bpt6k127220w" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059219-data-sounds-ark-12148-cb37824230k a ycdo:ExternalHeritageItem ;
+    dct:title "Ah ! te te : Yoruba folk song" ;
+    dct:identifier "/2059219/data_sounds_ark__12148_cb37824230k" ;
+    dct:source "National Library of France" ;
+    ycdo:recordingUri "http://gallica.bnf.fr/ark:/12148/bpt6k1272218" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059219-data-sounds-ark-12148-cb378242281 a ycdo:ExternalHeritageItem ;
+    dct:title "Alo kurekemureke / Yoruba folk song" ;
+    dct:identifier "/2059219/data_sounds_ark__12148_cb378242281" ;
+    dct:source "National Library of France" ;
+    ycdo:recordingUri "http://gallica.bnf.fr/ark:/12148/bpt6k127219z" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059219-data-sounds-ark-12148-cb37824227p a ycdo:ExternalHeritageItem ;
+    dct:title "Oye tolekomi : Yoruba folksong / Yoruba singers, ens. voc. ; unaccompanied" ;
+    dct:identifier "/2059219/data_sounds_ark__12148_cb37824227p" ;
+    dct:source "National Library of France" ;
+    ycdo:recordingUri "http://gallica.bnf.fr/ark:/12148/bpt6k127218k" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:981-https-www-searchculture-gr-aggregator-edm-KEEL-Academy-000140-137929 a ycdo:ExternalHeritageItem ;
+    dct:title "Agogo" ;
+    dct:identifier "/981/https___www_searchculture_gr_aggregator_edm_KEEL_Academy_000140_137929" ;
+    dct:source "Academy of Athens" ;
+    ycdo:recordingUri "https://repo.academyofathens.gr/archive/item/137929" ;
+    edm:type "IMAGE" ;
+    dct:spatial "Greece" .
+
+eu:1467-https-soundcloud-com-iroko-theatre-company-richard-olatunde-baker-si-400e33 a ycdo:ExternalHeritageItem ;
+    dct:title "Richard Olatunde Baker" ;
+    dct:identifier "/1467/https___soundcloud_com_iroko_theatre_company_richard_olatunde_baker_si_400e3326449f4544adcb07cddccdfafe_utm_source_clipboard_utm_medium_text_utm_campaign_social_sharing" ;
+    dct:source "IROKO Theatre Company" ;
+    ycdo:recordingUri "https://hfh.irokotheatre.org.uk/team/richard-olatunde-baker/" ;
+    edm:type "SOUND" ;
+    dct:spatial "United Kingdom" .
+
+eu:1467-https-soundcloud-com-iroko-theatre-company-toyin-agbetu-final-edit a ycdo:ExternalHeritageItem ;
+    dct:title "Dr Toyin Agbetu" ;
+    dct:identifier "/1467/https___soundcloud_com_iroko_theatre_company_toyin_agbetu_final_edit" ;
+    dct:source "IROKO Theatre Company" ;
+    ycdo:recordingUri "https://hfh.irokotheatre.org.uk/team/dr-toyin-agbetu-2/" ;
+    edm:type "SOUND" ;
+    dct:spatial "United Kingdom" .
+
+eu:2058207-10970-objects-H422936 a ycdo:ExternalHeritageItem ;
+    dct:title "Osun, deessa de l'aigua dolça i els rius, acompanyada d'assistents" ;
+    dct:identifier "/2058207/10970_objects_H422936" ;
+    dct:source "Museum of Cultures of the World" ;
+    ycdo:recordingUri "http://hdl.handle.net/10970/objects/H422936" ;
+    edm:type "IMAGE" ;
+    dct:spatial "Spain" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-12747 a ycdo:ExternalHeritageItem ;
+    dct:title "Chœurs et tambours Ogbon" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_12747_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/12747/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-16886 a ycdo:ExternalHeritageItem ;
+    dct:title "Premier chant mínɔ zojɛ : Axisi, axisi, axisi xóxó !" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_16886_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/16886/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-17224 a ycdo:ExternalHeritageItem ;
+    dct:title "Danse des adeptes des divinits Agbadji et Shapanan, extrait d'une suite de chants de danse" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_17224_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/17224/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18052 a ycdo:ExternalHeritageItem ;
+    dct:title "Ceremonie Pour Ogun Igboigbo, Dieu Du Fer**" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_18052_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/18052/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18068 a ycdo:ExternalHeritageItem ;
+    dct:title "Ceremonie Pour Ogun Igboigbo, Dieu Du Fer**" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_18068_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/18068/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18101 a ycdo:ExternalHeritageItem ;
+    dct:title "Ceremonie Pour Ogun Igbo Igbo, Dieu Du Fer**" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_18101_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/18101/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18102 a ycdo:ExternalHeritageItem ;
+    dct:title "Offrande1eres Ignames A Shango**, Salutations Aux Orisha" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_18102_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/18102/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18103 a ycdo:ExternalHeritageItem ;
+    dct:title "Offrande1eres Ignames A Shango**, Salutations Aux Orisha" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_18103_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/18103/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18104 a ycdo:ExternalHeritageItem ;
+    dct:title "Offering1eres Ignames A Shango * *, Greetings To the Orisha" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_18104_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/18104/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18105 a ycdo:ExternalHeritageItem ;
+    dct:title "Offrande1eres Ignames A Shango**, Priere A  Shango" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_18105_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/18105/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18106 a ycdo:ExternalHeritageItem ;
+    dct:title "Offering1eres Ignames A Shango * *, Greetings To the Orisha" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_18106_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/18106/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18107 a ycdo:ExternalHeritageItem ;
+    dct:title "Offering1eres Ignames A Shango * *, Greetings To the Orisha" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_18107_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/18107/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18108 a ycdo:ExternalHeritageItem ;
+    dct:title "Offrande1eres Ignames A Shango**, Salutations Aux Orisha" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_18108_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/18108/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18109 a ycdo:ExternalHeritageItem ;
+    dct:title "Offrande1eres Ignames A Shango**, Salutations Aux Orisha" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_18109_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/18109/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18110 a ycdo:ExternalHeritageItem ;
+    dct:title "Offering1eres Ignames A Shango * *, Greetings To the Orisha" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_18110_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/18110/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18111 a ycdo:ExternalHeritageItem ;
+    dct:title "Offrande1eres Ignames A Shango**" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_18111_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/18111/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18112 a ycdo:ExternalHeritageItem ;
+    dct:title "Offrande1eres Ignames A Shango**" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_18112_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/18112/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18113 a ycdo:ExternalHeritageItem ;
+    dct:title "Offrande1eres Ignames A Shango**" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_18113_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/18113/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18114 a ycdo:ExternalHeritageItem ;
+    dct:title "Offrande1eres Ignames A Shango**" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_18114_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/18114/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18115 a ycdo:ExternalHeritageItem ;
+    dct:title "Offrande1eres Ignames A Shango**" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_18115_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/18115/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18116 a ycdo:ExternalHeritageItem ;
+    dct:title "Offrande1eres Ignames A Shango**" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_18116_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/18116/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18117 a ycdo:ExternalHeritageItem ;
+    dct:title "Offrande1eres Ignames A Shango**" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_18117_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/18117/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18118 a ycdo:ExternalHeritageItem ;
+    dct:title "Offrande1eres Ignames A Shango**" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_18118_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/18118/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18119 a ycdo:ExternalHeritageItem ;
+    dct:title "Offrande1eres Ignames A Shango**pour Appeler Les Orisha" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_18119_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/18119/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18120 a ycdo:ExternalHeritageItem ;
+    dct:title "Offering1eres Ignames A Shango * *, 3 /" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_18120_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/18120/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18121 a ycdo:ExternalHeritageItem ;
+    dct:title "Offering1eres Ignames A Shango * *, 3 /" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_18121_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/18121/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18125 a ycdo:ExternalHeritageItem ;
+    dct:title "Soufflets De Forge" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_18125_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/18125/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18126 a ycdo:ExternalHeritageItem ;
+    dct:title "Soufflets De Forge" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_18126_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/18126/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18127 a ycdo:ExternalHeritageItem ;
+    dct:title "Soufflets De Forge" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_18127_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/18127/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18128 a ycdo:ExternalHeritageItem ;
+    dct:title "Soufflets De Forge" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_18128_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/18128/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18129 a ycdo:ExternalHeritageItem ;
+    dct:title "Chant For Le Fetiche _ atigali _" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_18129_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/18129/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18130 a ycdo:ExternalHeritageItem ;
+    dct:title "Songs For The Trituration of Leaves/1st Bob." ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_18130_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/18130/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18131 a ycdo:ExternalHeritageItem ;
+    dct:title "Songs For The Trituration of Leaves/1st Bob." ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_18131_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/18131/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18132 a ycdo:ExternalHeritageItem ;
+    dct:title "Songs For The Trituration of Leaves/1st Bob." ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_18132_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/18132/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18133 a ycdo:ExternalHeritageItem ;
+    dct:title "Chants Pour La Trituration Des Feuilles /1ere Bob." ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_18133_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/18133/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18134 a ycdo:ExternalHeritageItem ;
+    dct:title "Chants Pour La Trituration Des Feuilles /2me Bob.,fin" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_18134_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/18134/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18142 a ycdo:ExternalHeritageItem ;
+    dct:title "Veillee Pour Les Revenants/1st Bob." ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_18142_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/18142/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18143 a ycdo:ExternalHeritageItem ;
+    dct:title "Veillee Pour Les Revenants/1st Bob." ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_18143_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/18143/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18144 a ycdo:ExternalHeritageItem ;
+    dct:title "Veillee Pour Les Revenants /2me Bob.*" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_18144_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/18144/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18145 a ycdo:ExternalHeritageItem ;
+    dct:title "Veillee Pour Les Revenants /2me Bob.*" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_18145_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/18145/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18146 a ycdo:ExternalHeritageItem ;
+    dct:title "Veillee Pour Les Revenants /2me Bob.*" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_18146_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/18146/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18147 a ycdo:ExternalHeritageItem ;
+    dct:title "Veillee Pour Les Revenants /2me Bob.*" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_18147_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/18147/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18148 a ycdo:ExternalHeritageItem ;
+    dct:title "Veillee Pour Les Revenants /3me Bob.*" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_18148_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/18148/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18149 a ycdo:ExternalHeritageItem ;
+    dct:title "Veillee Pour Les Revenants /3me Bob.*" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_18149_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/18149/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18150 a ycdo:ExternalHeritageItem ;
+    dct:title "Veillee Pour Les Revenants /3me Bob.*" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_18150_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/18150/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18151 a ycdo:ExternalHeritageItem ;
+    dct:title "Veillee Pour Les Revenants /3me Bob.*" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_18151_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/18151/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18152 a ycdo:ExternalHeritageItem ;
+    dct:title "Veillee Pour Les Revenants /4me Bob.*" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_18152_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/18152/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18153 a ycdo:ExternalHeritageItem ;
+    dct:title "Veillee Pour Les Revenants /4me Bob.*" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_18153_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/18153/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18154 a ycdo:ExternalHeritageItem ;
+    dct:title "Veillee Pour Les Revenants /4me Bob.*" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_18154_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/18154/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18155 a ycdo:ExternalHeritageItem ;
+    dct:title "Veillee Pour Les Revenants /4me Bob.*" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_18155_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/18155/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18156 a ycdo:ExternalHeritageItem ;
+    dct:title "Veillee Pour Les Revenants /5me Bob,fin" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_18156_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/18156/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18208 a ycdo:ExternalHeritageItem ;
+    dct:title "Ceremonie Pour Ogun Igboigbo, Dieu Du Fer**:1ere Bob." ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_18208_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/18208/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18209 a ycdo:ExternalHeritageItem ;
+    dct:title "Ceremonie Pour Ogun Igboigbo, Dieu Du Fer**:1ere Bob." ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_18209_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/18209/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18210 a ycdo:ExternalHeritageItem ;
+    dct:title "Ceremonie Pour Ogun Igboigbo, Dieu Du Fer**:1ere Bob." ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_18210_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/18210/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18211 a ycdo:ExternalHeritageItem ;
+    dct:title "Ceremonie Pour Ogun Igboigbo, Dieu Du Fer**:1ere Bob." ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_18211_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/18211/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18225 a ycdo:ExternalHeritageItem ;
+    dct:title "Ceremony For Ogun Igboigbo, God Du Fer * *: 1st Bob." ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_18225_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/18225/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18226 a ycdo:ExternalHeritageItem ;
+    dct:title "Ceremonie Pour Ogun Igboigbo, Dieu Du Fer**:2emebob.,fin" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_18226_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/18226/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18227 a ycdo:ExternalHeritageItem ;
+    dct:title "Solo De Siffelt Cornu _ feer _" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_18227_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/18227/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18228 a ycdo:ExternalHeritageItem ;
+    dct:title "Langage Siffle" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_18228_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/18228/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18229 a ycdo:ExternalHeritageItem ;
+    dct:title "Langage Siffle" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_18229_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/18229/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18230 a ycdo:ExternalHeritageItem ;
+    dct:title "Sortie De Masques -gelede_**" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_18230_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/18230/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18231 a ycdo:ExternalHeritageItem ;
+    dct:title "Sortie De Masques -gelede_**" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_18231_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/18231/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18232 a ycdo:ExternalHeritageItem ;
+    dct:title "Sortie De Masques -gelede_**" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_18232_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/18232/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18239 a ycdo:ExternalHeritageItem ;
+    dct:title "Ceremony For Ogun Igboigbo, God of the Iron * *" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_18239_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/18239/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18252 a ycdo:ExternalHeritageItem ;
+    dct:title "Ritual song For the Cult of Shango" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_18252_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/18252/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18253 a ycdo:ExternalHeritageItem ;
+    dct:title "Ritual song For the Cult of Shango" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_18253_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/18253/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18254 a ycdo:ExternalHeritageItem ;
+    dct:title "Chant Rituel Pour Le Culte De Shango" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_18254_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/18254/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18255 a ycdo:ExternalHeritageItem ;
+    dct:title "Chant Rituel Pour Le Culte De Shango" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_18255_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/18255/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18256 a ycdo:ExternalHeritageItem ;
+    dct:title "Chant Rituel Pour Le Culte De Shango" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_18256_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/18256/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18257 a ycdo:ExternalHeritageItem ;
+    dct:title "Air Pour Faire Danser Dans Les Fetes" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_18257_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/18257/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18258 a ycdo:ExternalHeritageItem ;
+    dct:title "GOIN SHEKERE" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_18258_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/18258/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-18259 a ycdo:ExternalHeritageItem ;
+    dct:title "GOIN SHEKERE" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_18259_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/18259/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-2177 a ycdo:ExternalHeritageItem ;
+    dct:title "Suite D'airs/m. De Rejouissance Ou Ceremonie : 1" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_2177_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/2177/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-2178 a ycdo:ExternalHeritageItem ;
+    dct:title "Suite D'airs/m. De Rejouissance Ou Ceremonie : 2" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_2178_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/2178/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-2179 a ycdo:ExternalHeritageItem ;
+    dct:title "Suite D'airs/m. De Rejouissance Ou Ceremonie : 3" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_2179_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/2179/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-2180 a ycdo:ExternalHeritageItem ;
+    dct:title "Suite D'airs/m. De Rejouissance Ou Ceremonie : 4" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_2180_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/2180/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-2181 a ycdo:ExternalHeritageItem ;
+    dct:title "More Tunes/Music For Danser: I *" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_2181_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/2181/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-2182 a ycdo:ExternalHeritageItem ;
+    dct:title "Suite D'airs/musique Pour Danser : Ii*" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_2182_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/2182/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-2183 a ycdo:ExternalHeritageItem ;
+    dct:title "Suite D'airs/musique Pour Danser : Iii*" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_2183_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/2183/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-2184 a ycdo:ExternalHeritageItem ;
+    dct:title "Suite D'airs/musique Pour Danser : Iv*" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_2184_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/2184/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-2276 a ycdo:ExternalHeritageItem ;
+    dct:title "Ceremonie Pour Ogun Edeyi, Dieu Du Fer" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_2276_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/2276/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-2277 a ycdo:ExternalHeritageItem ;
+    dct:title "Ceremonie Pour Ogun Edeyi, Dieu Du  Fer" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_2277_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/2277/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-2278 a ycdo:ExternalHeritageItem ;
+    dct:title "Ceremonie Pour Ogun Edeyi, Dieu Du  Fer" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_2278_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/2278/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-2279 a ycdo:ExternalHeritageItem ;
+    dct:title "Ceremony For Ogun Edeyi, God Du Fer" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_2279_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/2279/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-28534 a ycdo:ExternalHeritageItem ;
+    dct:title "Suite D'airs/m. De Rejouissance Ou Ceremonie : 5*" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_28534_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/28534/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-28535 a ycdo:ExternalHeritageItem ;
+    dct:title "Ceremonie Pour Ogun Edeyi, Dieu Du  Fer*" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_28535_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/28535/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-28536 a ycdo:ExternalHeritageItem ;
+    dct:title "Ceremonie Pour Ogun Edeyi, Dieu Du  Fer*" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_28536_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/28536/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-31000 a ycdo:ExternalHeritageItem ;
+    dct:title "Musique de danse" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_31000_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/31000/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-31030 a ycdo:ExternalHeritageItem ;
+    dct:title "Chant des Mariwo" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_31030_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/31030/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-31031 a ycdo:ExternalHeritageItem ;
+    dct:title "Récitation pour les revenants" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_31031_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/31031/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-31032 a ycdo:ExternalHeritageItem ;
+    dct:title "Acclamations des femmes" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_31032_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/31032/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-31033 a ycdo:ExternalHeritageItem ;
+    dct:title "Souhaits du revenant à la famille" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_31033_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/31033/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-31034 a ycdo:ExternalHeritageItem ;
+    dct:title "Acclamations des femmes, puis choeur et tambours Ogbon" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_31034_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/31034/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-31035 a ycdo:ExternalHeritageItem ;
+    dct:title "Discours et chant du revenant, repris en choeur par les Mariwo" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_31035_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/31035/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-3416 a ycdo:ExternalHeritageItem ;
+    dct:title "Salutations \"oriki\" Faites Par Les Vieillards Aux Jeunes Filles De La Famille" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_3416_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/3416/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-3417 a ycdo:ExternalHeritageItem ;
+    dct:title "Salutations À Shango, Puis \"oriki\" De Shango" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_3417_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/3417/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-38594 a ycdo:ExternalHeritageItem ;
+    dct:title "Chant populaire d'amour : \"E oua ouo djafaio\" (chanté et épelé) ; conversation" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_38594_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/38594/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-39306 a ycdo:ExternalHeritageItem ;
+    dct:title "Chant populaire de guerre : \"Arra quaqua\" (chanté et épelé)" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_39306_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/39306/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-39307 a ycdo:ExternalHeritageItem ;
+    dct:title "Chant populaire de réjouissance" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_39307_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/39307/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-42170 a ycdo:ExternalHeritageItem ;
+    dct:title "Chant du rituel de fertilité gèlèdè" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_42170_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/42170/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-42271 a ycdo:ExternalHeritageItem ;
+    dct:title "Deuxième chant mínɔ zojɛ : Awú hwihwanhwihwan ! má lɛ klɛ !" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_42271_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/42271/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-42272 a ycdo:ExternalHeritageItem ;
+    dct:title "At my husband’s door" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_42272_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/42272/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-42273 a ycdo:ExternalHeritageItem ;
+    dct:title "Let me see the king of Belgium!" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_42273_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/42273/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-42274 a ycdo:ExternalHeritageItem ;
+    dct:title "The King of Alada became the River" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_42274_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/42274/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-42275 a ycdo:ExternalHeritageItem ;
+    dct:title "Le roi de Watodhé dit de mener grand tapage" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_42275_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/42275/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-42276 a ycdo:ExternalHeritageItem ;
+    dct:title "Septième chant mínɔ zojɛ : Axɔlú Gbɛfá wesín hɔnnu" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_42276_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/42276/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-42277 a ycdo:ExternalHeritageItem ;
+    dct:title "Huitième chant mínɔ zojɛ : Kanhwɛnlέnsú Zokwin ᶁɔ" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_42277_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/42277/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .
+
+eu:2059208-data-sounds-http-archives-crem-cnrs-fr-archives-items-42278 a ycdo:ExternalHeritageItem ;
+    dct:title "Neuvième chant mínɔ zojɛ : Ohɔnnu súᶁetɔ dé ní wá" ;
+    dct:identifier "/2059208/data_sounds_http___archives_crem_cnrs_fr_archives_items_42278_" ;
+    dct:source "Center for Research in Ethnomusicology" ;
+    ycdo:recordingUri "http://archives.crem-cnrs.fr/archives/items/42278/" ;
+    edm:type "SOUND" ;
+    dct:spatial "France" .

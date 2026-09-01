@@ -1,0 +1,822 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix id: <https://ycdo.org/id/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix ycdo: <https://ycdo.org/ontology/> .
+
+id:FE4441-01 a ycdo:DrumPattern ;
+    dct:identifier "FE4441-01" ;
+    dct:title "Igbin Drums — Band 1" ;
+    ycdo:family ycdo:Igbin ;
+    ycdo:hasRecording id:rec-FE4441-01 ;
+    ycdo:leadInstrument ycdo:iya-igbin ;
+    ycdo:occasion "festival" ;
+    ycdo:performedInCeremony ycdo:Orishanla-Festival ;
+    ycdo:validationStatus "archival-source" .
+
+id:FE4441-02 a ycdo:DrumPattern ;
+    dct:identifier "FE4441-02" ;
+    dct:title "Igbin Drums — Band 2" ;
+    ycdo:family ycdo:Igbin ;
+    ycdo:hasRecording id:rec-FE4441-02 ;
+    ycdo:leadInstrument ycdo:iya-igbin ;
+    ycdo:occasion "festival" ;
+    ycdo:performedInCeremony ycdo:Orishanla-Festival ;
+    ycdo:validationStatus "archival-source" .
+
+id:FE4441-03 a ycdo:DrumPattern ;
+    dct:identifier "FE4441-03" ;
+    dct:title "Igbin Drums — Band 3" ;
+    ycdo:family ycdo:Igbin ;
+    ycdo:hasRecording id:rec-FE4441-03 ;
+    ycdo:leadInstrument ycdo:iya-igbin ;
+    ycdo:occasion "festival" ;
+    ycdo:performedInCeremony ycdo:Orishanla-Festival ;
+    ycdo:validationStatus "archival-source" .
+
+id:FE4441-04 a ycdo:DrumPattern ;
+    dct:identifier "FE4441-04" ;
+    dct:title "Dundun Drums (Talking Drums)" ;
+    ycdo:family ycdo:Dundun ;
+    ycdo:hasRecording id:rec-FE4441-04 ;
+    ycdo:leadInstrument ycdo:iya-ilu-dundun ;
+    ycdo:occasion "praise drumming" ;
+    ycdo:validationStatus "archival-source" .
+
+id:FE4441-05 a ycdo:DrumPattern ;
+    dct:identifier "FE4441-05" ;
+    dct:title "Dundun Drums (Individual Parts)" ;
+    ycdo:family ycdo:Dundun ;
+    ycdo:hasRecording id:rec-FE4441-05 ;
+    ycdo:leadInstrument ycdo:iya-ilu-dundun ;
+    ycdo:occasion "demonstration" ;
+    ycdo:validationStatus "archival-source" .
+
+id:FE4441-06 a ycdo:DrumPattern ;
+    dct:identifier "FE4441-06" ;
+    dct:title "Dundun Drums and Shekere Rattles" ;
+    ycdo:family ycdo:Dundun ;
+    ycdo:hasRecording id:rec-FE4441-06 ;
+    ycdo:leadInstrument ycdo:iya-ilu-dundun ;
+    ycdo:occasion "social dance" ;
+    ycdo:validationStatus "archival-source" .
+
+id:FE4441-07 a ycdo:DrumPattern ;
+    dct:identifier "FE4441-07" ;
+    dct:title "Bata Drums: For Shango" ;
+    ycdo:family ycdo:Bata ;
+    ycdo:hasOrishaAssociation ycdo:Sango ;
+    ycdo:hasRecording id:rec-FE4441-07 ;
+    ycdo:leadInstrument ycdo:iya-ilu ;
+    ycdo:occasion "cult rhythm" ;
+    ycdo:validationStatus "archival-source" .
+
+id:FE4441-08 a ycdo:DrumPattern ;
+    dct:identifier "FE4441-08" ;
+    dct:title "Bata Drums: For Oya" ;
+    ycdo:family ycdo:Bata ;
+    ycdo:hasOrishaAssociation ycdo:Oya ;
+    ycdo:hasRecording id:rec-FE4441-08 ;
+    ycdo:leadInstrument ycdo:iya-ilu ;
+    ycdo:occasion "cult rhythm" ;
+    ycdo:validationStatus "archival-source" .
+
+id:FE4441-09 a ycdo:DrumPattern ;
+    dct:identifier "FE4441-09" ;
+    dct:title "Bata Drums: For Egungun" ;
+    ycdo:family ycdo:Bata ;
+    ycdo:hasOrishaAssociation ycdo:Egungun ;
+    ycdo:hasRecording id:rec-FE4441-09 ;
+    ycdo:leadInstrument ycdo:iya-ilu ;
+    ycdo:occasion "cult rhythm" ;
+    ycdo:validationStatus "archival-source" .
+
+id:FE4441-10 a ycdo:DrumPattern ;
+    dct:identifier "FE4441-10" ;
+    dct:title "Bata Drums: For Shapana" ;
+    ycdo:family ycdo:Bata ;
+    ycdo:hasOrishaAssociation ycdo:Shapana ;
+    ycdo:hasRecording id:rec-FE4441-10 ;
+    ycdo:leadInstrument ycdo:iya-ilu ;
+    ycdo:occasion "cult rhythm" ;
+    ycdo:validationStatus "archival-source" .
+
+id:FE4441-11 a ycdo:DrumPattern ;
+    dct:identifier "FE4441-11" ;
+    dct:title "Bata Drums: For Orishanla" ;
+    ycdo:family ycdo:Bata ;
+    ycdo:hasOrishaAssociation ycdo:Obatala ;
+    ycdo:hasRecording id:rec-FE4441-11 ;
+    ycdo:leadInstrument ycdo:iya-ilu ;
+    ycdo:occasion "cult rhythm" ;
+    ycdo:validationStatus "archival-source" .
+
+id:FE4441-12 a ycdo:DrumPattern ;
+    dct:identifier "FE4441-12" ;
+    dct:title "Bata Drums: For Eshu" ;
+    ycdo:family ycdo:Bata ;
+    ycdo:hasOrishaAssociation ycdo:Eshu ;
+    ycdo:hasRecording id:rec-FE4441-12 ;
+    ycdo:leadInstrument ycdo:iya-ilu ;
+    ycdo:occasion "cult rhythm" ;
+    ycdo:validationStatus "archival-source" .
+
+id:SFW40440-01 a ycdo:DrumPattern ;
+    dct:identifier "SFW40440-01" ;
+    dct:title "Ako" ;
+    ycdo:family ycdo:Bata ;
+    ycdo:hasOrishaAssociation ycdo:Egungun ;
+    ycdo:hasRecording id:rec-SFW40440-01 ;
+    ycdo:hasRhythmicRatio ycdo:Ratio-Binary ;
+    ycdo:leadInstrument ycdo:iya-ilu ;
+    ycdo:occasion "cult repertoire" ;
+    ycdo:performedInCeremony ycdo:Egungun-Masquerade ;
+    ycdo:tempoBpm 120 ;
+    ycdo:validationStatus "scholar-annotated" .
+
+id:SFW40440-02 a ycdo:DrumPattern ;
+    dct:identifier "SFW40440-02" ;
+    dct:title "Alujo" ;
+    ycdo:family ycdo:Bata ;
+    ycdo:hasOrishaAssociation ycdo:Egungun ;
+    ycdo:hasRecording id:rec-SFW40440-02 ;
+    ycdo:hasRhythmicRatio ycdo:Ratio-Ternary ;
+    ycdo:leadInstrument ycdo:iya-ilu ;
+    ycdo:occasion "cult repertoire" ;
+    ycdo:performedInCeremony ycdo:Egungun-Masquerade ;
+    ycdo:validationStatus "scholar-annotated" .
+
+id:SFW40440-03 a ycdo:DrumPattern ;
+    dct:identifier "SFW40440-03" ;
+    dct:title "Kiriboto" ;
+    ycdo:family ycdo:Bata ;
+    ycdo:hasOrishaAssociation ycdo:Egungun ;
+    ycdo:hasRecording id:rec-SFW40440-03 ;
+    ycdo:hasRhythmicRatio ycdo:Ratio-Ternary ;
+    ycdo:leadInstrument ycdo:iya-ilu ;
+    ycdo:occasion "cult repertoire" ;
+    ycdo:performedInCeremony ycdo:Egungun-Masquerade ;
+    ycdo:validationStatus "scholar-annotated" .
+
+id:SFW40440-04 a ycdo:DrumPattern ;
+    dct:identifier "SFW40440-04" ;
+    dct:title "Ogogo" ;
+    ycdo:family ycdo:Bata ;
+    ycdo:hasOrishaAssociation ycdo:Egungun ;
+    ycdo:hasRecording id:rec-SFW40440-04 ;
+    ycdo:hasRhythmicRatio ycdo:Ratio-Binary ;
+    ycdo:leadInstrument ycdo:iya-ilu ;
+    ycdo:occasion "cult repertoire" ;
+    ycdo:performedInCeremony ycdo:Egungun-Masquerade ;
+    ycdo:validationStatus "scholar-annotated" .
+
+id:SFW40440-05 a ycdo:DrumPattern ;
+    dct:identifier "SFW40440-05" ;
+    dct:title "Potpourri" ;
+    ycdo:family ycdo:Bata ;
+    ycdo:hasOrishaAssociation ycdo:Egungun ;
+    ycdo:hasRecording id:rec-SFW40440-05 ;
+    ycdo:leadInstrument ycdo:iya-ilu ;
+    ycdo:occasion "cult repertoire" ;
+    ycdo:performedInCeremony ycdo:Egungun-Masquerade ;
+    ycdo:validationStatus "scholar-annotated" .
+
+id:SFW40440-06 a ycdo:DrumPattern ;
+    dct:identifier "SFW40440-06" ;
+    dct:title "Aluja" ;
+    ycdo:family ycdo:Bata ;
+    ycdo:hasOrishaAssociation ycdo:Sango ;
+    ycdo:hasRecording id:rec-SFW40440-06 ;
+    ycdo:leadInstrument ycdo:iya-ilu ;
+    ycdo:occasion "cult repertoire" ;
+    ycdo:performedInCeremony ycdo:Sango-Worship ;
+    ycdo:validationStatus "scholar-annotated" .
+
+id:SFW40440-07 a ycdo:DrumPattern ;
+    dct:identifier "SFW40440-07" ;
+    dct:title "Oba Koso" ;
+    ycdo:family ycdo:Bata ;
+    ycdo:hasOrishaAssociation ycdo:Sango ;
+    ycdo:hasRecording id:rec-SFW40440-07 ;
+    ycdo:leadInstrument ycdo:iya-ilu ;
+    ycdo:occasion "cult repertoire" ;
+    ycdo:performedInCeremony ycdo:Sango-Worship ;
+    ycdo:validationStatus "scholar-annotated" .
+
+id:SFW40440-08 a ycdo:DrumPattern ;
+    dct:identifier "SFW40440-08" ;
+    dct:title "Omenega" ;
+    ycdo:family ycdo:Bata ;
+    ycdo:hasOrishaAssociation ycdo:Sango ;
+    ycdo:hasRecording id:rec-SFW40440-08 ;
+    ycdo:leadInstrument ycdo:iya-ilu ;
+    ycdo:occasion "cult repertoire" ;
+    ycdo:performedInCeremony ycdo:Sango-Worship ;
+    ycdo:validationStatus "scholar-annotated" .
+
+id:SFW40440-09 a ycdo:DrumPattern ;
+    dct:identifier "SFW40440-09" ;
+    dct:title "Lade Lade" ;
+    ycdo:family ycdo:Bata ;
+    ycdo:hasOrishaAssociation ycdo:Sango ;
+    ycdo:hasRecording id:rec-SFW40440-09 ;
+    ycdo:leadInstrument ycdo:iya-ilu ;
+    ycdo:occasion "cult repertoire" ;
+    ycdo:performedInCeremony ycdo:Sango-Worship ;
+    ycdo:validationStatus "scholar-annotated" .
+
+id:SFW40440-10 a ycdo:DrumPattern ;
+    dct:identifier "SFW40440-10" ;
+    dct:title "Oke" ;
+    ycdo:family ycdo:Bata ;
+    ycdo:hasOrishaAssociation ycdo:Sango ;
+    ycdo:hasRecording id:rec-SFW40440-10 ;
+    ycdo:leadInstrument ycdo:iya-ilu ;
+    ycdo:occasion "cult repertoire" ;
+    ycdo:performedInCeremony ycdo:Sango-Worship ;
+    ycdo:validationStatus "scholar-annotated" .
+
+id:SFW40440-11 a ycdo:DrumPattern ;
+    dct:identifier "SFW40440-11" ;
+    dct:title "Ajagunan" ;
+    ycdo:family ycdo:Bata ;
+    ycdo:hasOrishaAssociation ycdo:Sango ;
+    ycdo:hasRecording id:rec-SFW40440-11 ;
+    ycdo:leadInstrument ycdo:iya-ilu ;
+    ycdo:occasion "cult repertoire" ;
+    ycdo:performedInCeremony ycdo:Sango-Worship ;
+    ycdo:validationStatus "scholar-annotated" .
+
+id:SFW40440-12 a ycdo:DrumPattern ;
+    dct:identifier "SFW40440-12" ;
+    dct:title "Esikesi (for wedding)" ;
+    ycdo:family ycdo:Dundun ;
+    ycdo:hasRecording id:rec-SFW40440-12 ;
+    ycdo:leadInstrument ycdo:iya-ilu-dundun ;
+    ycdo:occasion "wedding" ;
+    ycdo:performedInCeremony ycdo:Wedding ;
+    ycdo:validationStatus "scholar-annotated" .
+
+id:SFW40440-13 a ycdo:DrumPattern ;
+    dct:identifier "SFW40440-13" ;
+    dct:title "Olomelekan (for Egungun)" ;
+    ycdo:family ycdo:Dundun ;
+    ycdo:hasOrishaAssociation ycdo:Egungun ;
+    ycdo:hasRecording id:rec-SFW40440-13 ;
+    ycdo:leadInstrument ycdo:iya-ilu-dundun ;
+    ycdo:occasion "cult repertoire" ;
+    ycdo:performedInCeremony ycdo:Egungun-Masquerade ;
+    ycdo:validationStatus "scholar-annotated" .
+
+id:SFW40440-14 a ycdo:DrumPattern ;
+    dct:identifier "SFW40440-14" ;
+    dct:title "Jagun Jagun (for Egungun)" ;
+    ycdo:family ycdo:Dundun ;
+    ycdo:hasOrishaAssociation ycdo:Egungun ;
+    ycdo:hasRecording id:rec-SFW40440-14 ;
+    ycdo:leadInstrument ycdo:iya-ilu-dundun ;
+    ycdo:occasion "cult repertoire" ;
+    ycdo:performedInCeremony ycdo:Egungun-Masquerade ;
+    ycdo:validationStatus "scholar-annotated" .
+
+id:SFW40440-15 a ycdo:DrumPattern ;
+    dct:identifier "SFW40440-15" ;
+    dct:title "Ale Ile (for Egungun)" ;
+    ycdo:family ycdo:Dundun ;
+    ycdo:hasOrishaAssociation ycdo:Egungun ;
+    ycdo:hasRecording id:rec-SFW40440-15 ;
+    ycdo:leadInstrument ycdo:iya-ilu-dundun ;
+    ycdo:occasion "cult repertoire" ;
+    ycdo:performedInCeremony ycdo:Egungun-Masquerade ;
+    ycdo:validationStatus "scholar-annotated" .
+
+id:SFW40440-16 a ycdo:DrumPattern ;
+    dct:identifier "SFW40440-16" ;
+    dct:title "Okele Ladji Ladji (for Shango)" ;
+    ycdo:family ycdo:Dundun ;
+    ycdo:hasOrishaAssociation ycdo:Sango ;
+    ycdo:hasRecording id:rec-SFW40440-16 ;
+    ycdo:leadInstrument ycdo:iya-ilu-dundun ;
+    ycdo:occasion "cult repertoire" ;
+    ycdo:performedInCeremony ycdo:Sango-Worship ;
+    ycdo:validationStatus "scholar-annotated" .
+
+id:SFW40440-17 a ycdo:DrumPattern ;
+    dct:identifier "SFW40440-17" ;
+    dct:title "Rhythm for the Afternoon" ;
+    ycdo:family ycdo:Gelede-Ensemble ;
+    ycdo:hasRecording id:rec-SFW40440-17 ;
+    ycdo:occasion "masquerade (day)" ;
+    ycdo:performedInCeremony ycdo:Gelede-Ceremony ;
+    ycdo:validationStatus "scholar-annotated" .
+
+id:SFW40440-18 a ycdo:DrumPattern ;
+    dct:identifier "SFW40440-18" ;
+    dct:title "Rhythm for the Night" ;
+    ycdo:family ycdo:Gelede-Ensemble ;
+    ycdo:hasRecording id:rec-SFW40440-18 ;
+    ycdo:occasion "masquerade (night)" ;
+    ycdo:performedInCeremony ycdo:Gelede-Ceremony ;
+    ycdo:validationStatus "scholar-annotated" .
+
+id:SFW40440-19 a ycdo:DrumPattern ;
+    dct:identifier "SFW40440-19" ;
+    dct:title "Ifa — Oro" ;
+    ycdo:family ycdo:Bata-Igba ;
+    ycdo:hasRecording id:rec-SFW40440-19 ;
+    ycdo:leadInstrument ycdo:bata-igba ;
+    ycdo:occasion "divination" ;
+    ycdo:performedInCeremony ycdo:Ifa-Divination ;
+    ycdo:validationStatus "scholar-annotated" .
+
+ycdo:Ayan-Agalu a ycdo:Lineage ;
+    rdfs:label "Ayan Agalu" .
+
+ycdo:Ayan-Bisi a ycdo:Lineage ;
+    rdfs:label "Ayan Bisi" .
+
+ycdo:Ayan-Lekan a ycdo:Lineage ;
+    rdfs:label "Ayan Lekan" .
+
+ycdo:Ayan-Tewe a ycdo:Lineage ;
+    rdfs:label "Ayan Tewe" .
+
+ycdo:Ekiti a ycdo:Region ;
+    rdfs:label "Ekiti State" .
+
+ycdo:Eshu-Invocation a ycdo:Ceremony ;
+    rdfs:label "Eshu Invocation" ;
+    ycdo:forOrisha ycdo:Eshu .
+
+ycdo:Lagos a ycdo:Region ;
+    rdfs:label "Lagos State" .
+
+ycdo:Obatala-Worship a ycdo:Ceremony ;
+    rdfs:label "Obatala Worship" ;
+    ycdo:forOrisha ycdo:Obatala .
+
+ycdo:Ogun-Festival a ycdo:Ceremony ;
+    rdfs:label "Ogun Festival" ;
+    ycdo:forOrisha ycdo:Ogun .
+
+ycdo:Ogun-Region a ycdo:Region ;
+    rdfs:label "Ogun State" .
+
+ycdo:Ondo a ycdo:Region ;
+    rdfs:label "Ondo State" .
+
+ycdo:Osun-Festival a ycdo:Ceremony ;
+    rdfs:label "Osun Festival" ;
+    ycdo:forOrisha ycdo:Osun .
+
+ycdo:Osun-Region a ycdo:Region ;
+    rdfs:label "Osun State" .
+
+ycdo:Oya-Rite a ycdo:Ceremony ;
+    rdfs:label "Oya Rite" ;
+    ycdo:forOrisha ycdo:Oya .
+
+ycdo:Ratio-12-8 a ycdo:RhythmicRatio ;
+    rdfs:label "12:8" .
+
+ycdo:Ratio-2-3 a ycdo:RhythmicRatio ;
+    rdfs:label "2:3" .
+
+ycdo:Ratio-3-4 a ycdo:RhythmicRatio ;
+    rdfs:label "3:4" .
+
+ycdo:Ratio-3-8 a ycdo:RhythmicRatio ;
+    rdfs:label "3:8" .
+
+ycdo:Ratio-4-12 a ycdo:RhythmicRatio ;
+    rdfs:label "4:12" .
+
+ycdo:Yemoja-Rite a ycdo:Ceremony ;
+    rdfs:label "Yemoja Rite" ;
+    ycdo:forOrisha ycdo:Yemoja .
+
+ycdo:belongsToLineage a owl:ObjectProperty ;
+    rdfs:domain ycdo:Drummer ;
+    rdfs:range ycdo:Lineage ;
+    owl:inverseOf ycdo:hasMember .
+
+ycdo:family a owl:ObjectProperty ;
+    rdfs:domain ycdo:DrumPattern ;
+    rdfs:range ycdo:DrumFamily .
+
+ycdo:gangan a ycdo:Instrument ;
+    rdfs:label "Gangan" ;
+    ycdo:memberOfEnsemble ycdo:Dundun .
+
+ycdo:gudugudu a ycdo:Instrument ;
+    rdfs:label "Gudugudu" ;
+    ycdo:memberOfEnsemble ycdo:Dundun .
+
+ycdo:hasOrishaAssociation a owl:ObjectProperty ;
+    rdfs:domain ycdo:DrumPattern ;
+    rdfs:range ycdo:Orisha ;
+    owl:inverseOf ycdo:associatedPattern ;
+    owl:propertyChainAxiom ( ycdo:performedInCeremony ycdo:forOrisha ) .
+
+ycdo:hasRecording a owl:ObjectProperty ;
+    rdfs:domain ycdo:DrumPattern ;
+    rdfs:range ycdo:Recording .
+
+ycdo:hasRhythmicRatio a owl:ObjectProperty ;
+    rdfs:domain ycdo:DrumPattern ;
+    rdfs:range ycdo:RhythmicRatio .
+
+ycdo:kerikeri a ycdo:Instrument ;
+    rdfs:label "Kerikeri" ;
+    ycdo:memberOfEnsemble ycdo:Dundun .
+
+ycdo:leadInstrument a owl:ObjectProperty ;
+    rdfs:subPropertyOf ycdo:usesInstrument .
+
+ycdo:memberOfEnsemble a owl:ObjectProperty ;
+    rdfs:domain ycdo:Instrument ;
+    rdfs:range ycdo:DrumFamily .
+
+ycdo:occasion a owl:DatatypeProperty ;
+    rdfs:label "occasion" ;
+    rdfs:domain ycdo:DrumPattern ;
+    rdfs:range xsd:string .
+
+ycdo:omele-abo a ycdo:Instrument ;
+    rdfs:label "Omele Abo" ;
+    ycdo:memberOfEnsemble ycdo:Bata .
+
+ycdo:omele-ako a ycdo:Instrument ;
+    rdfs:label "Omele Ako" ;
+    ycdo:memberOfEnsemble ycdo:Bata .
+
+ycdo:performedBy a owl:ObjectProperty ;
+    rdfs:domain ycdo:DrumPattern ;
+    rdfs:range ycdo:Drummer ;
+    owl:inverseOf ycdo:performed .
+
+ycdo:recordedInRegion a owl:ObjectProperty ;
+    rdfs:domain ycdo:Recording ;
+    rdfs:range ycdo:Region .
+
+ycdo:recordingUri a owl:DatatypeProperty ;
+    rdfs:label "recording URI" ;
+    rdfs:domain ycdo:Recording ;
+    rdfs:range xsd:string .
+
+ycdo:tempoBpm a owl:DatatypeProperty ;
+    rdfs:label "tempo (BPM)" ;
+    rdfs:domain ycdo:DrumPattern ;
+    rdfs:range xsd:integer .
+
+ycdo:validationStatus a owl:DatatypeProperty ;
+    rdfs:label "validation status" ;
+    rdfs:domain ycdo:DrumPattern ;
+    rdfs:range xsd:string .
+
+ycdo:ycdo-with-corpus a owl:Ontology ;
+    rdfs:comment "Screenshot aid ONLY: ontology/ycdo.ttl merged with data/corpus.ttl so Protege can show the property chain firing on a real record. Not used by any evaluation. Regenerate rather than edit; edit ontology/ycdo.ttl instead." .
+
+id:rec-FE4441-01 a ycdo:Recording ;
+    dct:date "1953"^^xsd:gYear ;
+    dct:source "Drums of the Yoruba of Nigeria, Ethnic Folkways Library FE 4441, Side I Band 1, recorded by William Bascom, Oyo, Nigeria, 1951" ;
+    ycdo:recordedInRegion ycdo:Oyo ;
+    ycdo:recordingUri "https://folkways.si.edu/drums-of-the-yoruba-of-nigeria/world/music/album/smithsonian" .
+
+id:rec-FE4441-02 a ycdo:Recording ;
+    dct:date "1953"^^xsd:gYear ;
+    dct:source "Drums of the Yoruba of Nigeria, Ethnic Folkways Library FE 4441, Side I Band 2, recorded by William Bascom, Oyo, Nigeria, 1951" ;
+    ycdo:recordedInRegion ycdo:Oyo ;
+    ycdo:recordingUri "https://folkways.si.edu/drums-of-the-yoruba-of-nigeria/world/music/album/smithsonian" .
+
+id:rec-FE4441-03 a ycdo:Recording ;
+    dct:date "1953"^^xsd:gYear ;
+    dct:source "Drums of the Yoruba of Nigeria, Ethnic Folkways Library FE 4441, Side I Band 3, recorded by William Bascom, Oyo, Nigeria, 1951" ;
+    ycdo:recordedInRegion ycdo:Oyo ;
+    ycdo:recordingUri "https://folkways.si.edu/drums-of-the-yoruba-of-nigeria/world/music/album/smithsonian" .
+
+id:rec-FE4441-04 a ycdo:Recording ;
+    dct:date "1953"^^xsd:gYear ;
+    dct:source "Drums of the Yoruba of Nigeria, Ethnic Folkways Library FE 4441, Side II Band 1, recorded by William Bascom, Oyo, Nigeria, 1951" ;
+    ycdo:recordedInRegion ycdo:Oyo ;
+    ycdo:recordingUri "https://folkways.si.edu/drums-of-the-yoruba-of-nigeria/world/music/album/smithsonian" .
+
+id:rec-FE4441-05 a ycdo:Recording ;
+    dct:date "1953"^^xsd:gYear ;
+    dct:source "Drums of the Yoruba of Nigeria, Ethnic Folkways Library FE 4441, Side II Band 2, recorded by William Bascom, Oyo, Nigeria, 1951" ;
+    ycdo:recordedInRegion ycdo:Oyo ;
+    ycdo:recordingUri "https://folkways.si.edu/drums-of-the-yoruba-of-nigeria/world/music/album/smithsonian" .
+
+id:rec-FE4441-06 a ycdo:Recording ;
+    dct:date "1953"^^xsd:gYear ;
+    dct:source "Drums of the Yoruba of Nigeria, Ethnic Folkways Library FE 4441, Side II Band 3, recorded by William Bascom, Oyo, Nigeria, 1951" ;
+    ycdo:recordedInRegion ycdo:Oyo ;
+    ycdo:recordingUri "https://folkways.si.edu/drums-of-the-yoruba-of-nigeria/world/music/album/smithsonian" .
+
+id:rec-FE4441-07 a ycdo:Recording ;
+    dct:date "1953"^^xsd:gYear ;
+    dct:source "Drums of the Yoruba of Nigeria, Ethnic Folkways Library FE 4441, Side II Band 4, recorded by William Bascom, Oyo, Nigeria, 1951" ;
+    ycdo:recordedInRegion ycdo:Oyo ;
+    ycdo:recordingUri "https://folkways.si.edu/drums-of-the-yoruba-of-nigeria/world/music/album/smithsonian" .
+
+id:rec-FE4441-08 a ycdo:Recording ;
+    dct:date "1953"^^xsd:gYear ;
+    dct:source "Drums of the Yoruba of Nigeria, Ethnic Folkways Library FE 4441, Side II Band 5, recorded by William Bascom, Oyo, Nigeria, 1951" ;
+    ycdo:recordedInRegion ycdo:Oyo ;
+    ycdo:recordingUri "https://folkways.si.edu/drums-of-the-yoruba-of-nigeria/world/music/album/smithsonian" .
+
+id:rec-FE4441-09 a ycdo:Recording ;
+    dct:date "1953"^^xsd:gYear ;
+    dct:source "Drums of the Yoruba of Nigeria, Ethnic Folkways Library FE 4441, Side II Band 6, recorded by William Bascom, Oyo, Nigeria, 1951" ;
+    ycdo:recordedInRegion ycdo:Oyo ;
+    ycdo:recordingUri "https://folkways.si.edu/drums-of-the-yoruba-of-nigeria/world/music/album/smithsonian" .
+
+id:rec-FE4441-10 a ycdo:Recording ;
+    dct:date "1953"^^xsd:gYear ;
+    dct:source "Drums of the Yoruba of Nigeria, Ethnic Folkways Library FE 4441, Side II Band 7, recorded by William Bascom, Oyo, Nigeria, 1951" ;
+    ycdo:recordedInRegion ycdo:Oyo ;
+    ycdo:recordingUri "https://folkways.si.edu/drums-of-the-yoruba-of-nigeria/world/music/album/smithsonian" .
+
+id:rec-FE4441-11 a ycdo:Recording ;
+    dct:date "1953"^^xsd:gYear ;
+    dct:source "Drums of the Yoruba of Nigeria, Ethnic Folkways Library FE 4441, Side II Band 8, recorded by William Bascom, Oyo, Nigeria, 1951" ;
+    ycdo:recordedInRegion ycdo:Oyo ;
+    ycdo:recordingUri "https://folkways.si.edu/drums-of-the-yoruba-of-nigeria/world/music/album/smithsonian" .
+
+id:rec-FE4441-12 a ycdo:Recording ;
+    dct:date "1953"^^xsd:gYear ;
+    dct:source "Drums of the Yoruba of Nigeria, Ethnic Folkways Library FE 4441, Side II Band 9, recorded by William Bascom, Oyo, Nigeria, 1951" ;
+    ycdo:recordedInRegion ycdo:Oyo ;
+    ycdo:recordingUri "https://folkways.si.edu/drums-of-the-yoruba-of-nigeria/world/music/album/smithsonian" .
+
+id:rec-SFW40440-01 a ycdo:Recording ;
+    dct:date "1996"^^xsd:gYear ;
+    dct:source "Yoruba Drums from Benin, West Africa, Smithsonian Folkways SF 40440 (The World's Musical Traditions 8), Track 1 (2:43), recorded by Marcos Branda Lacerda, Republic of Benin, 1987" ;
+    ycdo:recordedInRegion ycdo:Pobe ;
+    ycdo:recordingUri "https://folkways.si.edu/yoruba-drums-from-benin-west-africa/world/music/album/smithsonian" .
+
+id:rec-SFW40440-02 a ycdo:Recording ;
+    dct:date "1996"^^xsd:gYear ;
+    dct:source "Yoruba Drums from Benin, West Africa, Smithsonian Folkways SF 40440 (The World's Musical Traditions 8), Track 2 (4:24), recorded by Marcos Branda Lacerda, Republic of Benin, 1987" ;
+    ycdo:recordedInRegion ycdo:Pobe ;
+    ycdo:recordingUri "https://folkways.si.edu/yoruba-drums-from-benin-west-africa/world/music/album/smithsonian" .
+
+id:rec-SFW40440-03 a ycdo:Recording ;
+    dct:date "1996"^^xsd:gYear ;
+    dct:source "Yoruba Drums from Benin, West Africa, Smithsonian Folkways SF 40440 (The World's Musical Traditions 8), Track 3 (2:04), recorded by Marcos Branda Lacerda, Republic of Benin, 1987" ;
+    ycdo:recordedInRegion ycdo:Pobe ;
+    ycdo:recordingUri "https://folkways.si.edu/yoruba-drums-from-benin-west-africa/world/music/album/smithsonian" .
+
+id:rec-SFW40440-04 a ycdo:Recording ;
+    dct:date "1996"^^xsd:gYear ;
+    dct:source "Yoruba Drums from Benin, West Africa, Smithsonian Folkways SF 40440 (The World's Musical Traditions 8), Track 4 (3:44), recorded by Marcos Branda Lacerda, Republic of Benin, 1987" ;
+    ycdo:recordedInRegion ycdo:Pobe ;
+    ycdo:recordingUri "https://folkways.si.edu/yoruba-drums-from-benin-west-africa/world/music/album/smithsonian" .
+
+id:rec-SFW40440-05 a ycdo:Recording ;
+    dct:date "1996"^^xsd:gYear ;
+    dct:source "Yoruba Drums from Benin, West Africa, Smithsonian Folkways SF 40440 (The World's Musical Traditions 8), Track 5 (3:16), recorded by Marcos Branda Lacerda, Republic of Benin, 1987" ;
+    ycdo:recordedInRegion ycdo:Pobe ;
+    ycdo:recordingUri "https://folkways.si.edu/yoruba-drums-from-benin-west-africa/world/music/album/smithsonian" .
+
+id:rec-SFW40440-06 a ycdo:Recording ;
+    dct:date "1996"^^xsd:gYear ;
+    dct:source "Yoruba Drums from Benin, West Africa, Smithsonian Folkways SF 40440 (The World's Musical Traditions 8), Track 6 (3:24), recorded by Marcos Branda Lacerda, Republic of Benin, 1987" ;
+    ycdo:recordedInRegion ycdo:Pobe ;
+    ycdo:recordingUri "https://folkways.si.edu/yoruba-drums-from-benin-west-africa/world/music/album/smithsonian" .
+
+id:rec-SFW40440-07 a ycdo:Recording ;
+    dct:date "1996"^^xsd:gYear ;
+    dct:source "Yoruba Drums from Benin, West Africa, Smithsonian Folkways SF 40440 (The World's Musical Traditions 8), Track 7 (2:56), recorded by Marcos Branda Lacerda, Republic of Benin, 1987" ;
+    ycdo:recordedInRegion ycdo:Sakete ;
+    ycdo:recordingUri "https://folkways.si.edu/yoruba-drums-from-benin-west-africa/world/music/album/smithsonian" .
+
+id:rec-SFW40440-08 a ycdo:Recording ;
+    dct:date "1996"^^xsd:gYear ;
+    dct:source "Yoruba Drums from Benin, West Africa, Smithsonian Folkways SF 40440 (The World's Musical Traditions 8), Track 8 (4:29), recorded by Marcos Branda Lacerda, Republic of Benin, 1987" ;
+    ycdo:recordedInRegion ycdo:Sakete ;
+    ycdo:recordingUri "https://folkways.si.edu/yoruba-drums-from-benin-west-africa/world/music/album/smithsonian" .
+
+id:rec-SFW40440-09 a ycdo:Recording ;
+    dct:date "1996"^^xsd:gYear ;
+    dct:source "Yoruba Drums from Benin, West Africa, Smithsonian Folkways SF 40440 (The World's Musical Traditions 8), Track 9 (2:31), recorded by Marcos Branda Lacerda, Republic of Benin, 1987" ;
+    ycdo:recordedInRegion ycdo:Sakete ;
+    ycdo:recordingUri "https://folkways.si.edu/yoruba-drums-from-benin-west-africa/world/music/album/smithsonian" .
+
+id:rec-SFW40440-10 a ycdo:Recording ;
+    dct:date "1996"^^xsd:gYear ;
+    dct:source "Yoruba Drums from Benin, West Africa, Smithsonian Folkways SF 40440 (The World's Musical Traditions 8), Track 10 (4:10), recorded by Marcos Branda Lacerda, Republic of Benin, 1987" ;
+    ycdo:recordedInRegion ycdo:Sakete ;
+    ycdo:recordingUri "https://folkways.si.edu/yoruba-drums-from-benin-west-africa/world/music/album/smithsonian" .
+
+id:rec-SFW40440-11 a ycdo:Recording ;
+    dct:date "1996"^^xsd:gYear ;
+    dct:source "Yoruba Drums from Benin, West Africa, Smithsonian Folkways SF 40440 (The World's Musical Traditions 8), Track 11 (2:30), recorded by Marcos Branda Lacerda, Republic of Benin, 1987" ;
+    ycdo:recordedInRegion ycdo:Sakete ;
+    ycdo:recordingUri "https://folkways.si.edu/yoruba-drums-from-benin-west-africa/world/music/album/smithsonian" .
+
+id:rec-SFW40440-12 a ycdo:Recording ;
+    dct:date "1996"^^xsd:gYear ;
+    dct:source "Yoruba Drums from Benin, West Africa, Smithsonian Folkways SF 40440 (The World's Musical Traditions 8), Track 12 (3:50), recorded by Marcos Branda Lacerda, Republic of Benin, 1987" ;
+    ycdo:recordedInRegion ycdo:Adjarra ;
+    ycdo:recordingUri "https://folkways.si.edu/yoruba-drums-from-benin-west-africa/world/music/album/smithsonian" .
+
+id:rec-SFW40440-13 a ycdo:Recording ;
+    dct:date "1996"^^xsd:gYear ;
+    dct:source "Yoruba Drums from Benin, West Africa, Smithsonian Folkways SF 40440 (The World's Musical Traditions 8), Track 13 (4:55), recorded by Marcos Branda Lacerda, Republic of Benin, 1987" ;
+    ycdo:recordedInRegion ycdo:Adjarra ;
+    ycdo:recordingUri "https://folkways.si.edu/yoruba-drums-from-benin-west-africa/world/music/album/smithsonian" .
+
+id:rec-SFW40440-14 a ycdo:Recording ;
+    dct:date "1996"^^xsd:gYear ;
+    dct:source "Yoruba Drums from Benin, West Africa, Smithsonian Folkways SF 40440 (The World's Musical Traditions 8), Track 14 (4:35), recorded by Marcos Branda Lacerda, Republic of Benin, 1987" ;
+    ycdo:recordedInRegion ycdo:Adjarra ;
+    ycdo:recordingUri "https://folkways.si.edu/yoruba-drums-from-benin-west-africa/world/music/album/smithsonian" .
+
+id:rec-SFW40440-15 a ycdo:Recording ;
+    dct:date "1996"^^xsd:gYear ;
+    dct:source "Yoruba Drums from Benin, West Africa, Smithsonian Folkways SF 40440 (The World's Musical Traditions 8), Track 15 (2:57), recorded by Marcos Branda Lacerda, Republic of Benin, 1987" ;
+    ycdo:recordedInRegion ycdo:Atchoukpa ;
+    ycdo:recordingUri "https://folkways.si.edu/yoruba-drums-from-benin-west-africa/world/music/album/smithsonian" .
+
+id:rec-SFW40440-16 a ycdo:Recording ;
+    dct:date "1996"^^xsd:gYear ;
+    dct:source "Yoruba Drums from Benin, West Africa, Smithsonian Folkways SF 40440 (The World's Musical Traditions 8), Track 16 (4:23), recorded by Marcos Branda Lacerda, Republic of Benin, 1987" ;
+    ycdo:recordedInRegion ycdo:Atchoukpa ;
+    ycdo:recordingUri "https://folkways.si.edu/yoruba-drums-from-benin-west-africa/world/music/album/smithsonian" .
+
+id:rec-SFW40440-17 a ycdo:Recording ;
+    dct:date "1996"^^xsd:gYear ;
+    dct:source "Yoruba Drums from Benin, West Africa, Smithsonian Folkways SF 40440 (The World's Musical Traditions 8), Track 17 (3:59), recorded by Marcos Branda Lacerda, Republic of Benin, 1987" ;
+    ycdo:recordedInRegion ycdo:Ketou ;
+    ycdo:recordingUri "https://folkways.si.edu/yoruba-drums-from-benin-west-africa/world/music/album/smithsonian" .
+
+id:rec-SFW40440-18 a ycdo:Recording ;
+    dct:date "1996"^^xsd:gYear ;
+    dct:source "Yoruba Drums from Benin, West Africa, Smithsonian Folkways SF 40440 (The World's Musical Traditions 8), Track 18 (2:30), recorded by Marcos Branda Lacerda, Republic of Benin, 1987" ;
+    ycdo:recordedInRegion ycdo:Ketou ;
+    ycdo:recordingUri "https://folkways.si.edu/yoruba-drums-from-benin-west-africa/world/music/album/smithsonian" .
+
+id:rec-SFW40440-19 a ycdo:Recording ;
+    dct:date "1996"^^xsd:gYear ;
+    dct:source "Yoruba Drums from Benin, West Africa, Smithsonian Folkways SF 40440 (The World's Musical Traditions 8), Track 19 (5:22), recorded by Marcos Branda Lacerda, Republic of Benin, 1987" ;
+    ycdo:recordedInRegion ycdo:Ketou ;
+    ycdo:recordingUri "https://folkways.si.edu/yoruba-drums-from-benin-west-africa/world/music/album/smithsonian" .
+
+ycdo:Ifa-Divination a ycdo:Ceremony ;
+    rdfs:label "Ifa Divination" ;
+    ycdo:forOrisha ycdo:Orunmila .
+
+ycdo:Iyanla a ycdo:Orisha ;
+    rdfs:label "Iyanla" .
+
+ycdo:Ogun a ycdo:Orisha ;
+    rdfs:label "Ogun" .
+
+ycdo:Orunmila a ycdo:Orisha ;
+    rdfs:label "Orunmila" .
+
+ycdo:Osun a ycdo:Orisha ;
+    rdfs:label "Osun" .
+
+ycdo:Shapana a ycdo:Orisha ;
+    rdfs:label "Shapana" .
+
+ycdo:Wedding a ycdo:Ceremony ;
+    rdfs:label "Wedding" .
+
+ycdo:Yemoja a ycdo:Orisha ;
+    rdfs:label "Yemoja" .
+
+ycdo:bata-igba a ycdo:Instrument ;
+    rdfs:label "Bata Igba" ;
+    ycdo:memberOfEnsemble ycdo:Bata-Igba .
+
+ycdo:forOrisha a owl:ObjectProperty ;
+    rdfs:domain ycdo:Ceremony ;
+    rdfs:range ycdo:Orisha ;
+    owl:inverseOf ycdo:associatedCeremony .
+
+ycdo:performedInCeremony a owl:ObjectProperty ;
+    rdfs:domain ycdo:DrumPattern ;
+    rdfs:range ycdo:Ceremony ;
+    owl:inverseOf ycdo:hasPattern .
+
+ycdo:usesInstrument a owl:ObjectProperty ;
+    rdfs:domain ycdo:DrumPattern ;
+    rdfs:range ycdo:Instrument .
+
+ycdo:Atchoukpa a ycdo:Region ;
+    rdfs:label "Atchoukpa" .
+
+ycdo:Bata-Igba a ycdo:DrumFamily ;
+    rdfs:label "Bata-Igba ensemble" .
+
+ycdo:Drummer a owl:Class ;
+    rdfs:label "Drummer" .
+
+ycdo:Eshu a ycdo:Orisha ;
+    rdfs:label "Eshu" .
+
+ycdo:Gelede-Ceremony a ycdo:Ceremony ;
+    rdfs:label "Gelede spectacle" ;
+    ycdo:forOrisha ycdo:Iyanla .
+
+ycdo:Gelede-Ensemble a ycdo:DrumFamily ;
+    rdfs:label "Gelede ensemble" .
+
+ycdo:Oya a ycdo:Orisha ;
+    rdfs:label "Oya" .
+
+ycdo:Ratio-Binary a ycdo:RhythmicRatio ;
+    rdfs:label "binary" .
+
+ycdo:Ratio-Ternary a ycdo:RhythmicRatio ;
+    rdfs:label "ternary" .
+
+ycdo:Adjarra a ycdo:Region ;
+    rdfs:label "Adjarra" .
+
+ycdo:Ketou a ycdo:Region ;
+    rdfs:label "Ketou" .
+
+ycdo:Obatala a ycdo:Orisha ;
+    rdfs:label "Obatala" .
+
+ycdo:Orishanla-Festival a ycdo:Ceremony ;
+    rdfs:label "Festival of Orishanla" ;
+    ycdo:forOrisha ycdo:Obatala .
+
+ycdo:iya-igbin a ycdo:Instrument ;
+    rdfs:label "Iya Igbin" ;
+    ycdo:memberOfEnsemble ycdo:Igbin .
+
+ycdo:Igbin a ycdo:DrumFamily ;
+    rdfs:label "Igbin ensemble" .
+
+ycdo:Lineage a owl:Class ;
+    rdfs:label "Ayan Lineage" .
+
+ycdo:Sakete a ycdo:Region ;
+    rdfs:label "Sakete" .
+
+ycdo:Pobe a ycdo:Region ;
+    rdfs:label "Pobe" .
+
+ycdo:DrumFamily a owl:Class ;
+    rdfs:label "Drum Family" .
+
+ycdo:Sango-Worship a ycdo:Ceremony ;
+    rdfs:label "Sango Worship" ;
+    ycdo:forOrisha ycdo:Sango .
+
+ycdo:Egungun-Masquerade a ycdo:Ceremony ;
+    rdfs:label "Egungun Masquerade" ;
+    ycdo:forOrisha ycdo:Egungun .
+
+ycdo:RhythmicRatio a owl:Class ;
+    rdfs:label "Rhythmic Ratio" .
+
+ycdo:iya-ilu-dundun a ycdo:Instrument ;
+    rdfs:label "Iya Ilu Dundun" ;
+    ycdo:memberOfEnsemble ycdo:Dundun .
+
+ycdo:Sango a ycdo:Orisha ;
+    rdfs:label "Sango" .
+
+ycdo:Egungun a ycdo:Orisha ;
+    rdfs:label "Egungun" .
+
+ycdo:Instrument a owl:Class ;
+    rdfs:label "Instrument" .
+
+ycdo:Dundun a ycdo:DrumFamily ;
+    rdfs:label "Dundun ensemble" .
+
+ycdo:Oyo a ycdo:Region ;
+    rdfs:label "Oyo State" .
+
+ycdo:Region a owl:Class ;
+    rdfs:label "Region" .
+
+ycdo:Orisha a owl:Class ;
+    rdfs:label "Orisha" .
+
+ycdo:Ceremony a owl:Class ;
+    rdfs:label "Ceremony" .
+
+ycdo:iya-ilu a ycdo:Instrument ;
+    rdfs:label "Iya Ilu" ;
+    ycdo:memberOfEnsemble ycdo:Bata .
+
+ycdo:Bata a ycdo:DrumFamily ;
+    rdfs:label "Bata ensemble" .
+
+ycdo:Recording a owl:Class ;
+    rdfs:label "Recording" .
+
+ycdo:DrumPattern a owl:Class ;
+    rdfs:label "Drum Pattern" .
+

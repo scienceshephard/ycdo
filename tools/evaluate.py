@@ -132,7 +132,15 @@ def main():
         print("  %s  asserted=%d  inferred-> %s"
               % (code, len(asserted_orisha), names))
 
-    gold = json.load(open(os.path.join(BASE, "ontology", "gold-standard.json")))
+    # Prefer the real-corpus gold standard (Folkways identifiers). The original
+    # gold-standard.json lists DP-1xxx codes from the retired synthetic corpus and
+    # shares no identifiers with data/corpus.ttl, which scored every question 0.000.
+    real = os.path.join(BASE, "ontology", "gold-standard-real.json")
+    path = real if os.path.exists(real) else os.path.join(BASE, "ontology", "gold-standard.json")
+    gold = json.load(open(path, encoding="utf-8"))
+    print("\nGold standard: %s" % os.path.basename(path))
+    if gold.get("_provenance"):
+        print("  NOTE: %s" % gold["_provenance"].split(". ")[1].strip() + ".")
 
     print("\n=== Keyword baseline (asserted only, NO reasoning) ===")
     rows_k, macro_k = evaluate(asserted, gold)

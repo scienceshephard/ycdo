@@ -39,7 +39,12 @@ Any OWL 2 reasoner materialises it. You no longer maintain reasoning code.
 1. Install Protege 5.6 or later from protege.stanford.edu.
 2. Open `ontology/ycdo.ttl`. You will see the classes, object properties, the
    property chain on `hasOrishaAssociation`, and the controlled vocabulary.
-3. Reasoner menu, start HermiT (or install Pellet). With reasoning on, open any
+3. Reasoner menu, start Pellet. NOTE: Protege 5.6.x no longer bundles HermiT (it
+   ships ELK), and the Arch Linux package ships no plugins directory at all, so
+   install Pellet via File > Check for plugins; it lands in ~/.Protege/plugins and
+   appears after a restart. Do NOT use ELK or jcel here: they are OWL 2 EL
+   reasoners and YCDO declares 5 owl:inverseOf axioms, which are outside the EL
+   profile and would be silently dropped. With reasoning on, open any
    ceremony only pattern once you have loaded data, or simply confirm the
    ontology is consistent and the property chain is recognised under
    inferred axioms. This is the screenshot evidence the reviewers asked for.

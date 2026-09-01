@@ -1,0 +1,587 @@
+<title>Why Everything Scores 1.000</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,400;9..144,600;9..144,700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+
+<style>
+/* ── tokens: complete light palette on bare :root ───────────────────── */
+:root{
+  --ground:#F2F4F8;
+  --surface:#FFFFFF;
+  --surface-2:#E9EDF4;
+  --ink:#161B2E;
+  --ink-soft:#565E7A;
+  --ink-faint:#8A92AC;
+  --rule:#CFD6E4;
+  --rule-soft:#E2E7F0;
+  --indigo:#2E3A7C;
+  --indigo-soft:#5A66A8;
+  --brass:#8F6A24;
+  --brass-bright:#B58A3C;
+  --critical:#9C2F26;
+  --critical-bg:#F7E9E7;
+  --caution:#7A5C18;
+  --caution-bg:#F8F1DE;
+  --good:#2A5F49;
+  --good-bg:#E6F0EA;
+  --shadow:0 1px 2px rgba(22,27,46,.06),0 8px 24px -12px rgba(22,27,46,.14);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --ground:#12172B;
+    --surface:#1A2140;
+    --surface-2:#222B4F;
+    --ink:#E8EBF5;
+    --ink-soft:#A3ACC9;
+    --ink-faint:#737D9E;
+    --rule:#333C63;
+    --rule-soft:#262F52;
+    --indigo:#93A0DC;
+    --indigo-soft:#7C89C4;
+    --brass:#D8AE5C;
+    --brass-bright:#E8C378;
+    --critical:#E8867A;
+    --critical-bg:#331F1F;
+    --caution:#D9B463;
+    --caution-bg:#302819;
+    --good:#7FC0A2;
+    --good-bg:#1B2E26;
+    --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px -12px rgba(0,0,0,.5);
+  }
+}
+:root[data-theme="dark"]{
+  --ground:#12172B;
+  --surface:#1A2140;
+  --surface-2:#222B4F;
+  --ink:#E8EBF5;
+  --ink-soft:#A3ACC9;
+  --ink-faint:#737D9E;
+  --rule:#333C63;
+  --rule-soft:#262F52;
+  --indigo:#93A0DC;
+  --indigo-soft:#7C89C4;
+  --brass:#D8AE5C;
+  --brass-bright:#E8C378;
+  --critical:#E8867A;
+  --critical-bg:#331F1F;
+  --caution:#D9B463;
+  --caution-bg:#302819;
+  --good:#7FC0A2;
+  --good-bg:#1B2E26;
+  --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px -12px rgba(0,0,0,.5);
+}
+
+*{box-sizing:border-box}
+body{
+  background:var(--ground);
+  color:var(--ink);
+  font-family:"Newsreader",Georgia,"Times New Roman",serif;
+  font-size:17px;
+  line-height:1.62;
+  -webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:1060px;margin:0 auto;padding:0 28px 96px}
+
+/* ── masthead ───────────────────────────────────────────────────────── */
+.masthead{padding:56px 0 32px;border-bottom:2px solid var(--ink);margin-bottom:0}
+.eyebrow{
+  font-family:"IBM Plex Mono",ui-monospace,monospace;
+  font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--brass);font-weight:600;margin:0 0 18px;
+}
+h1{
+  font-family:"Fraunces","Iowan Old Style",Georgia,serif;
+  font-variation-settings:"SOFT" 30,"WONK" 1;
+  font-weight:700;font-size:clamp(2.4rem,6vw,4rem);line-height:1.02;
+  letter-spacing:-.02em;margin:0 0 20px;text-wrap:balance;color:var(--ink);
+}
+.standfirst{
+  font-size:1.2rem;line-height:1.55;color:var(--ink-soft);
+  max-width:62ch;margin:0 0 28px;
+}
+.standfirst strong{color:var(--ink);font-weight:500}
+.meta{
+  display:flex;flex-wrap:wrap;gap:8px 26px;
+  font-family:"IBM Plex Mono",ui-monospace,monospace;
+  font-size:11.5px;letter-spacing:.06em;color:var(--ink-faint);
+  text-transform:uppercase;padding-bottom:4px;
+}
+.meta b{color:var(--ink-soft);font-weight:500}
+
+/* ── section rail: numbers encode a real sequence ───────────────────── */
+section{
+  display:grid;grid-template-columns:64px minmax(0,1fr);
+  gap:0 22px;padding:46px 0;border-bottom:1px solid var(--rule-soft);
+}
+section:last-of-type{border-bottom:none}
+.num{
+  font-family:"IBM Plex Mono",ui-monospace,monospace;
+  font-size:12px;font-weight:600;color:var(--brass);
+  letter-spacing:.06em;padding-top:.72em;
+}
+.body>*:first-child{margin-top:0}
+.body>*:last-child{margin-bottom:0}
+h2{
+  font-family:"Fraunces","Iowan Old Style",Georgia,serif;
+  font-variation-settings:"SOFT" 20,"WONK" 0;
+  font-weight:600;font-size:1.72rem;line-height:1.16;letter-spacing:-.012em;
+  margin:0 0 6px;text-wrap:balance;color:var(--ink);
+}
+h3{
+  font-family:"Fraunces","Iowan Old Style",Georgia,serif;
+  font-weight:600;font-size:1.12rem;line-height:1.3;
+  margin:34px 0 10px;color:var(--ink);text-wrap:balance;
+}
+.dek{color:var(--ink-soft);font-size:1.02rem;margin:0 0 22px;max-width:64ch}
+p{margin:0 0 16px;max-width:68ch}
+a{color:var(--indigo);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:2px}
+a:hover{color:var(--brass)}
+a:focus-visible,summary:focus-visible{outline:2px solid var(--brass-bright);outline-offset:3px;border-radius:2px}
+code{
+  font-family:"IBM Plex Mono",ui-monospace,monospace;
+  font-size:.86em;background:var(--surface-2);
+  padding:.12em .38em;border-radius:3px;color:var(--ink);
+}
+strong{font-weight:500;color:var(--ink)}
+em{font-style:italic}
+
+/* ── verdict callout: the single loudest moment on the page ──────────── */
+.verdict{
+  background:var(--surface);border:1px solid var(--rule);
+  border-left:3px solid var(--brass-bright);
+  padding:26px 28px;margin:0 0 26px;box-shadow:var(--shadow);border-radius:2px;
+}
+.verdict .lede{
+  font-family:"Fraunces","Iowan Old Style",Georgia,serif;
+  font-variation-settings:"SOFT" 24,"WONK" 1;
+  font-size:1.34rem;line-height:1.34;font-weight:600;
+  margin:0 0 12px;color:var(--ink);max-width:52ch;
+}
+.verdict p:last-child{margin-bottom:0}
+
+/* ── stat row ───────────────────────────────────────────────────────── */
+.stats{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(148px,1fr));
+  gap:1px;background:var(--rule);border:1px solid var(--rule);
+  margin:0 0 26px;border-radius:2px;overflow:hidden;
+}
+.stat{background:var(--surface);padding:16px 18px}
+.stat b{
+  display:block;font-family:"IBM Plex Mono",ui-monospace,monospace;
+  font-size:1.62rem;font-weight:600;line-height:1.1;color:var(--ink);
+  font-variant-numeric:tabular-nums;letter-spacing:-.02em;
+}
+.stat span{
+  display:block;margin-top:5px;font-size:12.5px;line-height:1.35;
+  color:var(--ink-soft);
+}
+.stat.hot b{color:var(--critical)}
+.stat.warm b{color:var(--caution)}
+
+/* ── tables ─────────────────────────────────────────────────────────── */
+.scroll{overflow-x:auto;margin:0 0 8px;border:1px solid var(--rule);border-radius:2px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;font-size:14.5px;min-width:560px}
+caption{
+  caption-side:bottom;text-align:left;padding:10px 2px 0;
+  font-size:12.5px;color:var(--ink-faint);line-height:1.45;
+}
+th,td{padding:9px 14px;text-align:left;border-bottom:1px solid var(--rule-soft);vertical-align:top}
+thead th{
+  font-family:"IBM Plex Mono",ui-monospace,monospace;
+  font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--ink-soft);font-weight:600;
+  background:var(--surface-2);border-bottom:1px solid var(--rule);
+  white-space:nowrap;
+}
+tbody tr:last-child td{border-bottom:none}
+td.n,th.n{
+  font-family:"IBM Plex Mono",ui-monospace,monospace;
+  font-variant-numeric:tabular-nums;white-space:nowrap;
+}
+tr.emph td{background:var(--surface-2);font-weight:500}
+.tag{
+  display:inline-block;font-family:"IBM Plex Mono",ui-monospace,monospace;
+  font-size:10px;letter-spacing:.08em;text-transform:uppercase;font-weight:600;
+  padding:2px 7px;border-radius:2px;white-space:nowrap;
+}
+.tag.bad{background:var(--critical-bg);color:var(--critical)}
+.tag.mid{background:var(--caution-bg);color:var(--caution)}
+.tag.ok{background:var(--good-bg);color:var(--good)}
+
+/* ── objection cards, severity encoded in a stripe ──────────────────── */
+.cards{display:grid;gap:14px;margin:0 0 8px}
+.card{
+  background:var(--surface);border:1px solid var(--rule);border-radius:2px;
+  padding:18px 20px 18px 22px;position:relative;overflow:hidden;
+}
+.card::before{content:"";position:absolute;inset:0 auto 0 0;width:3px;background:var(--ink-faint)}
+.card.bad::before{background:var(--critical)}
+.card.mid::before{background:var(--caution)}
+.card.ok::before{background:var(--good)}
+.card h4{
+  font-family:"Fraunces",Georgia,serif;font-weight:600;font-size:1.04rem;
+  margin:0 0 4px;color:var(--ink);line-height:1.3;
+}
+.said{
+  font-style:italic;color:var(--ink-soft);margin:0 0 10px;
+  font-size:.97rem;max-width:60ch;
+}
+.card p{margin:0;font-size:.97rem;max-width:62ch}
+.card p+p{margin-top:9px}
+.label{
+  font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:10px;
+  letter-spacing:.1em;text-transform:uppercase;color:var(--ink-faint);
+  font-weight:600;display:block;margin:0 0 3px;
+}
+
+/* ── ordered steps ──────────────────────────────────────────────────── */
+ol.steps{margin:0;padding:0;list-style:none;counter-reset:s}
+ol.steps li{
+  counter-increment:s;position:relative;padding:0 0 15px 38px;
+  max-width:66ch;font-size:.99rem;
+}
+ol.steps li::before{
+  content:counter(s);position:absolute;left:0;top:.06em;
+  font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:11px;
+  font-weight:600;color:var(--brass);border:1px solid var(--rule);
+  width:22px;height:22px;display:grid;place-items:center;border-radius:50%;
+  background:var(--surface);
+}
+ol.steps li:last-child{padding-bottom:0}
+ul.tight{margin:0 0 16px;padding-left:20px;max-width:66ch}
+ul.tight li{margin-bottom:7px;font-size:.99rem}
+
+pre{
+  background:var(--surface);border:1px solid var(--rule);border-left:3px solid var(--indigo-soft);
+  border-radius:2px;padding:14px 16px;overflow-x:auto;margin:0 0 18px;
+  font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:12.5px;
+  line-height:1.65;color:var(--ink);
+}
+
+details{
+  border:1px solid var(--rule);border-radius:2px;background:var(--surface);
+  padding:0;margin:0 0 12px;
+}
+summary{
+  cursor:pointer;padding:12px 16px;font-size:.95rem;color:var(--ink);
+  font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:12px;
+  letter-spacing:.05em;text-transform:uppercase;font-weight:600;
+}
+details[open] summary{border-bottom:1px solid var(--rule-soft)}
+.details-body{padding:14px 16px 4px}
+.details-body p:last-child{margin-bottom:0}
+
+footer{
+  margin-top:56px;padding-top:22px;border-top:2px solid var(--ink);
+  font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:11.5px;
+  letter-spacing:.05em;color:var(--ink-faint);
+  display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;
+}
+
+@media (max-width:720px){
+  body{font-size:16px}
+  .wrap{padding:0 18px 64px}
+  section{grid-template-columns:1fr;gap:0;padding:34px 0}
+  .num{padding:0 0 8px}
+  h1{font-size:clamp(2rem,9vw,2.6rem)}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+}
+</style>
+
+<div class="wrap">
+
+<header class="masthead">
+  <p class="eyebrow">ECAT&#8217;26 &middot; ECAT-2026-0036 &middot; post-presentation review</p>
+  <h1>Why Everything Scores 1.000</h1>
+  <p class="standfirst">The panel asked why the retrieval figures are all perfect and told us to find
+  a bigger corpus. The first half of that is the real problem. The second half
+  <strong>will not fix it</strong> &mdash; and we can now prove both claims with numbers from our own data.</p>
+  <div class="meta">
+    <span><b>Paper</b> A Semantic Metadata Retrieval System for Yor&ugrave;b&aacute; Cultural Drum Archives</span>
+    <span><b>Corpus</b> 31 records</span>
+    <span><b>Drafted</b> 31 Aug 2026</span>
+  </div>
+</header>
+
+<section>
+  <div class="num">01</div>
+  <div class="body">
+    <h2>The diagnosis</h2>
+    <p class="dek">Two independent causes produce the perfect scores. Corpus size is neither of them.</p>
+
+    <div class="verdict">
+      <p class="lede">Retrieval over a knowledge graph is exact. There is no ranking, no noise and no
+      near miss, so precision and recall are the wrong instruments unless the gold standard is
+      external and the task admits real ambiguity. Ours is neither.</p>
+      <p>Scaling to ten thousand records while changing nothing else returns the same 1.000
+      and the same question next year.</p>
+    </div>
+
+    <h3>Cause one &mdash; the gold standard is our own output</h3>
+    <p><code>gold-standard.json</code> lists, per competency question, the records the reasoned graph
+    returns. Scoring a deterministic SPARQL query against the answer set of that same query gives
+    precision and recall of 1.000 by construction. Rebuilding the gold standard as
+    <code>run(reasoned_graph, cq_query)</code> reproduced our published Table 5 and Table 6
+    <em>exactly</em>, figure for figure &mdash; which is how we know this is what happened.</p>
+
+    <h3>Cause two &mdash; the corpus has nothing to get wrong</h3>
+    <p>Across all 31 records, <code>ceremony&nbsp;&rarr;&nbsp;deity</code> is a strict one-to-one
+    function. The reasoner is deterministic and therefore <em>incapable</em> of error.</p>
+
+    <div class="stats">
+      <div class="stat hot"><b>0/6</b><span>ceremonies admitting more than one deity</span></div>
+      <div class="stat hot"><b>0/31</b><span>records carrying more than one deity</span></div>
+      <div class="stat warm"><b>0.955</b><span>mean deities consistent per record</span></div>
+      <div class="stat"><b>6</b><span>competency questions</span></div>
+    </div>
+    <p>A mean candidate-set size of roughly one means at most a single deity is ever consistent with
+    a record&#8217;s evidence. Precision 1.000 is guaranteed <em>before any data is seen</em>.</p>
+  </div>
+</section>
+
+<section>
+  <div class="num">02</div>
+  <div class="body">
+    <h2>Answering the panel</h2>
+    <p class="dek">Three objections were raised. Each has a defensible answer, and two of them
+    strengthen the paper rather than patching it.</p>
+
+    <div class="cards">
+      <div class="card bad">
+        <span class="label">Objection 1 &middot; measurement</span>
+        <h4>&#8220;Precision and recall of 1.000 with no errors is not credible.&#8221;</h4>
+        <p class="said">Correct, and for a reason more interesting than overfitting.</p>
+        <p>We concede the framing and replace it. The evaluation was a <em>correctness check</em> on a
+        deterministic mapping presented as an <em>information-retrieval experiment</em>. We now report
+        the corpus ambiguity statistics beside every 1.000, add an ablation study that can fail, and
+        rebuild the gold standard from three independent scholars.</p>
+      </div>
+
+      <div class="card mid">
+        <span class="label">Objection 2 &middot; corpus</span>
+        <h4>&#8220;What corpus and datasets did you actually use?&#8221;</h4>
+        <p class="said">31 records from two published field collections, and the provenance is solid.</p>
+        <p>Smithsonian Folkways FE&nbsp;4441 (Bascom, Oyo, 1951) and SF&nbsp;40440 (Lacerda, Benin,
+        1987). Every record cites collection, catalogue number, band or track, recordist, place and
+        year. No audio is redistributed. The weakness is not provenance &mdash; it is that the
+        cultural metadata for each collection traces to a single recordist, which we should state as
+        a threat to validity.</p>
+      </div>
+
+      <div class="card ok">
+        <span class="label">Objection 3 &middot; scale</span>
+        <h4>&#8220;Find a massive dataset.&#8221;</h4>
+        <p class="said">Partly actionable, partly a misdiagnosis worth answering directly.</p>
+        <p>No large annotated Yor&ugrave;b&aacute; drum corpus exists to be found; we checked the
+        obvious repositories. But Europeana holds ~118 Yor&ugrave;b&aacute; sound recordings from the
+        same Benin towns as SF&nbsp;40440, which is a genuine route to roughly quadrupling the corpus.
+        We should pursue it <em>and</em> say plainly that volume without ambiguity changes no score.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="num">03</div>
+  <div class="body">
+    <h2>Evidence we can now show</h2>
+    <p class="dek">An ablation study over the real corpus. Five diagnostics, three of which are
+    capable of failing &mdash; and two of which do.</p>
+
+    <div class="scroll">
+      <table>
+        <thead>
+          <tr><th>&nbsp;</th><th>Diagnostic</th><th>What it establishes</th><th class="n">Result</th><th>Reads as</th></tr>
+        </thead>
+        <tbody>
+          <tr><td class="n">A</td><td>Ambiguity audit</td><td>Whether anything here can be got wrong</td><td class="n">0 / 6</td><td><span class="tag bad">no ambiguity</span></td></tr>
+          <tr><td class="n">B</td><td>Leave-one-record-out</td><td>Recover one hidden deity from its ceremony</td><td class="n">1.000</td><td><span class="tag mid">trivially true</span></td></tr>
+          <tr class="emph"><td class="n">C</td><td>Leave-one-ceremony-out</td><td>Whether the chain generalises or memorises</td><td class="n">0.000</td><td><span class="tag bad">real failure</span></td></tr>
+          <tr class="emph"><td class="n">D</td><td>Discriminability</td><td>Mean deities consistent per record</td><td class="n">0.955</td><td><span class="tag bad">deterministic</span></td></tr>
+          <tr><td class="n">E</td><td>Ambiguity sweep</td><td>Precision as ceremonies gain rivals</td><td class="n">1.000&rarr;0.250</td><td><span class="tag ok">metric responds</span></td></tr>
+        </tbody>
+        <caption>Produced by <code>tools/ablation.py</code> against <code>data/corpus.ttl</code>.
+        C and D are the findings to lead with.</caption>
+      </table>
+    </div>
+
+    <h3>The finding to lead with</h3>
+    <p>Delete one ceremony&#8217;s <code>forOrisha</code> triple and recall for its records collapses
+    to zero, because nothing else in the graph implies the deity. Every association traces to a single
+    hand-authored triple.</p>
+    <div class="verdict">
+      <p class="lede">The property chain propagates a curator&#8217;s mapping. It does not discover
+      associations.</p>
+      <p>That is still archivally valuable &mdash; it repairs records missing a redundant tag, which is
+      precisely the retrieval gap the paper documents. Reframed that way, the 1.000 stops looking like
+      overfitting and starts reading as a correctness proof. This is the single most useful sentence
+      to add to the paper.</p>
+    </div>
+
+    <h3>The curve that pre-empts the question</h3>
+    <div class="scroll">
+      <table>
+        <thead><tr><th class="n">Extra deities per ceremony</th><th class="n">Mean candidates</th><th class="n">Precision</th><th class="n">Recall</th><th class="n">F1</th></tr></thead>
+        <tbody>
+          <tr class="emph"><td class="n">0 &mdash; our corpus</td><td class="n">1.000</td><td class="n">1.000</td><td class="n">1.000</td><td class="n">1.000</td></tr>
+          <tr><td class="n">1</td><td class="n">2.000</td><td class="n">0.500</td><td class="n">1.000</td><td class="n">0.667</td></tr>
+          <tr><td class="n">2</td><td class="n">3.000</td><td class="n">0.333</td><td class="n">1.000</td><td class="n">0.500</td></tr>
+          <tr><td class="n">3</td><td class="n">4.000</td><td class="n">0.250</td><td class="n">1.000</td><td class="n">0.400</td></tr>
+        </tbody>
+        <caption>Injecting competing deities at a controlled rate. Showing this is a better defence
+        than arguing for the 1.000, because it demonstrates the metric works and locates us at rate zero.</caption>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="num">04</div>
+  <div class="body">
+    <h2>Dataset shortlist</h2>
+    <p class="dek">Verified against live APIs where possible. The honest headline first: there is no
+    large annotated Yor&ugrave;b&aacute; drum recording corpus available off the shelf, and that gap
+    is itself a contribution claim.</p>
+
+    <h3>Tier 1 &mdash; extend the provenance model we already have</h3>
+    <div class="scroll">
+      <table>
+        <thead><tr><th>Source</th><th class="n">Scale</th><th>Why it fits</th><th>Status</th></tr></thead>
+        <tbody>
+          <tr class="emph">
+            <td>Europeana Sounds</td><td class="n">118 recordings</td>
+            <td>Same Benin towns as SF&nbsp;40440 &mdash; Pob&egrave;, K&eacute;tou, Sak&eacute;t&eacute;,
+            Porto-Novo, Ouidah. EDM is CIDOC&nbsp;CRM aligned, which supports our interoperability claim.</td>
+            <td><span class="tag ok">verified</span></td>
+          </tr>
+          <tr>
+            <td>Indiana Univ. Archives of Traditional Music</td><td class="n">120,000+</td>
+            <td>Largest US university ethnographic sound archive; 4,000+ field collections. No API,
+            access by request.</td>
+            <td><span class="tag mid">holdings unconfirmed</span></td>
+          </tr>
+          <tr>
+            <td>Smithsonian Folkways catalogue</td><td class="n">unknown</td>
+            <td>More Nigerian and West African albums beyond our two. Our pipeline already parses
+            this exact liner-note format.</td>
+            <td><span class="tag mid">site blocks crawling</span></td>
+          </tr>
+          <tr>
+            <td>ILAM (Rhodes) &middot; British Library W&amp;TM</td><td class="n">large</td>
+            <td>Hugh Tracey collection and major African holdings.</td>
+            <td><span class="tag mid">to assess</span></td>
+          </tr>
+        </tbody>
+        <caption>Counts from live API queries on 31 Aug 2026. Smithsonian Open Access returns 125 hits
+        for &#8220;yoruba AND drum&#8221; but 52 are library books <em>about</em> drums, not recordings &mdash;
+        worth knowing before citing that number.</caption>
+      </table>
+    </div>
+
+    <h3>Tier 2 &mdash; precedent and comparison corpora</h3>
+    <p>All reachable through the <code>mirdata</code> Python library, which supplies loaders and citations.</p>
+    <div class="scroll">
+      <table>
+        <thead><tr><th>Corpus</th><th class="n">Recordings</th><th>Use to us</th></tr></thead>
+        <tbody>
+          <tr class="emph"><td>CompMusic / Dunya (UPF Barcelona)</td><td class="n">6,601 &middot; 2,380 &middot; 1,124 &middot; 864 &middot; 338</td><td><strong>Our strongest citation.</strong> Turkish-makam, Carnatic, Hindustani, Jingju, Arab-Andalusian. ERC-funded, and the canonical precedent for building an ontology plus corpus for a non-Western tradition &mdash; it establishes that a few hundred to a few thousand recordings is the publishable norm here.</td></tr>
+          <tr><td>Candombe (Afro-Uruguayan)</td><td class="n">35 performances</td><td>Drum <em>ensemble</em> with beat and downbeat annotations, CC&nbsp;BY&nbsp;4.0, 26 players, three styles. Closest structural analogue to b&agrave;t&aacute; and d&ugrave;nd&uacute;n.</td></tr>
+          <tr><td>BRID (Brazilian)</td><td class="n">367 tracks</td><td>Percussion ensemble, beats and tempo.</td></tr>
+          <tr><td>Mridangam &middot; Four-Way Tabla Stroke</td><td class="n">stroke-level</td><td>Non-Western drum stroke classification &mdash; directly analogous to our <code>stroke_type</code> and <code>pitch_register</code> encoding.</td></tr>
+        </tbody>
+        <caption>Cite CompMusic when defending corpus size. It is the answer to &#8220;31 is too few&#8221;
+        from inside our own research area.</caption>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="num">05</div>
+  <div class="body">
+    <h2>Where the ontology stops working</h2>
+    <p class="dek">We pointed YCDO at 120 Europeana records it was never designed for. The result is a
+    measured scope boundary, which makes the Limitations section considerably stronger.</p>
+
+    <div class="stats">
+      <div class="stat"><b>118/120</b><span>are genuine sound recordings</span></div>
+      <div class="stat hot"><b>8/13</b><span>YCDO properties cannot be populated at all</span></div>
+      <div class="stat warm"><b>0</b><span>records carry a ceremony, so nothing infers</span></div>
+      <div class="stat"><b>~31</b><span>new regions the ontology would need</span></div>
+    </div>
+
+    <p>The eight unpopulated properties are <code>family</code>, <code>leadInstrument</code>,
+    <code>performedInCeremony</code>, <code>hasOrishaAssociation</code>, <code>hasRhythmicRatio</code>,
+    <code>tempoBpm</code>, <code>performedBy</code> and <code>validationStatus</code>. With no
+    <code>performedInCeremony</code>, the property chain has no premise and infers nothing.</p>
+
+    <p>The information is not absent, only unstructured: the free text names Ogun 31 times, Osun 13,
+    Egungun 3, Oya once. That gap between prose and structure is the honest description of what our
+    ontology contributes and where it runs out.</p>
+
+    <details>
+      <summary>Why the imports are not typed as DrumPattern</summary>
+      <div class="details-body">
+        <p>Imported items are typed <code>ycdo:ExternalHeritageItem</code>. Typing them
+        <code>ycdo:DrumPattern</code> would silently corrupt every facet count and evaluation figure,
+        because they carry none of the properties a pattern is defined by. Verified after loading: the
+        combined graph holds 1,449 triples with the DrumPattern count still 31, so no published number
+        moves.</p>
+        <p>A photograph of a drum needs a physical-object class &mdash; CIDOC CRM
+        <code>E22 Human-Made Object</code> &mdash; which YCDO does not define. Worth one sentence in
+        Future Work.</p>
+      </div>
+    </details>
+  </div>
+</section>
+
+<section>
+  <div class="num">06</div>
+  <div class="body">
+    <h2>What changes in the revision</h2>
+    <p class="dek">In order. The first three are the ones that answer the panel.</p>
+    <ol class="steps">
+      <li>Replace Tables 5 and 6 with scores against the <strong>consensus</strong> gold standard, reporting Fleiss&#8217; &kappa; alongside.</li>
+      <li>Add the ablation table, leading with <strong>C</strong> (generalisation recall 0.000) and <strong>D</strong> (discriminability 0.955).</li>
+      <li>Add the ambiguity sweep curve, so the reader sees the metric respond before they can doubt it.</li>
+      <li>Reframe the contribution: reasoning <em>repairs incomplete archival description</em>; it does not <em>discover cultural associations</em>.</li>
+      <li>Add the Europeana coverage boundary to Limitations.</li>
+      <li>Report corpus ambiguity statistics next to every 1.000 that survives.</li>
+      <li>Replace the keyword baseline with BM25 over the liner-note prose. Beating an absent field is not a result; beating a search engine is.</li>
+    </ol>
+
+    <h3>The annotator study, concretely</h3>
+    <p>Three Yor&ugrave;b&aacute; music scholars, independent, blind to the system. 6 questions
+    &times; 31 records = <strong>186 judgements each</strong>. For every question the field that gives
+    the answer away is withheld, so they judge from the quoted liner notes. Labels are relevant, not
+    relevant, or documentation insufficient &mdash; and the rate of that third label is itself a
+    finding about archival description.</p>
+    <pre>python tools/make_annotation_sheets.py --annotators 3 --out annotation/
+python tools/agreement.py 'annotation/annotator*.csv' \
+       --out ontology/gold-standard-real.json</pre>
+    <p>If &kappa; comes back low, that is a publishable result about the difficulty of deity
+    attribution from liner notes. It is not a failed experiment, and we should not quietly drop it.</p>
+  </div>
+</section>
+
+<section>
+  <div class="num">07</div>
+  <div class="body">
+    <h2>Threats to validity, stated plainly</h2>
+    <ul class="tight">
+      <li><strong>Corpus size (n=31)</strong> bounds every estimate. Report intervals or decline to generalise.</li>
+      <li><strong>Single annotation source per collection.</strong> Cultural metadata traces to one recordist each: Bascom 1951, Lacerda 1987.</li>
+      <li><strong>Residual circularity.</strong> Whoever authors the ontology must not also judge relevance.</li>
+      <li><strong>One deity per ceremony is a simplification.</strong> Gelede honours &Igrave;y&aacute;&nbsp;Nl&aacute; but its repertoire addresses other spirits, so a strict chain over-generates. Naming one such case earns more credibility than another perfect row.</li>
+    </ul>
+  </div>
+</section>
+
+<footer>
+  <span>Full protocol &middot; docs/EVALUATION-PROTOCOL.md</span>
+  <span>Tooling &middot; ablation.py &middot; make_annotation_sheets.py &middot; agreement.py &middot; europeana_probe.py</span>
+</footer>
+
+</div>

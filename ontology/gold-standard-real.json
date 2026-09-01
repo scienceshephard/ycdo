@@ -1,0 +1,138 @@
+{
+  "_provenance": "Relevant sets are the answer sets of each CQ over the OWL 2 RL reasoned graph (ontology/ycdo.ttl + data/corpus.ttl). This makes the published Tables 5-6 reproducible, but it is SYSTEM-DERIVED and therefore circular: semantic recall is 1.000 by construction. See docs/EVALUATION-PROTOCOL.md. The consensus gold standard produced by tools/agreement.py supersedes this file for any claim about retrieval accuracy.",
+  "competency_questions": [
+    {
+      "id": "CQ1",
+      "question": "Which patterns are associated with the Orisha Sango?",
+      "sparql": "PREFIX ycdo: <https://ycdo.org/ontology/>\nPREFIX dct: <http://purl.org/dc/terms/>\nSELECT ?code WHERE { ?p a ycdo:DrumPattern ; dct:identifier ?code ; ycdo:hasOrishaAssociation ycdo:Sango }",
+      "relevant": [
+        "FE4441-07",
+        "SFW40440-06",
+        "SFW40440-07",
+        "SFW40440-08",
+        "SFW40440-09",
+        "SFW40440-10",
+        "SFW40440-11",
+        "SFW40440-16"
+      ],
+      "query": {
+        "filters": {
+          "orisha": [
+            "Sango"
+          ]
+        },
+        "expand": true
+      }
+    },
+    {
+      "id": "CQ2",
+      "question": "List the ternary-rhythm patterns recorded in Pobe.",
+      "sparql": "PREFIX ycdo: <https://ycdo.org/ontology/>\nPREFIX dct: <http://purl.org/dc/terms/>\nSELECT ?code WHERE { ?p a ycdo:DrumPattern ; dct:identifier ?code ; ycdo:hasRhythmicRatio ycdo:Ratio-Ternary ; ycdo:hasRecording ?r . ?r ycdo:recordedInRegion ycdo:Pobe }",
+      "relevant": [
+        "SFW40440-02",
+        "SFW40440-03"
+      ],
+      "query": {
+        "filters": {
+          "ratio": [
+            "ternary"
+          ],
+          "region": [
+            "Pobe"
+          ]
+        },
+        "expand": false
+      }
+    },
+    {
+      "id": "CQ3",
+      "question": "Which patterns feature the iya ilu as the lead instrument?",
+      "sparql": "PREFIX ycdo: <https://ycdo.org/ontology/>\nPREFIX dct: <http://purl.org/dc/terms/>\nSELECT ?code WHERE { ?p a ycdo:DrumPattern ; dct:identifier ?code ; ycdo:leadInstrument ycdo:iya-ilu }",
+      "relevant": [
+        "FE4441-07",
+        "FE4441-08",
+        "FE4441-09",
+        "FE4441-10",
+        "FE4441-11",
+        "FE4441-12",
+        "SFW40440-01",
+        "SFW40440-02",
+        "SFW40440-03",
+        "SFW40440-04",
+        "SFW40440-05",
+        "SFW40440-06",
+        "SFW40440-07",
+        "SFW40440-08",
+        "SFW40440-09",
+        "SFW40440-10",
+        "SFW40440-11"
+      ],
+      "query": {
+        "filters": {
+          "instrument": [
+            "Iya Ilu"
+          ]
+        },
+        "expand": false
+      }
+    },
+    {
+      "id": "CQ4",
+      "question": "Which patterns are performed in the Egungun masquerade?",
+      "sparql": "PREFIX ycdo: <https://ycdo.org/ontology/>\nPREFIX dct: <http://purl.org/dc/terms/>\nSELECT ?code WHERE { ?p a ycdo:DrumPattern ; dct:identifier ?code ; ycdo:performedInCeremony ycdo:Egungun-Masquerade }",
+      "relevant": [
+        "SFW40440-01",
+        "SFW40440-02",
+        "SFW40440-03",
+        "SFW40440-04",
+        "SFW40440-05",
+        "SFW40440-13",
+        "SFW40440-14",
+        "SFW40440-15"
+      ],
+      "query": {
+        "filters": {
+          "ceremony": [
+            "Egungun Masquerade"
+          ]
+        },
+        "expand": false
+      }
+    },
+    {
+      "id": "CQ5",
+      "question": "Which patterns are associated with Obatala (Orishanla)?",
+      "sparql": "PREFIX ycdo: <https://ycdo.org/ontology/>\nPREFIX dct: <http://purl.org/dc/terms/>\nSELECT ?code WHERE { ?p a ycdo:DrumPattern ; dct:identifier ?code ; ycdo:hasOrishaAssociation ycdo:Obatala }",
+      "relevant": [
+        "FE4441-01",
+        "FE4441-02",
+        "FE4441-03",
+        "FE4441-11"
+      ],
+      "query": {
+        "filters": {
+          "orisha": [
+            "Obatala"
+          ]
+        },
+        "expand": true
+      }
+    },
+    {
+      "id": "CQ6",
+      "question": "Which patterns are connected to Ifa divination (Orunmila)?",
+      "sparql": "PREFIX ycdo: <https://ycdo.org/ontology/>\nPREFIX dct: <http://purl.org/dc/terms/>\nSELECT ?code WHERE { ?p a ycdo:DrumPattern ; dct:identifier ?code ; ycdo:hasOrishaAssociation ycdo:Orunmila }",
+      "relevant": [
+        "SFW40440-19"
+      ],
+      "query": {
+        "filters": {
+          "orisha": [
+            "Orunmila"
+          ]
+        },
+        "expand": true
+      }
+    }
+  ]
+}

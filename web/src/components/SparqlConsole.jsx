@@ -5,29 +5,49 @@ const SAMPLES = [
   {
     name: "Sango patterns",
     q: `PREFIX ycdo: <https://ycdo.org/ontology/>
-SELECT ?pattern ?title WHERE {
-  ?pattern a ycdo:DrumPattern ;
-           dc:title ?title ;
-           ycdo:hasOrishaAssociation ycdo:Sango .
+PREFIX dct:  <http://purl.org/dc/terms/>
+SELECT ?code ?title WHERE {
+  ?p a ycdo:DrumPattern ;
+     dct:identifier ?code ;
+     dct:title ?title ;
+     ycdo:hasOrishaAssociation ycdo:Sango .
 }`,
   },
   {
-    name: "3:4 in Oyo State",
+    name: "Obatala (chain-inferred)",
     q: `PREFIX ycdo: <https://ycdo.org/ontology/>
-SELECT ?pattern ?title WHERE {
-  ?pattern a ycdo:DrumPattern ;
-           dc:title ?title ;
-           ycdo:hasRhythmicRatio ycdo:Ratio-3-4 ;
-           ycdo:hasRecording ?rec .
-  ?rec ycdo:recordedInRegion ycdo:Oyo .
+PREFIX dct:  <http://purl.org/dc/terms/>
+# FE4441-01/-02/-03 appear only because the property chain
+# derives Obatala from the Festival of Orishanla.
+SELECT ?code ?title WHERE {
+  ?p a ycdo:DrumPattern ;
+     dct:identifier ?code ;
+     dct:title ?title ;
+     ycdo:hasOrishaAssociation ycdo:Obatala .
 }`,
   },
   {
-    name: "Ayan Agalu lineage",
+    name: "Ternary rhythms in Pobe",
     q: `PREFIX ycdo: <https://ycdo.org/ontology/>
-SELECT ?pattern ?drummer WHERE {
-  ?pattern ycdo:performedBy ?drummer .
-  ?drummer ycdo:belongsToLineage ycdo:Ayan-Agalu .
+PREFIX dct:  <http://purl.org/dc/terms/>
+SELECT ?code ?title WHERE {
+  ?p a ycdo:DrumPattern ;
+     dct:identifier ?code ;
+     dct:title ?title ;
+     ycdo:hasRhythmicRatio ycdo:Ratio-Ternary ;
+     ycdo:hasRecording ?rec .
+  ?rec ycdo:recordedInRegion ycdo:Pobe .
+}`,
+  },
+  {
+    name: "Egungun masquerade",
+    q: `PREFIX ycdo: <https://ycdo.org/ontology/>
+PREFIX dct:  <http://purl.org/dc/terms/>
+SELECT ?code ?title WHERE {
+  ?p a ycdo:DrumPattern ;
+     dct:identifier ?code ;
+     dct:title ?title ;
+     ycdo:performedInCeremony ycdo:Egungun-Masquerade .
 }`,
   },
 ];
